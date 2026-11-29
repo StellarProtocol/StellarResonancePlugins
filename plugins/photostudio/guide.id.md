@@ -8,29 +8,47 @@ tambahkan tampilan dan cahaya — lalu simpan foto beresolusi tinggi.
 
 ## Mulai cepat
 
-1. Pasang plugin-nya lalu jalankan game dalam mode **Dengan mod**.
+1. Pasang plugin-nya lalu jalankan game dalam mode **Dengan mod**. Studio Foto butuh Stellar
+   2.36.0 atau yang lebih baru.
 2. Tekan **Shift+F10** untuk membuka panel Studio Foto.
-3. Tekan **F10** untuk mengambil foto. Foto disimpan ke folder screenshot-mu (tab Tangkap →
-   Folder).
+3. Tekan **F10** (atau **Tangkap** di bagian bawah panel) untuk mengambil foto. Foto disimpan ke
+   folder screenshot-mu (Tangkap → Simpan ke).
 4. **Ctrl+F10** menyembunyikan semuanya untuk hasil yang bersih.
 
-Semua hotkey bisa diubah di **Pengaturan Stellar → Hotkey**.
+Semua hotkey bisa diubah di **Pengaturan Stellar → Hotkey**. Di bagian bawah panel, **Tombol** menampilkan semuanya beserta tombol yang sedang dipasang,
+ditambah tombol-tombol kamera bebas.
 
-## Tab-tabnya
+## Panelnya
 
-- **Tangkap** — resolusi (1×, 2× atau 4× layarmu), **bentuk** foto (Layar, potret 9:16, 4:5,
-  2:3, persegi 1:1, lebar 21:9), PNG atau JPG, foldernya, dan apa yang disembunyikan saat
-  memotret.
-- **Tampilan** — warna, exposure, kontras, white balance, kedalaman ruang dan lainnya. Simpan
-  tampilan favoritmu sebagai preset.
-- **Kamera** — kamera bebas, adegan (bekukan / reset), pengaturan gerakan, dan pose orang.
+Satu panel, dengan tujuh bagian berjajar di sisi kiri:
+
+- **Tangkap** — resolusi (1×, 2× atau 4× layarmu), **Bentuk** foto (Layar, potret 9:16, 4:5,
+  2:3, persegi 1:1, lebar 21:9) dengan panduan bingkai, PNG atau JPG, **Kualitas** foto,
+  foldernya (**Simpan ke**), dan strip ringkas untuk mode foto game itu sendiri.
+- **Sembunyi** — apa yang disembunyikan di layarmu dan di fotomu.
+- **Kamera** — kamera bebas, **Lensa** (sudut pandang), **Adegan** (bekukan, reset, waktu) dan
+  **Gerakan**.
+- **Gaya** — pose-kan siapa saja: pose, ekspresi, kepala dan mata, serta arah hadapnya.
 - **Cahaya** — lampu, dan key light serta rim untuk satu orang.
-- **Preset** — muat, simpan, ganti nama, dan bagikan tampilanmu.
+- **Tampilan** — tampilan yang kamu simpan di bagian atas, lalu warna, kedalaman ruang, white
+  balance, LUT, bloom, vinyet dan butiran film.
+- **ReShade** — efek ReShade dan preset ReShade siap pakai.
+
+Di bagian atas, **Pertahankan** menjaga tampilanmu tetap aktif setelah panel ditutup (kedalaman
+ruang dan butiran film hanya untuk foto). Baris bawah berisi tombol **Tangkap**, satu baris
+ukuran dan format foto, dan **Tombol**. **Esc** atau klik di luar menutup daftar tombol.
+
+**Kualitas** (bagian Tangkap) menaikkan kualitas render game itu sendiri: **Supersampling** dan
+**Bayangan tinggi** bisa **Mati**, menyala saat **Menyusun** (hanya selama Studio Foto terbuka,
+jadi frame rate saat bermain biasa tetap sama) atau **Selalu**. **Tingkatkan bayangan saat
+menangkap** beralih ke bayangan tinggi hanya pada saat foto diambil.
 
 ## Menyembunyikan sesuatu
 
-Di grup **Sembunyikan** pada tab **Tangkap**, kamu akan menemukan daftar yang sama dengan layar
-foto game itu sendiri, dengan urutan yang sama:
+Di bagian **Sembunyi**, **Sembunyikan sekarang** menunjukkan berapa banyak yang disembunyikan,
+dan **Tampilkan semua** mengembalikan semuanya. Tiap item punya switch **Tampil / Tersembunyi**,
+dikelompokkan menjadi **Orang**, **Dunia** dan **Efek** — item yang sama dengan layar foto game
+itu sendiri:
 
 - **Saya** dan **Spirit Echo saya** menyembunyikan karaktermu dan Spirit Echo-mu — hanya di
   layarmu sendiri. Kamu masih bisa bergerak dan bertarung, dan pemain lain tetap melihatmu.
@@ -40,17 +58,43 @@ foto game itu sendiri, dengan urutan yang sama:
   Petualang lain masih ditampilkan. Grup yang disembunyikan selalu menang: rekan guild yang
   juga temanmu disembunyikan saat kamu menyembunyikan guild-mu. Anggota party tetap terlihat
   selama kamu menampilkan party.
+- **HUD game** menyembunyikan antarmuka game itu sendiri, **Papan nama** menyembunyikan nama di
+  atas karakter.
 - **Senjata** menyembunyikan senjata semua pemain, bukan cuma punyamu.
 - **Efek** menyembunyikan efek skill, buff dan hit berdasarkan siapa penyebabnya: **Milikku**
   (milikmu, milik pet-mu dan milik Battle Imagine-mu), **Party**, **Pemain lain** dan
   **Monster** (termasuk area peringatan bos). Scenery seperti air terjun dan lampu tidak pernah
   disembunyikan. Beberapa efek yang tidak dikaitkan game dengan siapa pun tetap selalu terlihat.
 
-Ini berlaku selama panel terbuka dan di setiap foto. Di tab **Kamera**, **Sembunyikan saya saat
-masuk** dan **Sembunyikan efek saat masuk** melakukan hal yang sama begitu kamera bebas
-dinyalakan (efeknya mengikuti switch di tab Tangkap). Mematikannya — atau menutup Studio Foto —
-mengembalikan semuanya. Pengaturan sembunyikan dari versi 1.6.0-mu tetap terbawa. **Ctrl+F10**
-tetap menyembunyikan semuanya, termasuk overlay Stellar.
+Ini berlaku selama panel terbuka dan di setiap foto. **Saat kamera bebas dimulai** memilih apa
+yang langsung disembunyikan begitu kamera bebas dinyalakan: **HUD game**, **Papan nama**,
+**Pemain lain**, **Saya** dan **Efek** (Efek mengikuti switch Efek di atas). Semuanya tetap
+tersembunyi selama ada adegan yang diatur (beku atau ada orang yang di-pose), dan kembali saat
+kamu mereset adegan atau keluar dari kamera bebas tanpa adegan apa pun. Menutup Studio Foto
+mengembalikan semuanya. **Ctrl+F10** tetap menyembunyikan semuanya, termasuk overlay Stellar.
+
+## Tampilan
+
+Bilah **Preset** di bagian atas **Tampilan** berisi tampilan yang kamu simpan:
+
+- **‹ ›** berpindah dari satu ke yang lain, atau pilih dari daftar. Hotkey **Tampilan
+  berikutnya** melakukan hal yang sama; hotkey ini belum punya tombol sampai kamu memasangnya di
+  Pengaturan Stellar → Hotkey.
+- **Simpan** menyimpan perubahanmu ke tampilan yang sedang aktif. **Diubah** berarti ada
+  perubahan yang belum disimpan, dan **Atur ulang semua** kembali ke tampilan yang tersimpan.
+- **Lainnya** berisi **Simpan sebagai...**, **Ganti nama...**, **Impor...**, **Ekspor** dan
+  **Hapus...**. Tampilan bawaan tidak bisa diubah, jadi pakai Simpan sebagai untuk menyimpan
+  salinanmu sendiri. Ekspor membuat file yang bisa kamu bagikan; Impor membaca file dari folder
+  impor. Menghapus tampilan akan meminta konfirmasi dulu. **Esc** atau klik di luar menutup
+  daftar Lainnya.
+- Memilih tampilan lain saat masih ada perubahan yang belum disimpan akan menyimpannya sebagai
+  **Tampilan belum disimpan (dari …)** di urutan teratas daftar. Tampilan yang disimpan juga
+  bisa menyimpan lampu dan preset ReShade-mu.
+
+Di bawah bilah itu, tiap efek — **Warna**, **Kedalaman ruang**, **White balance**, **LUT**,
+**Bloom**, **Vinyet** dan **Butiran film** — punya switch Nyala / Mati sendiri dan bisa dibuka
+untuk slider-nya. Kedalaman ruang dan butiran film ditandai **Hanya foto**. Untuk LUT, taruh
+strip PNG 256×16 atau 1024×32 di folder LUT (**Buka folder LUT**), lalu tekan **Pindai ulang**.
 
 ## ReShade
 
@@ -61,72 +105,94 @@ Studio Foto bisa memakai efek **ReShade** — di layar dan di foto-fotomu.
    Launcher akan mengunduh dan memeriksanya sebelum game dimulai.
 2. Jalankan game dalam mode **Dengan mod**. ReShade hanya dipakai saat Dengan mod; peluncuran
    **Vanilla** tetap tanpa ReShade.
-3. Buka tab **Tampilan** → grup **ReShade**: nyalakan **Gunakan ReShade**, pilih **Preset**
-   (atau **Tidak ada** untuk tanpa efek) dan nyalakan/matikan efeknya.
-4. Di bawah **Preset**, tambahkan tampilan siap pakai dengan satu klik, dan di bawah **Paket
-   shader** unduh paket efek yang mereka pakai. Preset yang sudah diunduh langsung muncul di
-   daftar Preset.
+3. Buka bagian **ReShade**: nyalakan ReShade dengan switch di bagian atas, pilih **Preset**
+   (atau **Tidak ada** untuk tanpa efek), dan nyalakan/matikan efek di **Efek di preset ini**.
+4. Di bawah **Unduh preset**, tambahkan tampilan siap pakai dengan satu klik — milik Studio
+   Foto sendiri dan preset **Komunitas**, plus tautan ke preset yang kamu ambil sendiri dari
+   **Hal. pembuat** — dan di bawah **Paket shader** unduh paket efek yang mereka pakai. Preset
+   yang sudah diunduh langsung muncul di daftar Preset.
 
 Sesuaikan tiap efek di menu ReShade-nya sendiri (default-nya **Home**). Foto potret, persegi
 dan lebar melewatkan efek yang butuh kedalaman; Studio Foto memberitahumu saat itu terjadi.
 
 ## Kamera bebas
 
-Tekan **Alt+F10** (atau tombol **Kamera bebas**) untuk mengambil alih kamera.
+Tekan **Alt+F10** (atau **Mulai kamera bebas** di bagian Kamera) untuk mengambil alih kamera.
 
-- **Orbit** (default): **klik kanan mouse** berputar mengelilingi orang, **scroll mouse**
-  mendekat atau menjauh, **Q / E** turun / naik. **Klik** karakter lain untuk orbit ke mereka;
+- **Mengitari** (default): **klik kanan mouse** berputar mengelilingi orang, **scroll mouse**
+  mendekat atau menjauh, **Q / E** turun / naik. **Klik** karakter lain untuk mengitari mereka;
   **Backspace** kembali ke dirimu.
-- **Terbang**: tekan **Tab**, lalu **WASD** untuk bergerak, **klik kanan mouse** untuk melihat
-  sekeliling, **Q / E** untuk turun / naik.
-- **Z / C** memiringkan kamera, **Shift + scroll** zoom (field of view), **R** kembali ke
+- **Terbang**: tekan **Tab** (atau pilih **Terbang** di **Mode**), lalu **WASD** untuk bergerak,
+  **klik kanan mouse** untuk melihat sekeliling, **Q / E** untuk turun / naik.
+- **Z / C** memiringkan kamera, **Shift + scroll** zoom (sudut pandang), **R** kembali ke
   tampilan game.
-- **]** zoom in dan **[** zoom out (tahan untuk terus), **\** mereset field of view. Tab
-  **Tampilan** juga punya slider **Sudut pandang** (10–100°). Tombol-tombolnya ditampilkan di
-  layar.
+- **]** zoom in dan **[** zoom out (tahan untuk terus), **\\** mereset sudut pandang. **Kamera →
+  Lensa** juga punya slider **Sudut pandang** (10–100°). Tombol-tombolnya ditampilkan di layar.
 - **Space** membekukan adegan, **H** menyembunyikan petunjuk tombol, **Esc** atau **Alt+F10**
   keluar dari kamera bebas.
-- **U** (atau **Tampilkan UI game** di tab Kamera) menampilkan antarmuka game sementara kamera bebas tetap aktif, jadi kamu bisa memakai jendela game dan slider-nya: klik, seret, dan roda mouse di atas jendela game diteruskan ke game. Tombol keyboard tetap dipakai kamera bebas, jadi buka jendela game dengan mengeklik. Tidak pernah ikut di foto, dan mati saat kamu keluar dari kamera bebas.
+- **U** (atau **Tampilkan UI game** di bagian Kamera) menampilkan antarmuka game sementara kamera
+  bebas tetap aktif, jadi kamu bisa memakai jendela game dan slider-nya: klik, seret, dan roda
+  mouse di atas jendela game diteruskan ke game. Tombol keyboard tetap dipakai kamera bebas, jadi
+  buka jendela game dengan mengeklik. Tidak pernah ikut di foto, dan mati saat kamu keluar dari
+  kamera bebas.
+
+**Gerakan** mengatur **Kecepatan**, **Sensitivitas**, **Kehalusan**, **Radius jangkauan** dan
+**Balik sumbu Y** kamera.
 
 ## Membekukan adegan
 
-**Space** di kamera bebas (atau **Bekukan** di tab Kamera) menjeda seluruh game di layarmu —
+**Space** di kamera bebas (atau **Bekukan** di Kamera → Adegan) menjeda seluruh game di layarmu —
 semua orang, semua skill dan efek, dan karaktermu sendiri. Keluar dari kamera bebas membuat
 dunia tetap beku; tekan **Lanjutkan** atau **Space** lagi untuk melanjutkan. Game tetap berjalan
 di server: pertarungan terus berlangsung, dan apa pun yang terjadi akan terlihat saat kamu
 melanjutkan. Monster yang terbunuh saat beku tetap ada di layar sampai kamu melanjutkan.
 
+**Waktu** di panel yang sama mengunci jam dunia game ke **Jam** yang kamu pilih — saat
+**Menyusun** atau **Selalu**. Hanya game-mu yang terpengaruh.
+
 ## Memose orang
 
-Di grup **Orang** pada tab Kamera, pilih seseorang dengan **‹ ›** (atau klik mereka di kamera
-bebas):
+Di bagian **Gaya**, pilih seseorang di **Orang**: **‹ ›** berpindah ke orang-orang di dekatmu,
+atau buka daftarnya dan cari berdasarkan nama. Kamu ada di paling atas, lalu semua orang di
+sekitar, dari yang terdekat, lengkap dengan jaraknya; titik menandai orang yang sudah punya pose.
+Di kamera bebas kamu juga bisa mengeklik karakter.
 
-- **Pose** — pilih emote dan seret **Momen** ke frame yang tepat; ▶ / ❚❚ memutar atau
-  menahannya.
-- **Ekspresi** — ekspresi wajah yang bertahan sampai kamu mengubahnya.
-- **Kepala / Mata** — melihat ke kamera (Lensa), bebas (Bebas) atau normal, dan
-  menguncinya. Di **Bebas**, seret titik di grid untuk membidik, atau geser dengan panah;
-  **Langkah** (Halus · Normal · Kasar) mengatur seberapa jauh tiap tekan panah bergerak.
-- **Putar** — memutar mereka menghadap ke arah yang kamu mau.
+- **Pose** — membuka daftar semua pose di game. Cari, saring dengan **Semua**, **Milikku** atau
+  **NPC**, dan beri bintang (★) pada pose yang ingin kamu taruh di atas. Pose yang belum kamu buka
+  ditandai **belum dimiliki** — tetap bisa dipakai, dan seperti semua pose, hanya terlihat di
+  layarmu. Seret **Momen** ke frame yang tepat; ▶ / ❚❚ memutar atau menahannya.
+- **Ekspresi** — pindah dengan **‹ ›** atau cari di daftar. Dengan **Tahan** menyala, ekspresi
+  bertahan sampai kamu mengubahnya.
+- **Kepala dan mata** — **Bawaan**, **Lensa** (melihat ke kamera) atau **Bebas**, dan **Kunci**.
+  Di **Bebas**, seret titik di grid untuk membidik, atau geser dengan panah; **Langkah** (Halus ·
+  Normal · Kasar) mengatur seberapa jauh tiap tekan panah bergerak.
+- **Putar** — memutar mereka menghadap ke arah yang kamu mau. **Atur ulang orang ini**
+  mengembalikannya.
 
 Pemain lain dan NPC di-pose sebagai salinan yang hanya kamu bisa lihat; orang aslinya
 disembunyikan sampai kamu mereset adegan.
 
 ## Cahaya
 
-Di tab **Cahaya**:
+Di bagian **Cahaya**:
 
-- **＋ Lampu di kamera** (atau **L** di kamera bebas) menaruh lampu di posisi kamera;
-  **Shift+L** memindahkan lampu yang dipilih ke sana. Sampai 8 lampu, masing-masing dengan
-  warna, kekuatan dan jangkauan sendiri, ditempatkan di sekitar orang yang dipilih.
-- **Cahaya orang** mengatur seberapa kuat lampu mewarnai karakter (orang lain di dekat lampu
-  mana pun juga ikut terwarnai).
-- **Cahaya orang** memberi satu orang **key light** dari sisi yang dipilih dan **rim** berwarna
-  di rambut, penutup kepala dan senjata.
+- **+ Lampu di kamera** (atau **L** di kamera bebas) menaruh lampu di posisi kamera;
+  **Shift+L** memindahkan lampu yang dipilih ke sana. Sampai 8 lampu, masing-masing dengan switch
+  Nyala / Mati sendiri. Pilih satu lampu untuk mengatur **Warna**, **Kekuatan** dan
+  **Jangkauan**-nya, menempatkannya di **Sekitar** orang yang dipilih (**Tinggi**, **Jarak**),
+  atau **Pindah ke sini (kamera)** dan **Duplikat**. **Tampilkan penanda lampu** menampilkan
+  penanda bernomor di posisi lampu; penanda ini tidak pernah ikut di foto.
+- **Cahaya orang** (di grup Lampu) mengatur seberapa kuat lampu mewarnai karakter (orang lain di
+  dekat lampu mana pun juga ikut terwarnai).
+- **Cahaya orang** (grup tersendiri) memberi satu orang **Key light** dari **Arah** yang dipilih
+  dan **Rim** berwarna di rambut, penutup kepala dan senjata. Pilih orangnya dari daftar yang bisa
+  dicari, sama seperti di Gaya; di sini titik menandai orang yang key light atau rim-nya menyala.
+
+Foto tetap menyimpan pendar dari cahaya terang, misalnya rim light yang kuat.
 
 ## Mengakhiri adegan
 
-**Atur ulang adegan** (tab Kamera) membatalkan pembekuan, menghapus salinan yang di-pose dan
+**Atur ulang adegan** (Kamera → Adegan) membatalkan pembekuan, menghapus salinan yang di-pose dan
 cahaya, dan mengembalikan semua orang ke normal. Pindah zona, cutscene, atau mematikan Studio
 Foto melakukan hal yang sama.
 
@@ -136,5 +202,8 @@ Foto melakukan hal yang sama.
 - **✕** di panel atau strip, atau **Ctrl+Shift+F10**, menutup Studio Foto sepenuhnya: keluar
   dari kamera bebas, membatalkan pembekuan, mereset orang dan lampu yang di-pose, dan
   menampilkan semua yang kamu sembunyikan. Kalau ada salah satu dari itu yang masih berjalan,
-  ia akan bertanya dulu dan menyebutkan apa yang akan berakhir.
+  kotak kecil **Tutup Photo Studio?** menyebutkan apa yang akan berakhir, dengan **Batal** dan
+  **Tutup**.
+- Di mode foto game itu sendiri, strip ringkas berisi tampilanmu, beberapa slider, **Tangkap**
+  dan **Panel penuh** (matikan di Tangkap → Mode foto game).
 - Saat Studio Foto ditutup, pil adegan dan kamera menunjukkan tombol untuk membukanya lagi.
