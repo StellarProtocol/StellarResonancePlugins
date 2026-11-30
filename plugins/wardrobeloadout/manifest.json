@@ -32,7 +32,7 @@
       "If no saved Dyeing Scheme matches anymore, that piece keeps its current colour and a short notice tells you."
     ],
     "changed": [
-      "Outfits saved before this update keep working as before. Refresh or save them once to record their colours."
+      "Important: outfits saved before this update don't have their colours yet, so Wardrobe can't restore them. Wear each outfit with the colours you want, then press its Update button (or save it again) once. Until then they keep working as before."
     ],
     "fixed": [
       "Worn now checks colours too: two outfits with the same pieces in different colours are no longer both marked Worn, and re-dyeing a piece you're wearing clears the marker until you wear the outfit again."
@@ -53,7 +53,7 @@
           "一致する染色プランが保存されていない場合、そのパーツは今の色のままになり、短いお知らせが表示されます。"
         ],
         "changed": [
-          "このアップデートより前に保存した衣装も、これまでどおり使えます。色を記録するには、一度「更新」するか保存し直してください。"
+          "重要：このアップデートより前に保存した衣装には色がまだ記録されていないため、色は復元されません。好きな色で衣装を着てから、その衣装の「更新」ボタンを一度押してください（保存し直しても構いません）。それまでは、これまでどおり使えます。"
         ],
         "fixed": [
           "「着用中」が色も確認するようになりました。パーツが同じで色だけが違う2つの衣装が両方とも「着用中」になることはなくなり、着ているパーツを染め直すと、その衣装をもう一度着るまで印が外れます。"
@@ -74,7 +74,7 @@
           "ถ้าไม่มีแผนการย้อมสีที่บันทึกไว้ที่ตรงกันแล้ว ชิ้นนั้นจะคงสีปัจจุบันไว้ และจะมีข้อความแจ้งสั้น ๆ"
         ],
         "changed": [
-          "ชุดที่บันทึกไว้ก่อนอัปเดตนี้ยังใช้ได้เหมือนเดิม กดรีเฟรชหรือบันทึกใหม่หนึ่งครั้งเพื่อให้ชุดจำสีไว้"
+          "สำคัญ: ชุดที่บันทึกไว้ก่อนอัปเดตนี้ยังไม่มีข้อมูลสี ตู้เสื้อผ้าจึงคืนสีให้ไม่ได้ ให้สวมชุดด้วยสีที่ต้องการ แล้วกดปุ่มอัปเดตของชุดนั้นหนึ่งครั้ง (หรือบันทึกใหม่) ระหว่างนี้ชุดยังใช้ได้เหมือนเดิม"
         ],
         "fixed": [
           "ป้ายสวมอยู่ตรวจสีด้วยแล้ว: สองชุดที่มีชิ้นเหมือนกันแต่สีต่างกันจะไม่ถูกแสดงว่าสวมอยู่พร้อมกันอีก และถ้าคุณย้อมสีชิ้นที่สวมอยู่ใหม่ ป้ายจะหายไปจนกว่าคุณจะสวมชุดนั้นอีกครั้ง"
@@ -94,7 +94,7 @@
           "Jika tidak ada lagi Skema Pewarnaan tersimpan yang cocok, bagian itu tetap memakai warnanya sekarang dan muncul pemberitahuan singkat."
         ],
         "changed": [
-          "Kostum yang disimpan sebelum pembaruan ini tetap berfungsi seperti biasa. Segarkan atau simpan ulang sekali untuk merekam warnanya."
+          "Penting: kostum yang disimpan sebelum pembaruan ini belum menyimpan warnanya, jadi Wardrobe belum bisa memulihkannya. Pakai kostum dengan warna yang kamu mau, lalu tekan tombol Perbarui kostum itu sekali (atau simpan ulang). Sampai saat itu, kostum tetap berfungsi seperti biasa."
         ],
         "fixed": [
           "Dipakai kini juga memeriksa warna: dua kostum dengan bagian yang sama tetapi warna berbeda tidak lagi sama-sama ditandai Dipakai, dan mewarnai ulang bagian yang sedang kamu pakai menghapus tanda itu sampai kamu memakai kostumnya lagi."
@@ -114,7 +114,7 @@
           "Kung wala nang tugmang naka-save na Dyeing Scheme, mananatili sa kasalukuyang kulay ang pirasong iyon at may lalabas na maikling abiso."
         ],
         "changed": [
-          "Gumagana pa rin gaya ng dati ang mga kasuotang na-save bago ang update na ito. I-Refresh o i-save muli ang mga ito nang isang beses para maitala ang mga kulay."
+          "Mahalaga: wala pang naitalang kulay ang mga kasuotang na-save bago ang update na ito, kaya hindi pa ito maibabalik ng Wardrobe. Isuot ang kasuotan sa kulay na gusto mo, saka pindutin nang isang beses ang Update button nito (o i-save itong muli). Hanggang doon, gumagana pa rin ito gaya ng dati."
         ],
         "fixed": [
           "Tinitingnan na rin ng Suot ang mga kulay: hindi na parehong minamarkahang Suot ang dalawang kasuotang pareho ang mga piraso pero magkaiba ang kulay, at nawawala ang marka kapag ni-re-dye mo ang isang pirasong suot mo hanggang isuot mo ulit ang kasuotan."
@@ -135,7 +135,7 @@
           "일치하는 염색 프리셋이 더 이상 없으면 그 부위는 현재 색상을 유지하고 짧은 알림이 표시됩니다."
         ],
         "changed": [
-          "이번 업데이트 이전에 저장한 의상도 그대로 사용할 수 있습니다. 색상을 기록하려면 한 번 새로고침하거나 다시 저장하세요."
+          "중요: 이번 업데이트 이전에 저장한 의상에는 아직 색상이 기록되어 있지 않아 Wardrobe가 색상을 복원할 수 없습니다. 원하는 색상으로 의상을 입은 뒤 해당 의상의 업데이트 버튼을 한 번 눌러 주세요(다시 저장해도 됩니다). 그 전까지는 지금처럼 그대로 사용할 수 있습니다."
         ],
         "fixed": [
           "착용 중 표시가 색상도 확인합니다. 부위는 같고 색상만 다른 두 의상이 모두 착용 중으로 표시되지 않으며, 입고 있는 부위를 다시 염색하면 그 의상을 다시 입을 때까지 표시가 사라집니다."
