@@ -10,7 +10,7 @@ resolusyon.
 ## Mabilisang simula
 
 1. I-install ang plugin at i-launch ang laro nang **May mod**. Kailangan ng Photo Studio ang
-   Stellar 2.36.0 o mas bago.
+   Stellar 2.37.0 o mas bago.
 2. Pindutin ang **Shift+F10** para buksan ang panel ng Photo Studio.
 3. Pindutin ang **F10** (o ang **Kumuha** sa ibaba ng panel) para kumuha ng litrato. Nase-save
    ang mga litrato sa folder ng screenshot mo (Kuha → I-save sa).

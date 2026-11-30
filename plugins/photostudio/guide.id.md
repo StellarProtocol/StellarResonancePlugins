@@ -9,7 +9,7 @@ tambahkan tampilan dan cahaya — lalu simpan foto beresolusi tinggi.
 ## Mulai cepat
 
 1. Pasang plugin-nya lalu jalankan game dalam mode **Dengan mod**. Studio Foto butuh Stellar
-   2.36.0 atau yang lebih baru.
+   2.37.0 atau yang lebih baru.
 2. Tekan **Shift+F10** untuk membuka panel Studio Foto.
 3. Tekan **F10** (atau **Tangkap** di bagian bawah panel) untuk mengambil foto. Foto disimpan ke
    folder screenshot-mu (Tangkap → Simpan ke).

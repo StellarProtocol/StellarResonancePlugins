@@ -7,7 +7,7 @@ anyone, shoot in portrait or square, add looks and lights — then save a high-r
 
 ## Quick start
 
-1. Install the plugin and launch the game **Modded**. Photo Studio needs Stellar 2.36.0 or newer.
+1. Install the plugin and launch the game **Modded**. Photo Studio needs Stellar 2.37.0 or newer.
 2. Press **Shift+F10** to open the Photo Studio panel.
 3. Press **F10** (or **Capture** at the bottom of the panel) to take a photo. Photos are saved to your screenshots
    folder (Capture → Save to).
