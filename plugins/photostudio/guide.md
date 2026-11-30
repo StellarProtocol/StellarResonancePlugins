@@ -57,6 +57,14 @@ own photo screen:
   **Party**, **Other players** and **Monsters** (including boss warning areas). Scenery like waterfalls and lamps is never
   hidden. A few effects the game doesn't link to anyone always stay visible.
 
+**Specific people**, right under **People**, hides chosen people. With **Hide these**, open **Pick someone to hide** and
+choose from the people near you; they are hidden on top of whatever the switches hide, and ✕ takes someone off the list.
+With **Show only these**, open **Pick someone to keep**: everyone else is hidden, including people who arrive later. The
+**People** switches dim while it is on, and monsters still follow **Enemy**. Pets and summons follow their owner.
+Someone who walks away stays on the list in grey, marked **away**, and is hidden again when they come back. Posing
+someone shows them again. Only your screen changes, and photos leave hidden people out. The lists clear when the scene
+ends, when you change area, when you press **Show all** or when you close Photo Studio.
+
 These apply while the panel is open and in every photo. **When the free camera starts** picks what is hidden as soon as
 the free camera turns on: **Game HUD**, **Nameplates**, **Other players**, **Me** and **Effects** (Effects follows the
 Effects switches above). They stay hidden while a scene is set (frozen or people posed), and come back when you reset
@@ -124,6 +132,9 @@ Press **Alt+F10** (or **Start free camera** in the Camera section) to take contr
 skill and effect, and your own character. Leaving the free camera keeps the world paused; press **Unfreeze** or
 **Space** again to resume. The game keeps running on the server: a fight goes on, and anything that happened shows when
 you unfreeze. A monster killed while frozen stays on screen until you unfreeze.
+
+While frozen, the game's own menus (such as the side panels of its photo mode) open and close normally, and a pose or
+**Moment** you pick shows right away.
 
 **Time of day** in the same panel pins the in-world clock to the **Hour** you choose — while **Composing** or
 **Always**. Only your game is affected.

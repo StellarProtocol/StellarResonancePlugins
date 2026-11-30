@@ -2,7 +2,7 @@
   "id": "photostudio",
   "name": "Photo Studio",
   "description": "Take beautiful screenshots: a free camera, freeze the whole scene, pose anyone, portrait and square photos, looks and lights, hide anything the game's photo screen can hide — and ReShade.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "dll": "Stellar.PhotoStudio.dll",
   "author": "Stellar",
   "tags": [
@@ -29,25 +29,21 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.36.0",
+  "minModSystemVersion": "2.37.0",
   "date": "2026-11-30",
   "changelog": {
     "added": [
-      "A new look for Photo Studio: one panel with seven sections down the left side: Capture, Hide, Camera, Pose, Lights, Look and ReShade.",
-      "Your saved looks sit in a bar at the top of the Look section. Step through them with ‹ ›, or save the current one.",
-      "A Keys button at the bottom of the panel lists the free camera's keys.",
-      "Lights and Pose: pick a person from a list you can search by typing. People nearby are listed nearest first, and a dot marks anyone who already has a light or a pose.",
-      "Expression: pick an expression from a searchable list.",
-      "Pose list: every pose in the game, not only the ones you have unlocked. Filter by All, Mine or NPC; poses you don't own are marked \"not owned\". Poses only show on your screen."
+      "Hide › Specific people: pick people to hide, or switch to Show only these to keep just the people you picked and hide everyone else, including people who arrive later.",
+      "Hidden people stay out of your photos, and pets and summons follow their owner.",
+      "Someone who walks away stays on the list and is hidden again when they come back.",
+      "It only changes your own screen, and the list clears when the scene ends or you change area."
     ],
     "changed": [
-      "Some settings moved: field of view is in Camera › Lens, photo quality is in Capture, time of day is in Camera › Scene, and posing has its own Pose section.",
-      "Closing Photo Studio or deleting a look now asks you to confirm in a small window. Esc closes the Keys and More pop-ups.",
-      "The panel opens at its new size and position the first time. Move it again if you had placed it somewhere else.",
-      "Needs Stellar 2.36.0."
+      "Needs Stellar 2.37.0."
     ],
     "fixed": [
-      "Photos now keep the glow from bright light, such as a rim light on hair, just like the live view."
+      "While the scene is frozen, the game's own menus, such as the photo mode's side panels, open and close normally instead of getting stuck halfway.",
+      "A pose or moment you pick while the scene is frozen now shows right away."
     ],
     "removed": []
   },
@@ -62,21 +58,17 @@
       ],
       "changelog": {
         "added": [
-          "フォトスタジオの新しいデザイン: 左側に7つのセクション(撮影、非表示、カメラ、ポーズ、ライト、ルック、ReShade)が並ぶ1つのパネルになりました。",
-          "保存したルックはルックセクション上部のバーに並びます。‹ › で切り替えたり、今の状態を保存したりできます。",
-          "パネル下部の「キー」ボタンで、フリーカメラのキー一覧を表示できます。",
-          "ライトとポーズ: 人物を、文字を入力して検索できるリストから選べるようになりました。近くの人が近い順に並び、ライトやポーズが設定済みの人には点が付きます。",
-          "表情: 検索できるリストから表情を選べるようになりました。",
-          "ポーズ一覧: 解放済みのものだけでなく、ゲーム内のすべてのポーズを使えるようになりました。「すべて」「所持」「NPC」で絞り込めて、持っていないポーズには「未所持」と表示されます。ポーズは自分の画面にだけ表示されます。"
+          "非表示 › 特定のキャラクター: 隠したい人を選べるほか、「この人だけ表示」に切り替えると選んだ人だけを残し、あとから来た人も含めてほかの全員を隠せます。",
+          "隠した人は写真にも写りません。ペットや召喚物は持ち主に合わせて隠れます。",
+          "遠くへ行った人もリストに残り、戻ってくるとまた隠れます。",
+          "変わるのは自分の画面だけで、リストはシーンが終わるかエリアを移動すると消えます。"
         ],
         "changed": [
-          "一部の設定の場所が変わりました: 視野角は「カメラ › レンズ」、写真の品質は「撮影」、時刻は「カメラ › シーン」にあり、ポーズは専用の「ポーズ」セクションになりました。",
-          "フォトスタジオを閉じるときやルックを削除するときは、小さなウィンドウで確認するようになりました。Esc で「キー」と「その他」のポップアップを閉じられます。",
-          "初回はパネルが新しいサイズと位置で開きます。別の場所に置いていた場合は、もう一度移動してください。",
-          "Stellar 2.36.0 が必要です。"
+          "Stellar 2.37.0 が必要です。"
         ],
         "fixed": [
-          "写真でも、髪のリムライトなど明るい光の輝きがライブ画面と同じように残るようになりました。"
+          "シーンの停止中も、フォトモードのサイドパネルなどゲーム本体のメニューが途中で止まらず、普通に開閉するようになりました。",
+          "停止中に選んだポーズや瞬間が、すぐに反映されるようになりました。"
         ]
       }
     },
@@ -90,21 +82,17 @@
       ],
       "changelog": {
         "added": [
-          "หน้าตาใหม่ของสตูดิโอภาพถ่าย: รวมเป็นแผงเดียวที่มี 7 หมวดเรียงทางซ้าย ได้แก่ ถ่ายภาพ ซ่อน กล้อง ท่าทาง แสงไฟ โทนภาพ และ ReShade",
-          "โทนภาพที่บันทึกไว้จะอยู่ในแถบด้านบนของหมวดโทนภาพ กด ‹ › เพื่อเลื่อนดู หรือบันทึกโทนภาพปัจจุบัน",
-          "ปุ่ม ปุ่มลัด ที่ด้านล่างของแผงจะแสดงปุ่มทั้งหมดของกล้องอิสระ",
-          "แสงไฟ และ ท่าทาง: เลือกคนจากรายการที่พิมพ์ค้นหาได้ คนที่อยู่ใกล้จะเรียงจากใกล้ไปไกล และมีจุดบอกว่าใครมีแสงไฟหรือท่าทางอยู่แล้ว",
-          "สีหน้า: เลือกสีหน้าจากรายการที่ค้นหาได้",
-          "รายการท่าทาง: ใช้ได้ทุกท่าในเกม ไม่ใช่แค่ท่าที่ปลดล็อกแล้ว กรองได้ด้วย ทั้งหมด, ของฉัน หรือ NPC และท่าที่ยังไม่มีจะขึ้นว่า \"ยังไม่มี\" ท่าทางจะแสดงบนหน้าจอของคุณเท่านั้น"
+          "ซ่อน › เฉพาะบางคน: เลือกคนที่จะซ่อน หรือสลับเป็น แสดงเฉพาะคนเหล่านี้ เพื่อให้เหลือแค่คนที่เลือกไว้และซ่อนคนอื่นทั้งหมด รวมถึงคนที่มาทีหลัง",
+          "คนที่ซ่อนไว้จะไม่ติดในภาพถ่าย และสัตว์เลี้ยงกับสิ่งที่อัญเชิญจะเป็นไปตามเจ้าของ",
+          "คนที่เดินออกไปไกลจะยังอยู่ในรายการ และจะถูกซ่อนอีกครั้งเมื่อกลับมา",
+          "มีผลเฉพาะบนหน้าจอของคุณ และรายการจะถูกล้างเมื่อจบฉากหรือย้ายพื้นที่"
         ],
         "changed": [
-          "การตั้งค่าบางอย่างย้ายที่: มุมมอง (FOV) อยู่ใน กล้อง › เลนส์ คุณภาพอยู่ใน ถ่ายภาพ เวลาในเกมอยู่ใน กล้อง › ฉาก และท่าทางมีหมวด ท่าทาง ของตัวเอง",
-          "เมื่อปิดสตูดิโอภาพถ่ายหรือลบโทนภาพ จะมีหน้าต่างเล็กๆ ถามยืนยันก่อน และกด Esc เพื่อปิดป๊อปอัป ปุ่มลัด และ เพิ่มเติม ได้",
-          "ครั้งแรกแผงจะเปิดในขนาดและตำแหน่งใหม่ ถ้าเคยวางไว้ที่อื่น ให้ย้ายอีกครั้ง",
-          "ต้องใช้ Stellar 2.36.0"
+          "ต้องใช้ Stellar 2.37.0"
         ],
         "fixed": [
-          "ภาพถ่ายจะเก็บแสงเรืองจากแสงสว่างจ้า เช่น แสงขอบที่ผม ได้เหมือนกับที่เห็นบนจอแล้ว"
+          "ระหว่างหยุดภาพ เมนูของเกมเอง เช่น แผงด้านข้างของโหมดถ่ายภาพ จะเปิดปิดได้ตามปกติ ไม่ค้างกลางทางอีกต่อไป",
+          "ท่าทางหรือจังหวะที่เลือกระหว่างหยุดภาพจะแสดงผลทันที"
         ]
       }
     },
@@ -118,21 +106,17 @@
       ],
       "changelog": {
         "added": [
-          "Tampilan baru Studio Foto: satu panel dengan tujuh bagian di sisi kiri: Tangkap, Sembunyi, Kamera, Gaya, Cahaya, Tampilan dan ReShade.",
-          "Tampilan yang kamu simpan ada di bilah atas bagian Tampilan. Gulir dengan ‹ ›, atau simpan yang sekarang.",
-          "Tombol Tombol di bawah panel menampilkan semua tombol kamera bebas.",
-          "Cahaya dan Gaya: pilih orang dari daftar yang bisa dicari dengan mengetik. Orang di dekatmu diurutkan dari yang terdekat, dan titik menandai siapa yang sudah punya cahaya atau gaya.",
-          "Ekspresi: pilih ekspresi dari daftar yang bisa dicari.",
-          "Daftar gaya: semua gaya di game, bukan hanya yang sudah kamu buka. Saring dengan Semua, Milikku atau NPC; gaya yang belum kamu miliki ditandai \"belum dimiliki\". Gaya hanya terlihat di layarmu."
+          "Sembunyi › Orang tertentu: pilih orang yang ingin disembunyikan, atau beralih ke Tampilkan hanya ini untuk menyisakan orang pilihanmu saja dan menyembunyikan semua orang lain, termasuk yang datang belakangan.",
+          "Orang yang disembunyikan tidak muncul di fotomu, dan peliharaan serta panggilan mengikuti pemiliknya.",
+          "Orang yang pergi menjauh tetap ada di daftar dan disembunyikan lagi saat kembali.",
+          "Hanya mengubah layarmu sendiri, dan daftarnya dikosongkan saat adegan berakhir atau kamu pindah area."
         ],
         "changed": [
-          "Beberapa pengaturan pindah: sudut pandang ada di Kamera › Lensa, kualitas foto di Tangkap, waktu di Kamera › Adegan, dan pose punya bagian Gaya sendiri.",
-          "Menutup Studio Foto atau menghapus tampilan sekarang meminta konfirmasi di jendela kecil. Esc menutup pop-up Tombol dan Lainnya.",
-          "Pertama kali, panel terbuka dengan ukuran dan posisi barunya. Pindahkan lagi kalau sebelumnya kamu menaruhnya di tempat lain.",
-          "Butuh Stellar 2.36.0."
+          "Butuh Stellar 2.37.0."
         ],
         "fixed": [
-          "Foto sekarang tetap menyimpan pendar dari cahaya terang, seperti cahaya tepi di rambut, sama seperti tampilan langsung."
+          "Saat adegan dibekukan, menu game itu sendiri, seperti panel samping mode foto, kini terbuka dan tertutup dengan normal, tidak lagi macet di tengah jalan.",
+          "Pose atau momen yang kamu pilih saat adegan dibekukan kini langsung terlihat."
         ]
       }
     },
@@ -145,21 +129,17 @@
       ],
       "changelog": {
         "added": [
-          "Bagong itsura ng Photo Studio: isang panel na may pitong seksyon sa kaliwa: Kuha, Itago, Kamera, Postura, Ilaw, Itsura at ReShade.",
-          "Nasa bar sa itaas ng seksyong Itsura ang mga naka-save mong look. Lumipat sa mga ito gamit ang ‹ ›, o i-save ang kasalukuyan.",
-          "Ipinapakita ng button na Mga key sa ibaba ng panel ang lahat ng key ng free camera.",
-          "Ilaw at Postura: pumili ng tao mula sa listahang mahahanap mo sa pag-type. Nakaayos ang mga nasa malapit mula sa pinakamalapit, at may tuldok ang sinumang may ilaw o postura na.",
-          "Ekspresyon: pumili ng ekspresyon mula sa listahang mahahanap.",
-          "Listahan ng postura: lahat ng postura sa laro, hindi lang ang mga na-unlock mo. I-filter ayon sa Lahat, Akin o NPC; may markang \"wala pa\" ang mga posturang wala ka pa. Sa screen mo lang makikita ang mga postura."
+          "Itago › Mga partikular na tao: pumili ng mga taong itatago, o lumipat sa Ipakita lang ang mga ito para matira lang ang mga pinili mo at maitago ang lahat ng iba, pati ang mga darating mamaya.",
+          "Hindi kasama sa mga litrato mo ang mga nakatagong tao, at sumusunod ang mga pet at summon sa may-ari nila.",
+          "Ang taong lumayo ay nananatili sa listahan at itinatago ulit pagbalik niya.",
+          "Sa screen mo lang ito may epekto, at nabubura ang listahan kapag natapos ang eksena o lumipat ka ng lugar."
         ],
         "changed": [
-          "May mga setting na lumipat: ang field of view ay nasa Kamera › Lente, ang kalidad ng litrato ay nasa Kuha, ang oras ay nasa Kamera › Eksena, at may sariling seksyong Postura na ang pag-pose.",
-          "Kapag isinara ang Photo Studio o nagbura ng look, magtatanong muna ito sa isang maliit na window. Isinasara ng Esc ang mga pop-up na Mga key at Iba pa.",
-          "Sa unang bukas, lalabas ang panel sa bago nitong laki at puwesto. Ilipat itong muli kung inilagay mo ito sa ibang lugar dati.",
-          "Kailangan ng Stellar 2.36.0."
+          "Kailangan ng Stellar 2.37.0."
         ],
         "fixed": [
-          "Nananatili na sa mga litrato ang liwanag mula sa maliwanag na ilaw, gaya ng rim light sa buhok, tulad ng nakikita mo nang live."
+          "Habang naka-freeze ang eksena, normal nang nagbubukas at nagsasara ang sariling mga menu ng laro, gaya ng mga side panel ng photo mode, sa halip na maipit sa kalagitnaan.",
+          "Agad nang lumalabas ang pose o sandaling pinili mo habang naka-freeze ang eksena."
         ]
       }
     },
@@ -173,29 +153,25 @@
       ],
       "changelog": {
         "added": [
-          "포토 스튜디오의 새로운 디자인: 왼쪽에 7개 섹션(촬영, 숨김, 카메라, 포즈, 조명, 룩, ReShade)이 있는 하나의 패널로 바뀌었습니다.",
-          "저장한 룩은 룩 섹션 위쪽 바에 있습니다. ‹ › 로 넘겨 보거나 현재 상태를 저장할 수 있습니다.",
-          "패널 아래쪽의 단축키 버튼으로 자유 카메라의 키 목록을 볼 수 있습니다.",
-          "조명과 포즈: 입력해서 검색할 수 있는 목록에서 인물을 고를 수 있습니다. 가까운 사람부터 순서대로 표시되고, 이미 조명이나 포즈가 있는 사람에게는 점이 붙습니다.",
-          "표정: 검색할 수 있는 목록에서 표정을 고를 수 있습니다.",
-          "포즈 목록: 해금한 포즈뿐 아니라 게임의 모든 포즈를 쓸 수 있습니다. 전체, 보유, NPC로 거를 수 있고, 갖고 있지 않은 포즈에는 \"미보유\"가 표시됩니다. 포즈는 내 화면에서만 보입니다."
+          "숨김 › 특정 캐릭터: 숨길 사람을 고르거나, 이 사람만 표시로 바꿔 고른 사람만 남기고 나중에 온 사람까지 나머지를 모두 숨길 수 있습니다.",
+          "숨긴 사람은 사진에도 나오지 않으며, 펫과 소환수는 주인을 따라갑니다.",
+          "멀리 간 사람도 목록에 남아 있다가 돌아오면 다시 숨겨집니다.",
+          "내 화면에만 적용되며, 씬이 끝나거나 지역을 옮기면 목록이 비워집니다."
         ],
         "changed": [
-          "일부 설정의 위치가 바뀌었습니다: 시야각은 카메라 › 렌즈, 사진 품질은 촬영, 시간대는 카메라 › 씬에 있고, 포즈는 별도의 포즈 섹션이 생겼습니다.",
-          "포토 스튜디오를 닫거나 룩을 삭제할 때 작은 창에서 확인을 묻습니다. Esc 로 단축키와 더 보기 팝업을 닫을 수 있습니다.",
-          "처음에는 패널이 새로운 크기와 위치로 열립니다. 다른 곳에 두었다면 다시 옮겨 주세요.",
-          "Stellar 2.36.0 이 필요합니다."
+          "Stellar 2.37.0 이 필요합니다."
         ],
         "fixed": [
-          "사진에서도 머리카락의 림 라이트처럼 밝은 빛의 번짐이 실시간 화면과 똑같이 남습니다."
+          "씬 일시정지 중에도 사진 모드의 사이드 패널 같은 게임 자체 메뉴가 중간에 멈추지 않고 정상적으로 열리고 닫힙니다.",
+          "일시정지 중에 고른 포즈나 순간이 바로 반영됩니다."
         ]
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarPhotoStudioPlugin.git",
-  "commit": "08067012959ab4dc395d261f8f73f69f71945a29",
+  "commit": "0aa6f016ba3d09da7958ff62c9d3f4f71994d8f8",
   "projectPath": ".",
-  "tag": "v2.0.0",
+  "tag": "v2.1.0",
   "dependencies": [
     {
       "id": "reshade",

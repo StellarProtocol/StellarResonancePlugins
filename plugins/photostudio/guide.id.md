@@ -66,6 +66,17 @@ itu sendiri:
   **Monster** (termasuk area peringatan bos). Scenery seperti air terjun dan lampu tidak pernah
   disembunyikan. Beberapa efek yang tidak dikaitkan game dengan siapa pun tetap selalu terlihat.
 
+**Orang tertentu**, tepat di bawah **Orang**, menyembunyikan orang pilihanmu. Dengan **Sembunyikan
+ini**, buka **Pilih orang yang disembunyikan** dan pilih dari orang-orang di dekatmu; mereka
+disembunyikan di samping apa pun yang disembunyikan sakelar, dan ✕ mengeluarkan seseorang dari
+daftar. Dengan **Tampilkan hanya ini**, buka **Pilih orang yang ditampilkan**: semua orang di luar
+daftar disembunyikan, termasuk yang datang belakangan. Sakelar **Orang** meredup selama mode ini
+aktif, dan monster tetap mengikuti sakelar **Musuh**. Peliharaan dan panggilan mengikuti pemiliknya.
+Orang yang pergi menjauh tetap ada di daftar berwarna abu-abu dengan tanda **jauh**, dan
+disembunyikan lagi saat kembali. Memberi pose pada seseorang membuatnya tampil lagi. Hanya layarmu
+yang berubah, dan foto tidak menyertakan orang yang disembunyikan. Daftar dikosongkan saat adegan
+berakhir, saat kamu pindah area, saat menekan **Tampilkan semua**, atau saat menutup Studio Foto.
+
 Ini berlaku selama panel terbuka dan di setiap foto. **Saat kamera bebas dimulai** memilih apa
 yang langsung disembunyikan begitu kamera bebas dinyalakan: **HUD game**, **Papan nama**,
 **Pemain lain**, **Saya** dan **Efek** (Efek mengikuti switch Efek di atas). Semuanya tetap
@@ -146,6 +157,9 @@ semua orang, semua skill dan efek, dan karaktermu sendiri. Keluar dari kamera be
 dunia tetap beku; tekan **Lanjutkan** atau **Space** lagi untuk melanjutkan. Game tetap berjalan
 di server: pertarungan terus berlangsung, dan apa pun yang terjadi akan terlihat saat kamu
 melanjutkan. Monster yang terbunuh saat beku tetap ada di layar sampai kamu melanjutkan.
+
+Saat beku, menu game itu sendiri (seperti panel samping mode foto game) terbuka dan tertutup dengan
+normal, dan pose atau **Momen** yang kamu pilih langsung terlihat.
 
 **Waktu** di panel yang sama mengunci jam dunia game ke **Jam** yang kamu pilih — saat
 **Menyusun** atau **Selalu**. Hanya game-mu yang terpengaruh.

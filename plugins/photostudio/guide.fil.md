@@ -71,6 +71,17 @@ laro:
   eksenang bagay tulad ng talon at lampara. Lagi pang nakikita ang ilang effect na hindi
   iniuugnay ng laro kaninuman.
 
+Itinatago ng **Mga partikular na tao**, sa ilalim mismo ng **Mga tao**, ang mga taong pipiliin mo.
+Sa **Itago ang mga ito**, buksan ang **Pumili ng itatago** at pumili mula sa mga taong malapit sa
+iyo; itinatago sila bukod pa sa itinatago ng mga switch, at inaalis ng ✕ ang isang tao sa listahan.
+Sa **Ipakita lang ang mga ito**, buksan ang **Pumili ng ipapakita**: itinatago ang lahat ng wala sa
+listahan, pati ang mga darating mamaya. Lumalabo ang mga switch ng **Mga tao** habang naka-on ito,
+at sumusunod pa rin ang mga monster sa **Kalaban**. Sumusunod ang mga pet at summon sa may-ari nila.
+Ang taong lumayo ay nananatili sa listahan na kulay abo at may markang **malayo**, at itinatago ulit
+pagbalik niya. Lumalabas ulit ang taong pino-pose mo. Screen mo lang ang nagbabago, at wala sa mga
+litrato ang mga nakatago. Nabubura ang mga listahan kapag natapos ang eksena, lumipat ka ng lugar,
+pinindot mo ang **Ipakita lahat**, o isinara mo ang Photo Studio.
+
 Ikinakapit ang mga ito habang bukas ang panel at sa bawat litrato. Pinipili ng **Pagsimula ng free
 camera** kung ano ang itatago sa sandaling mag-on ang free camera: **HUD ng laro**, **Mga
 nameplate**, **Ibang player**, **Ako** at **Mga effect** (sinusunod ng Mga effect ang mga switch
@@ -161,6 +172,9 @@ pag-pause sa video. Nanatiling frozen ang mundo kahit umalis ka sa free camera; 
 **Ituloy** o **Space** ulit para magpatuloy. Patuloy na tumatakbo ang laro sa server: tumutuloy
 ang labanan, at anumang nangyari ay makikita mo pagkatapos mong magpatuloy. Nananatili sa
 screen ang monster na napatay habang frozen hanggang sa magpatuloy ka.
+
+Habang frozen, normal na nagbubukas at nagsasara ang sariling mga menu ng laro (gaya ng mga side
+panel ng photo mode ng laro), at agad na lumalabas ang pose o **Sandali** na pipiliin mo.
 
 Ipinipirmi ng **Oras** sa parehong panel ang orasan ng mundo sa oras na pipiliin mo sa slider na
 **Oras** — sa mode na **Habang kumukuha** o **Palagi**. Ang laro mo lang ang naaapektuhan.
