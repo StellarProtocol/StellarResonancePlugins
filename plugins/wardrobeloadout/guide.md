@@ -51,6 +51,21 @@ Each outfit remembers which pieces you hid (like a hat) and hides them again whe
 before version 1.5.0 don't have this yet: wear the outfit with the pieces shown or hidden the way you want,
 then press **Refresh** → **Replace** on its row once.
 
+## Colours and Dyeing Schemes
+
+Each outfit also remembers the colours of its pieces. When you wear it, Wardrobe puts back the matching
+**Dyeing Scheme** you've saved on each piece.
+
+- It's free: it never spends dye currency and never saves Dyeing Schemes for you — it only uses the ones
+  you've saved.
+- If no saved Dyeing Scheme matches a piece anymore, that piece keeps its current colour and a short notice
+  tells you.
+- **Worn** checks colours too: two outfits with the same pieces in different colours aren't both marked
+  **Worn**, and re-dyeing a piece you're wearing clears the marker until you wear the outfit again.
+
+Outfits saved before version 1.6.0 keep working as before, without colours: wear the outfit in the colours
+you want, then press **Refresh** → **Replace** on its row once (or save it again).
+
 ## Notes
 
 - Outfits are saved **per character**.

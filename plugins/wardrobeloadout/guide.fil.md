@@ -56,6 +56,23 @@ mga ito kapag isinuot mo ito. Wala pa nito ang mga kasuotang na-save bago ang be
 kasuotan na nakikita o nakatago ang mga piraso ayon sa gusto mo, pagkatapos ay pindutin nang isang beses
 ang **Refresh** → **Palitan** sa row nito.
 
+## Mga kulay at Dyeing Scheme
+
+Naaalala rin ng bawat kasuotan ang kulay ng mga piraso nito. Kapag isinuot mo ito, ilalapat muli ng Wardrobe
+ang tugmang **Dyeing Scheme** na na-save mo sa bawat piraso.
+
+- Libre ito: hindi ito gumagastos ng dye currency at hindi ito nagse-save ng Dyeing Scheme para sa iyo —
+  ginagamit lang nito ang mga na-save mo.
+- Kung wala nang tugmang naka-save na Dyeing Scheme para sa isang piraso, mananatili sa kasalukuyang kulay
+  ang pirasong iyon at may lalabas na maikling abiso.
+- Tinitingnan din ng **Suot** ang mga kulay: hindi parehong minamarkahang **Suot** ang dalawang kasuotang
+  pareho ang mga piraso pero magkaiba ang kulay, at nawawala ang marka kapag ni-re-dye mo ang isang pirasong
+  suot mo hanggang isuot mo ulit ang kasuotan.
+
+Gumagana pa rin gaya ng dati ang mga kasuotang na-save bago ang bersyon 1.6.0, pero walang kulay: isuot ang
+kasuotan sa mga kulay na gusto mo, pagkatapos ay pindutin nang isang beses ang **Refresh** → **Palitan** sa
+row nito (o i-save itong muli).
+
 ## Mga Paalala
 
 - Naka-save ang mga kasuotan **kada character**.
