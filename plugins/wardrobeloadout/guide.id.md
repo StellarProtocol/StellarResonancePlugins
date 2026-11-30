@@ -53,6 +53,22 @@ memakainya. Kostum yang disimpan sebelum versi 1.5.0 belum punya info ini: pakai
 yang ditampilkan atau disembunyikan sesuai keinginanmu, lalu tekan **Segarkan** → **Ganti** pada barisnya
 sekali.
 
+## Warna dan Skema Pewarnaan
+
+Setiap kostum juga mengingat warna bagian-bagiannya. Saat kamu memakainya, Wardrobe menerapkan lagi
+**Skema Pewarnaan** cocok yang sudah kamu simpan di setiap bagian.
+
+- Gratis: tidak pernah memakai mata uang pewarna dan tidak pernah menyimpan Skema Pewarnaan untukmu — hanya
+  memakai yang sudah kamu simpan.
+- Jika tidak ada lagi Skema Pewarnaan tersimpan yang cocok untuk suatu bagian, bagian itu tetap memakai
+  warnanya sekarang dan muncul pemberitahuan singkat.
+- **Dipakai** juga memeriksa warna: dua kostum dengan bagian yang sama tetapi warna berbeda tidak sama-sama
+  ditandai **Dipakai**, dan mewarnai ulang bagian yang sedang kamu pakai menghapus tanda itu sampai kamu
+  memakai kostumnya lagi.
+
+Kostum yang disimpan sebelum versi 1.6.0 tetap berfungsi seperti biasa, tanpa warna: pakai kostum itu dengan
+warna yang kamu inginkan, lalu tekan **Segarkan** → **Ganti** pada barisnya sekali (atau simpan ulang).
+
 ## Catatan
 
 - Kostum disimpan **per karakter**.

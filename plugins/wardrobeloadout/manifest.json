@@ -2,7 +2,7 @@
   "id": "wardrobeloadout",
   "name": "Wardrobe",
   "description": "Save your worn outfits and switch between them instantly by hotkey or menu, with a live 3D preview.",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "dll": "Stellar.WardrobeLoadout.dll",
   "author": "Stellar",
   "tags": [
@@ -25,23 +25,17 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.31.0",
-  "date": "2026-11-13",
+  "date": "2026-11-30",
   "changelog": {
     "added": [
-      "A new look for the Wardrobe window, with a Wear button on every outfit and a Worn marker on the one you have on.",
-      "Each outfit now remembers which pieces you hide (like a hat) and brings that back when you wear it.",
-      "The preview shows each outfit exactly as saved, including hidden pieces, and can show your weapon in the outfit's weapon skin.",
-      "Hotkey badges show the key you actually bound.",
-      "Drag an outfit to change its place in the list."
+      "Outfits now remember each piece's colours: when you switch outfits, Wardrobe puts back the matching Dyeing Scheme you've saved on that piece. It's free — it never spends dye currency or saves Dyeing Schemes for you.",
+      "If no saved Dyeing Scheme matches anymore, that piece keeps its current colour and a short notice tells you."
     ],
     "changed": [
-      "Click Worn to put the same outfit on again, for example after changing dyes.",
-      "Delete and Replace ask first, and ignore a too-quick second click so an outfit can't be deleted by accident.",
-      "A new wardrobe icon.",
-      "Requires Stellar 2.31.0 or newer."
+      "Important: outfits saved before this update don't have their colours yet, so Wardrobe can't restore them. Wear each outfit with the colours you want, then press its Update button (or save it again) once. Until then they keep working as before."
     ],
     "fixed": [
-      "Worn now marks the right outfit when two outfits share the same pieces but hide different ones."
+      "Worn now checks colours too: two outfits with the same pieces in different colours are no longer both marked Worn, and re-dyeing a piece you're wearing clears the marker until you wear the outfit again."
     ],
     "removed": []
   },
@@ -55,20 +49,14 @@
       ],
       "changelog": {
         "added": [
-          "ワードローブウィンドウのデザインを一新しました。すべての衣装に「着る」ボタンがあり、今着ている衣装には「着用中」の印が付きます。",
-          "衣装ごとに非表示にしたパーツ（帽子など）を記憶し、その衣装を着るときに元どおりにします。",
-          "プレビューは非表示のパーツも含めて保存したとおりに衣装を表示し、武器を衣装の武器スキンで表示することもできます。",
-          "ホットキーのバッジに、実際に割り当てたキーが表示されます。",
-          "衣装をドラッグして、リスト内の位置を変えられます。"
+          "衣装がパーツごとの色を記憶するようになりました。衣装を切り替えると、そのパーツに保存してある一致する染色プランをもう一度適用します。無料で、染色用の通貨を消費したり、染色プランを勝手に保存したりすることはありません。",
+          "一致する染色プランが保存されていない場合、そのパーツは今の色のままになり、短いお知らせが表示されます。"
         ],
         "changed": [
-          "「着用中」をクリックすると同じ衣装をもう一度着られます（染色を変えた後など）。",
-          "削除と上書きは実行前に確認し、速すぎる2回目のクリックは無視するので、誤って衣装を削除することはありません。",
-          "新しいワードローブのアイコン。",
-          "Stellar 2.31.0 以降が必要です。"
+          "重要：このアップデートより前に保存した衣装には色がまだ記録されていないため、色は復元されません。好きな色で衣装を着てから、その衣装の「更新」ボタンを一度押してください（保存し直しても構いません）。それまでは、これまでどおり使えます。"
         ],
         "fixed": [
-          "同じパーツで非表示にしたパーツだけが違う2つの衣装があっても、「着用中」が正しい衣装に付くようになりました。"
+          "「着用中」が色も確認するようになりました。パーツが同じで色だけが違う2つの衣装が両方とも「着用中」になることはなくなり、着ているパーツを染め直すと、その衣装をもう一度着るまで印が外れます。"
         ],
         "removed": []
       }
@@ -82,20 +70,14 @@
       ],
       "changelog": {
         "added": [
-          "หน้าต่างตู้เสื้อผ้าโฉมใหม่ มีปุ่มสวมในทุกชุด และมีป้ายสวมอยู่บนชุดที่คุณสวมอยู่",
-          "แต่ละชุดจะจำชิ้นที่คุณซ่อนไว้ (เช่น หมวก) และซ่อนให้เหมือนเดิมเมื่อคุณสวมชุดนั้น",
-          "พรีวิวแสดงแต่ละชุดตรงตามที่บันทึกไว้ รวมถึงชิ้นที่ซ่อนไว้ และแสดงอาวุธของคุณด้วยสกินอาวุธของชุดนั้นได้",
-          "ป้ายปุ่มลัดแสดงปุ่มที่คุณผูกไว้จริง",
-          "ลากชุดเพื่อเปลี่ยนตำแหน่งในรายการ"
+          "ชุดจะจำสีของแต่ละชิ้นแล้ว เมื่อคุณสลับชุด ตู้เสื้อผ้าจะใช้แผนการย้อมสีที่ตรงกันซึ่งคุณบันทึกไว้กับชิ้นนั้นให้อีกครั้ง ฟรี — ไม่ใช้สกุลเงินสำหรับย้อมสี และไม่บันทึกแผนการย้อมสีแทนคุณ",
+          "ถ้าไม่มีแผนการย้อมสีที่บันทึกไว้ที่ตรงกันแล้ว ชิ้นนั้นจะคงสีปัจจุบันไว้ และจะมีข้อความแจ้งสั้น ๆ"
         ],
         "changed": [
-          "คลิกสวมอยู่เพื่อสวมชุดเดิมอีกครั้ง เช่น หลังจากเปลี่ยนสีย้อม",
-          "การลบและการแทนที่จะถามก่อนเสมอ และไม่สนใจการคลิกครั้งที่สองที่เร็วเกินไป ชุดจึงไม่ถูกลบโดยไม่ตั้งใจ",
-          "ไอคอนตู้เสื้อผ้าใหม่",
-          "ต้องใช้ Stellar 2.31.0 ขึ้นไป"
+          "สำคัญ: ชุดที่บันทึกไว้ก่อนอัปเดตนี้ยังไม่มีข้อมูลสี ตู้เสื้อผ้าจึงคืนสีให้ไม่ได้ ให้สวมชุดด้วยสีที่ต้องการ แล้วกดปุ่มอัปเดตของชุดนั้นหนึ่งครั้ง (หรือบันทึกใหม่) ระหว่างนี้ชุดยังใช้ได้เหมือนเดิม"
         ],
         "fixed": [
-          "ป้ายสวมอยู่แสดงบนชุดที่ถูกต้องแล้ว เมื่อสองชุดมีชิ้นเหมือนกันแต่ซ่อนชิ้นต่างกัน"
+          "ป้ายสวมอยู่ตรวจสีด้วยแล้ว: สองชุดที่มีชิ้นเหมือนกันแต่สีต่างกันจะไม่ถูกแสดงว่าสวมอยู่พร้อมกันอีก และถ้าคุณย้อมสีชิ้นที่สวมอยู่ใหม่ ป้ายจะหายไปจนกว่าคุณจะสวมชุดนั้นอีกครั้ง"
         ],
         "removed": []
       }
@@ -108,20 +90,14 @@
       ],
       "changelog": {
         "added": [
-          "Tampilan baru untuk jendela Wardrobe, dengan tombol Pakai di setiap kostum dan tanda Dipakai pada kostum yang sedang kamu kenakan.",
-          "Setiap kostum kini mengingat bagian yang kamu sembunyikan (misalnya topi) dan mengembalikannya saat kamu memakainya.",
-          "Pratinjau menampilkan setiap kostum persis seperti saat disimpan, termasuk bagian yang disembunyikan, dan bisa menampilkan senjatamu dengan skin senjata kostum itu.",
-          "Lencana hotkey menampilkan tombol yang benar-benar kamu ikat.",
-          "Seret kostum untuk mengubah posisinya di daftar."
+          "Kostum kini mengingat warna setiap bagian: saat kamu berganti kostum, Wardrobe menerapkan lagi Skema Pewarnaan cocok yang sudah kamu simpan di bagian itu. Gratis — tidak pernah memakai mata uang pewarna atau menyimpan Skema Pewarnaan untukmu.",
+          "Jika tidak ada lagi Skema Pewarnaan tersimpan yang cocok, bagian itu tetap memakai warnanya sekarang dan muncul pemberitahuan singkat."
         ],
         "changed": [
-          "Klik Dipakai untuk memakai kostum yang sama lagi, misalnya setelah mengganti pewarna.",
-          "Hapus dan Ganti meminta konfirmasi dulu, dan mengabaikan klik kedua yang terlalu cepat sehingga kostum tidak terhapus tanpa sengaja.",
-          "Ikon wardrobe baru.",
-          "Memerlukan Stellar 2.31.0 atau yang lebih baru."
+          "Penting: kostum yang disimpan sebelum pembaruan ini belum menyimpan warnanya, jadi Wardrobe belum bisa memulihkannya. Pakai kostum dengan warna yang kamu mau, lalu tekan tombol Perbarui kostum itu sekali (atau simpan ulang). Sampai saat itu, kostum tetap berfungsi seperti biasa."
         ],
         "fixed": [
-          "Dipakai kini menandai kostum yang benar saat dua kostum memiliki bagian yang sama tetapi menyembunyikan bagian yang berbeda."
+          "Dipakai kini juga memeriksa warna: dua kostum dengan bagian yang sama tetapi warna berbeda tidak lagi sama-sama ditandai Dipakai, dan mewarnai ulang bagian yang sedang kamu pakai menghapus tanda itu sampai kamu memakai kostumnya lagi."
         ],
         "removed": []
       }
@@ -134,20 +110,14 @@
       ],
       "changelog": {
         "added": [
-          "Bagong itsura ng Wardrobe window, may Isuot na button sa bawat kasuotan at markang Suot sa kasuotang suot mo.",
-          "Naaalala na ng bawat kasuotan kung aling mga piraso ang itinatago mo (gaya ng sombrero) at ibinabalik iyon kapag isinuot mo ito.",
-          "Ipinapakita ng preview ang bawat kasuotan nang eksakto kung paano ito na-save, kasama ang mga nakatagong piraso, at kaya nitong ipakita ang armas mo gamit ang weapon skin ng kasuotan.",
-          "Ipinapakita ng mga hotkey badge ang key na talagang na-bind mo.",
-          "I-drag ang isang kasuotan para palitan ang puwesto nito sa listahan."
+          "Naaalala na ng mga kasuotan ang kulay ng bawat piraso: kapag lumipat ka ng kasuotan, ilalapat muli ng Wardrobe ang tugmang Dyeing Scheme na na-save mo sa pirasong iyon. Libre ito — hindi ito gumagastos ng dye currency at hindi ito nagse-save ng Dyeing Scheme para sa iyo.",
+          "Kung wala nang tugmang naka-save na Dyeing Scheme, mananatili sa kasalukuyang kulay ang pirasong iyon at may lalabas na maikling abiso."
         ],
         "changed": [
-          "I-click ang Suot para isuot muli ang parehong kasuotan, halimbawa pagkatapos magpalit ng dye.",
-          "Nagtatanong muna ang Burahin at Palitan, at hindi pinapansin ang masyadong mabilis na pangalawang click para hindi aksidenteng mabura ang isang kasuotan.",
-          "Bagong icon ng wardrobe.",
-          "Kailangan ng Stellar 2.31.0 o mas bago."
+          "Mahalaga: wala pang naitalang kulay ang mga kasuotang na-save bago ang update na ito, kaya hindi pa ito maibabalik ng Wardrobe. Isuot ang kasuotan sa kulay na gusto mo, saka pindutin nang isang beses ang Update button nito (o i-save itong muli). Hanggang doon, gumagana pa rin ito gaya ng dati."
         ],
         "fixed": [
-          "Tamang kasuotan na ang minamarkahan ng Suot kapag may dalawang kasuotang pareho ang mga piraso pero magkaiba ang itinatago."
+          "Tinitingnan na rin ng Suot ang mga kulay: hindi na parehong minamarkahang Suot ang dalawang kasuotang pareho ang mga piraso pero magkaiba ang kulay, at nawawala ang marka kapag ni-re-dye mo ang isang pirasong suot mo hanggang isuot mo ulit ang kasuotan."
         ],
         "removed": []
       }
@@ -161,28 +131,21 @@
       ],
       "changelog": {
         "added": [
-          "옷장 창이 새롭게 바뀌었습니다. 모든 의상에 착용 버튼이 있고, 지금 입고 있는 의상에는 착용 중 표시가 붙습니다.",
-          "각 의상이 숨긴 부위(모자 등)를 기억하고, 그 의상을 착용할 때 그대로 되돌려 줍니다.",
-          "미리보기가 숨긴 부위까지 포함해 저장한 그대로 의상을 보여 주며, 무기를 의상의 무기 스킨으로 표시할 수도 있습니다.",
-          "단축키 배지에 실제로 지정한 키가 표시됩니다.",
-          "의상을 드래그해 목록에서 위치를 바꿀 수 있습니다."
+          "의상이 부위별 색상을 기억합니다. 의상을 전환하면 해당 부위에 저장해 둔 일치하는 염색 프리셋을 다시 적용합니다. 무료이며, 염색 재화를 쓰거나 염색 프리셋을 대신 저장하지 않습니다.",
+          "일치하는 염색 프리셋이 더 이상 없으면 그 부위는 현재 색상을 유지하고 짧은 알림이 표시됩니다."
         ],
         "changed": [
-          "착용 중을 클릭하면 같은 의상을 다시 입습니다. 예를 들어 염색을 바꾼 뒤에 쓸 수 있습니다.",
-          "삭제와 교체는 먼저 확인을 요청하고, 너무 빠른 두 번째 클릭은 무시하므로 실수로 의상이 삭제되지 않습니다.",
-          "새로운 옷장 아이콘.",
-          "Stellar 2.31.0 이상이 필요합니다."
+          "중요: 이번 업데이트 이전에 저장한 의상에는 아직 색상이 기록되어 있지 않아 Wardrobe가 색상을 복원할 수 없습니다. 원하는 색상으로 의상을 입은 뒤 해당 의상의 업데이트 버튼을 한 번 눌러 주세요(다시 저장해도 됩니다). 그 전까지는 지금처럼 그대로 사용할 수 있습니다."
         ],
         "fixed": [
-          "두 의상의 부위가 같고 숨긴 부위만 다를 때도 착용 중 표시가 올바른 의상에 붙습니다."
+          "착용 중 표시가 색상도 확인합니다. 부위는 같고 색상만 다른 두 의상이 모두 착용 중으로 표시되지 않으며, 입고 있는 부위를 다시 염색하면 그 의상을 다시 입을 때까지 표시가 사라집니다."
         ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarWardrobeLoadout.git",
-  "commit": "5b11fd10bb9af74ef8fd800fc737b73780730dd4",
+  "commit": "2c1abf667d6188894a4bcc8bb06868f25b2f2525",
   "projectPath": ".",
-  "tag": "v1.5.0",
-  "capPriorVersionsAt": "2.30.0"
+  "tag": "v1.6.0"
 }
