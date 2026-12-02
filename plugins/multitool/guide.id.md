@@ -11,108 +11,109 @@ seketika, pertarungan lebih mulus, screensaver saat kamu sedang AFK, serta merap
 1. Pasang plugin-nya lalu jalankan game dalam mode **Dengan mod**.
 2. Masuk ke karakter, buka menu Stellar, lalu klik **MultiTool**.
 3. Klik kartu alat untuk membukanya. Tiap kartu menunjukkan apa yang sedang dilakukan alat itu saat ini.
+4. Jendela MultiTool tampil dalam bahasa yang kamu pilih di pengaturan Stellar. Kalau bahasanya diganti di sana, MultiTool langsung ikut berubah.
 
-## Mute Instruments (Bisukan instrumen)
+## Bisukan Instrumen
 
 Senyapkan instrumen pemain lain yang sedang tampil di dekatmu. Hanya nadanya yang hilang: pemainnya, animasinya, dan
 papan namanya tetap seperti biasa.
 
-![Mute Instruments (Bisukan instrumen)](media/band-mute.png)
+![Bisukan Instrumen](media/band-mute.png)
 
-- **Enable** (Aktifkan) menyalakan atau mematikan pembisuan.
+- **Aktifkan** menyalakan atau mematikan pembisuan.
 - **Mode** memilih cara kerja daftarmu:
-  - **Blacklist** (Daftar hitam): pemain di daftarmu dibisukan, yang lain bermain seperti biasa.
-  - **Whitelist** (Daftar putih): semua orang dibisukan kecuali pemain di daftarmu.
-- **Hearing now** (Terdengar sekarang) menampilkan semua orang yang sedang kamu dengar bermain. Klik nama untuk
+  - **Daftar hitam**: pemain di daftarmu dibisukan, yang lain bermain seperti biasa.
+  - **Daftar putih**: semua orang dibisukan kecuali pemain di daftarmu.
+- **Terdengar sekarang** menampilkan semua orang yang sedang kamu dengar bermain. Klik nama untuk
   menambahkannya ke daftarmu.
-- **Muted** (Dibisukan) / **Allowed** (Diizinkan) adalah daftar tersimpanmu. Klik nama untuk menghapusnya lagi.
-  **Unmute all** (Bunyikan semua) atau **Clear allow-list** (Kosongkan daftar izin) mengosongkan daftar.
+- **Dibisukan** / **Diizinkan** adalah daftar tersimpanmu. Klik nama untuk menghapusnya lagi.
+  **Bunyikan semua** atau **Hapus daftar izin** mengosongkan daftar.
 
 Daftarmu tetap tersimpan meski game ditutup, jadi pemain yang kamu bisukan tetap terbisukan saat mereka bermain di
 dekatmu lagi.
 
-## Auto-Accept Invites (Terima undangan otomatis)
+## Terima Undangan Otomatis
 
-Terima undangan dan permintaan secara otomatis. Tiap jenis punya tiga pilihan: **Off** (kamu jawab sendiri), **Listed** (hanya dari pemain di daftar) dan **Everyone** (dari siapa pun).
+Terima undangan dan permintaan secara otomatis. Tiap jenis punya tiga pilihan: **Mati** (kamu jawab sendiri), **Terdaftar** (hanya dari pemain di daftar) dan **Semua** (dari siapa pun).
 
-![Auto-Accept Invites (Terima undangan otomatis)](media/auto-accept.png)
+![Terima Undangan Otomatis](media/auto-accept.png)
 
 - **Party**: undangan party, dan permintaan bergabung ke party-mu.
-- **Social** (Sosial): ajakan emote bersama dan ajakan naik tunggangan bersama.
-- **Party leader requests** (Permintaan jadi pemimpin): anggota party meminta mengambil alih posisi pemimpin saat kamu yang memimpin.
-- Tiap pemain di daftar punya sakelar **Party**, **Social** dan **Leader** sendiri, yang dipakai saat jenis itu diatur ke **Listed**. Hapus pemain dengan **✕** di barisnya, atau kosongkan daftar dengan **Clear all** (Hapus semua).
+- **Sosial**: ajakan emote bersama dan ajakan naik tunggangan bersama.
+- **Permintaan ketua party**: anggota party meminta mengambil alih posisi ketua saat kamu yang memimpin.
+- Tiap pemain di daftar punya sakelar **Party**, **Sosial** dan **Ketua** sendiri, yang dipakai saat jenis itu diatur ke **Terdaftar**. Hapus pemain dengan **✕** di barisnya, atau kosongkan daftar dengan **Hapus semua**.
 - Setelah diterima, kartu undangan game tertutup sendiri.
 
 ### Menambahkan pemain
 
-![Tambah pemain](media/add-player.png)
+![Tambah Pemain](media/add-player.png)
 
-- **From the name card** (Dari kartu nama): buka kartu nama pemain mana pun (klik nama atau avatarnya) lalu tekan
-  **Auto-Accept** di deretan tombol kartu itu. Pemain itu masuk ke daftarmu, dan jendela kecil terbuka untuk memilih
-  apa saja yang diterima darinya. Semua sakelar mulai dalam keadaan mati.
-- **Lewat nama atau UID**: klik **Add player…** (Tambah pemain), ketik sebagian nama atau UID, lalu tekan **Search** (Cari). Nama bisa sama, jadi cek UID-nya sebelum menekan **Add** (Tambah). Game membatasi seberapa sering kamu bisa mencari, jadi tunggu beberapa detik di antara pencarian.
+- **Dari kartu nama**: buka kartu nama pemain mana pun (klik nama atau avatarnya) lalu tekan
+  **Terima Otomatis** di deretan tombol kartu itu. Pemain itu masuk ke daftarmu, dan jendela kecil terbuka untuk memilih
+  apa saja yang diterima darinya. Semua sakelar mulai dalam keadaan **Mati**.
+- **Lewat nama atau UID**: klik **Tambah pemain…**, ketik sebagian nama atau UID, lalu tekan **Cari**. Nama bisa sama, jadi cek UID-nya sebelum menekan **Tambah**. Game membatasi seberapa sering kamu bisa mencari, jadi tunggu beberapa detik di antara pencarian.
 
-## Language & Text (Bahasa & teks)
+## Bahasa & Teks
 
 Tampilkan semua bahasa teks dan suara yang ada di klien game ini di **Pengaturan › Bahasa** milik game, bukan hanya
 yang tersedia di wilayahmu, dan buat teks percakapan NPC langsung muncul.
 
-![Language & Text (Bahasa & teks)](media/language-text.png)
+![Bahasa & Teks](media/language-text.png)
 
-- **Unlock all text languages** (Buka semua bahasa teks) menambahkan semua bahasa teks ke daftar bahasa game.
-- **Unlock extra voice languages** (Buka bahasa suara tambahan) menambahkan bahasa suara yang ada di klienmu.
+- **Buka semua bahasa teks** menambahkan semua bahasa teks ke daftar bahasa game.
+- **Buka bahasa suara tambahan** menambahkan bahasa suara yang ada di klienmu.
 - Perubahan bahasa berlaku setelah game dimulai ulang. Setelah itu, pilih bahasanya di pengaturan game itu sendiri.
-- **No text animation** (Tanpa animasi teks, di bagian **NPC dialog**): kalimat percakapan NPC langsung muncul
-  utuh, bukan huruf demi huruf. Berlaku mulai kalimat berikutnya, tanpa restart. Mati secara default.
+- **Tanpa animasi teks** (di bagian **Dialog NPC**): kalimat percakapan NPC langsung muncul
+  utuh, bukan huruf demi huruf. Berlaku mulai kalimat berikutnya, tanpa restart. **Mati** secara default.
 
-## Performance (Performa)
+## Performa
 
 Pertarungan lebih mulus di dungeon dan raid yang ramai. Sembunyikan efek skill pemain lain, dan gambar ulang daftar party lebih jarang.
 
-![Performance](media/performance.png)
+![Performa](media/performance.png)
 
-**Hide (Sembunyikan)** (sakelar yang On menyembunyikan jenis efek itu):
+**Sembunyikan** (sakelar yang **Nyala** menyembunyikan jenis efek itu):
 
-- **Other players' effects (Efek pemain lain)**: menyembunyikan efek skill yang dipakai pemain lain. Ini dilihat dari siapa yang memakai skill, jadi serangan bos yang mengenai pemain lain tetap terlihat. Tiga baris di bawahnya untuk penyesuaian:
-  - **…their pets & summons (Pet dan panggilan)**: ikut sembunyikan pet, panggilan, dan proyektil yang mereka tembakkan.
-  - **…their heals & buffs (Heal dan buff)**: ikut sembunyikan lingkaran heal dan area dukungan. Biarkan Off agar tetap tahu di mana harus berdiri.
-  - **…their effects on me (Efek mereka padaku)**: ikut sembunyikan heal, perisai, dan efek lain yang mereka berikan padamu.
-- **My own effects (Efekku sendiri)**: menyembunyikan visual skill milikmu.
-- **Boss & monster effects (Efek bos dan monster)**: menyembunyikan visual skill bos dan monster itu sendiri.
-- **Telegraphs & important markers (Peringatan dan penanda penting)**: peringatan serangan bos, zona bahaya, dan lingkaran bidik.
-  ⚠️ Menyalakan ini menyembunyikan peringatan bos, sehingga raid bisa jadi tidak bisa dimainkan. Biarkan Off.
+- **Efek pemain lain**: menyembunyikan efek skill yang dipakai pemain lain. Ini dilihat dari siapa yang memakai skill, jadi serangan bos yang mengenai pemain lain tetap terlihat. Tiga baris di bawahnya untuk penyesuaian:
+  - **…pet & panggilan mereka**: ikut sembunyikan pet, panggilan, dan proyektil yang mereka tembakkan.
+  - **…heal & buff mereka**: ikut sembunyikan lingkaran heal dan area dukungan. Biarkan **Mati** agar tetap tahu di mana harus berdiri.
+  - **…efek mereka padaku**: ikut sembunyikan heal, perisai, dan efek lain yang mereka berikan padamu.
+- **Efekku sendiri**: menyembunyikan visual skill milikmu.
+- **Efek bos & monster**: menyembunyikan visual skill bos dan monster itu sendiri.
+- **Peringatan & penanda penting**: peringatan serangan bos, zona bahaya, dan lingkaran bidik.
+  ⚠️ Menyalakan ini menyembunyikan peringatan bos, sehingga raid bisa jadi tidak bisa dimainkan. Biarkan **Mati**.
 
 Penanda lantai raid dan dungeon selalu terlihat. Efek yang disembunyikan juga tanpa suara.
 
-**Party list (Daftar party)**: **Reduce party list updates (Kurangi pembaruan daftar party)** menggambar ulang bar HP dan ikon buff di daftar party paling banyak **10** atau **5** kali per detik. Paling terasa di raid. Bar HP bisa telat sampai 0,1 detik (atau 0,2 detik di 5 / sec), dan ikon buff tetap tampil.
+**Daftar party**: **Kurangi pembaruan daftar party** menggambar ulang bar HP dan ikon buff di daftar party paling banyak **10 / dtk** atau **5 / dtk**. Paling terasa di raid. Bar HP bisa telat sampai 0,1 detik (atau 0,2 detik di 5 / dtk), dan ikon buff tetap tampil.
 
-**Where (Di mana)** memilih apakah kedua fitur bekerja **Everywhere (Di mana saja)** atau hanya di **Dungeons & raids (Dungeon dan raid, bawaan)**. Semuanya mulai dalam keadaan Off, jadi nyalakan yang kamu mau.
+**Di mana** memilih apakah kedua fitur bekerja **Di mana saja** atau hanya di **Dungeon & raid** (bawaan). Semuanya mulai dalam keadaan **Mati**, jadi nyalakan yang kamu mau.
 
-## Power Saving (Hemat daya)
+## Hemat Daya
 
 Nyalakan screensaver game saat kamu sedang AFK. Frame rate diturunkan dan layar ditutupi.
 
-![Power Saving (Hemat daya)](media/power-saving.png)
+![Hemat Daya](media/power-saving.png)
 
-- **Enter power saving** (Masuk hemat daya) langsung memulainya.
-- Hotkey-mu menyalakan dan mematikannya: **End** secara default, bisa diganti di **Settings › Hotkeys**.
+- **Masuk mode hemat daya** langsung memulainya.
+- Hotkey-mu menyalakan dan mematikannya: **End** secara default, bisa diganti di **Pengaturan › Hotkey**.
 - Untuk keluar, tekan tombol **Exit** di screensaver atau hotkey-mu. Juga berakhir saat kamu logout.
 
-## Game UI Tweaks (Penyesuaian UI game)
+## Penyesuaian UI Game
 
-Perbaikan kecil untuk layar bawaan game. Masing-masing punya sakelar sendiri, dan keduanya **Off** secara default.
+Perbaikan kecil untuk layar bawaan game. Masing-masing punya sakelar sendiri, dan keduanya **Mati** secara default.
 
-![Game UI Tweaks (Penyesuaian UI game)](media/game-ui-tweaks.png)
+![Penyesuaian UI Game](media/game-ui-tweaks.png)
 
-- **Monthly card reward › Close it automatically** (Tutup otomatis hadiah kartu bulanan): hadiah harian
+- **Hadiah kartu bulanan › Tutup otomatis**: hadiah harian
   kartu bulanan sebenarnya sudah diberikan saat kamu login. Opsi ini menutup popup hadiahnya untukmu dan
   menandainya sudah dilihat, jadi tidak muncul lagi.
-- **Wardrobe › Merge clothes and accessory tabs** (Gabungkan tab pakaian dan aksesori): Wardrobe
+- **Lemari pakaian › Gabungkan tab pakaian dan aksesori**: Lemari pakaian
   menampilkan slot pakaian dan slot aksesori berdampingan dalam satu tab, jadi kamu tidak perlu ganti tab.
   Slot aksesori tetap memperbesar ke kepala seperti sebelumnya, dan karaktermu berada di tengah ruang yang
-  tersisa. Tab skin senjata tidak berubah. Berlaku saat kamu membuka Wardrobe berikutnya.
+  tersisa. Tab skin senjata tidak berubah. Berlaku saat kamu membuka Lemari pakaian berikutnya.
 
-![Wardrobe dengan tab yang digabung](media/wardrobe-merge.png)
+![Lemari pakaian dengan tab yang digabung](media/wardrobe-merge.png)
 
 ## Catatan
 
