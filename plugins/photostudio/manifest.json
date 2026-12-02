@@ -2,7 +2,7 @@
   "id": "photostudio",
   "name": "Photo Studio",
   "description": "Take beautiful screenshots: a free camera, freeze the whole scene, pose anyone, portrait and square photos, looks and lights, hide anything the game's photo screen can hide — and ReShade.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "dll": "Stellar.PhotoStudio.dll",
   "author": "Stellar",
   "tags": [
@@ -19,6 +19,16 @@
     },
     {
       "type": "image",
+      "file": "media/photostudio-motionstudio.png",
+      "caption": "Motion Studio: several dancers move in sync to the same song."
+    },
+    {
+      "type": "image",
+      "file": "media/photostudio-summon-place.png",
+      "caption": "A summoned player, posed and moved into place with the Place handles."
+    },
+    {
+      "type": "image",
       "file": "media/photostudio-photo.png",
       "caption": "A posed group photo taken with Photo Studio."
     },
@@ -29,66 +39,59 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.37.0",
-  "date": "2026-11-30",
+  "minModSystemVersion": "2.38.0",
+  "date": "2026-12-02",
   "changelog": {
     "added": [
-      "A new look for Photo Studio: one panel with seven sections down the left side: Capture, Hide, Camera, Pose, Lights, Look and ReShade.",
-      "Your saved looks sit in a bar at the top of the Look section. Step through them with ‹ ›, or save the current one.",
-      "A Keys button at the bottom of the panel lists the free camera's keys.",
-      "Lights and Pose: pick a person from a list you can search by typing. People nearby are listed nearest first, and a dot marks anyone who already has a light or a pose.",
-      "Expression: pick an expression from a searchable list.",
-      "Pose list: every pose in the game, not only the ones you have unlocked. Filter by All, Mine or NPC; poses you don't own are marked \"not owned\". Poses only show on your screen.",
-      "Hide › Specific people: pick people to hide, or switch to Show only these to keep just the people you picked and hide everyone else, including people who arrive later.",
-      "Hidden people stay out of your photos, and pets and summons follow their owner.",
-      "Someone who walks away stays on the list and is hidden again when they come back.",
-      "It only changes your own screen, and the list clears when the scene ends or you change area."
+      "Motion Studio (beta), a new tile: make people dance to MMD motions (.vmd files you put in its motions folder). Dance as yourself, with copies, with players who aren't nearby (Clone player: find them by name or UID) and with monsters, all in sync.",
+      "Play, pause, jump to any moment or stop. Mouths move with the song's lip track.",
+      "Place mode: move and turn each dancer up to 50 m away, or move the camera's base point, with a handle in the world.",
+      "Each song remembers its line-up: who dances and where they stand.",
+      "Hide HUD hides the game HUD and your mods' HUD windows, and keeps Motion Studio's own windows open.",
+      "New files you put in the folder show up without reopening Motion Studio.",
+      "Pose › MMD pose files: a Game / MMD files switch lists the .vmd and .vpd pose files in your poses folder. Pick one to pose the selected person.",
+      "Pose › Summon player: bring in a player who isn't nearby by searching their name or UID, then pose them like anyone else. Only you see them, and the real player is hidden on your screen while they're summoned. The person list shows their portrait and a SUMMONED tag, and ✕ sends them away.",
+      "Pose › Place: move a person left or right, forward or back and up or down (up to 50 m) and turn them, with sliders or by dragging handles in the world (Move in world). Moving yourself makes a copy of you, and the real you is hidden on your screen only. Reset place puts them back where they stood, facing the same way.",
+      "A new Remove copy button takes a posed copy away and shows the real person again."
     ],
     "changed": [
-      "Some settings moved: field of view is in Camera › Lens, photo quality is in Capture, time of day is in Camera › Scene, and posing has its own Pose section.",
-      "Closing Photo Studio or deleting a look now asks you to confirm in a small window. Esc closes the Keys and More pop-ups.",
-      "The panel opens at its new size and position the first time. Move it again if you had placed it somewhere else.",
-      "Needs Stellar 2.37.0."
-    ],
-    "fixed": [
-      "Photos now keep the glow from bright light, such as a rim light on hair, just like the live view.",
-      "While the scene is frozen, the game's own menus, such as the photo mode's side panels, open and close normally instead of getting stuck halfway.",
-      "A pose or moment you pick while the scene is frozen now shows right away."
-    ],
-    "removed": []
+      "Place replaces Rotate in the Pose section, and the Turn slider is now part of it.",
+      "Reset this person now resets only the pose and keeps the copy in the scene.",
+      "Searching by UID works even while the game's name-search cooldown is running.",
+      "Photo Studio's files now live in stellar\\plugindata\\stellar.photostudio.data (the motions and poses folders). Your files are moved there automatically the first time.",
+      "Needs Stellar 2.38.0."
+    ]
   },
   "i18n": {
     "ja": {
       "name": "フォトスタジオ",
       "description": "美しいスクリーンショットを撮ろう: 自由カメラ、シーン全体の停止、誰にでもポーズ、縦長・正方形の写真、ルックとライト、ゲームの写真画面が隠せるものは何でも隠せる機能——そしてReShade。",
       "captions": [
-        "停止したボス戦の隣に表示されたフォトスタジオのパネル——自由カメラは選んだ相手の周りを周回します。",
+        "検索できるポーズ選択付きのフォトスタジオのパネル: 瞬間を止め、ポーズと表情を選べば、フリーカメラが選んだ相手の周りを回ります。",
+        "モーションスタジオ: 何人ものダンサーが同じ曲に合わせてそろって踊ります。",
+        "召喚したプレイヤーにポーズを付け、配置のハンドルで好きな位置へ動かしたところ。",
         "フォトスタジオで撮影した、ポーズ付きのグループ写真。",
         "縦長写真は切り抜きではなく、縦長の形のまま全ディテールで描画されます。"
       ],
       "changelog": {
         "added": [
-          "フォトスタジオの新しいデザイン: 左側に7つのセクション(撮影、非表示、カメラ、ポーズ、ライト、ルック、ReShade)が並ぶ1つのパネルになりました。",
-          "保存したルックはルックセクション上部のバーに並びます。‹ › で切り替えたり、今の状態を保存したりできます。",
-          "パネル下部の「キー」ボタンで、フリーカメラのキー一覧を表示できます。",
-          "ライトとポーズ: 人物を、文字を入力して検索できるリストから選べるようになりました。近くの人が近い順に並び、ライトやポーズが設定済みの人には点が付きます。",
-          "表情: 検索できるリストから表情を選べるようになりました。",
-          "ポーズ一覧: 解放済みのものだけでなく、ゲーム内のすべてのポーズを使えるようになりました。「すべて」「所持」「NPC」で絞り込めて、持っていないポーズには「未所持」と表示されます。ポーズは自分の画面にだけ表示されます。",
-          "非表示 › 特定のキャラクター: 隠したい人を選べるほか、「この人だけ表示」に切り替えると選んだ人だけを残し、あとから来た人も含めてほかの全員を隠せます。",
-          "隠した人は写真にも写りません。ペットや召喚物は持ち主に合わせて隠れます。",
-          "遠くへ行った人もリストに残り、戻ってくるとまた隠れます。",
-          "変わるのは自分の画面だけで、リストはシーンが終わるかエリアを移動すると消えます。"
+          "新しいタイル「モーションスタジオ」(ベータ): MMDのモーション(motionsフォルダーに入れた.vmdファイル)でキャラクターを踊らせられます。自分、コピー、近くにいないプレイヤー(プレイヤーを複製: 名前かUIDで検索)、モンスターが、全員そろって踊ります。",
+          "再生・一時停止・好きな位置へのジャンプ・停止ができます。口は曲のリップトラックに合わせて動きます。",
+          "配置モード: ワールド上のハンドルで、各ダンサーを最大50 m先まで動かしたり向きを変えたり、カメラの基点を動かしたりできます。",
+          "曲ごとに、誰が踊ってどこに立つかの並びが保存されます。",
+          "「HUDを隠す」はゲームのHUDとModのHUDウィンドウを隠し、モーションスタジオのウィンドウは開いたままにします。",
+          "フォルダーに入れた新しいファイルは、モーションスタジオを開き直さなくても表示されます。",
+          "ポーズ › MMDポーズファイル: 「ゲーム / MMDファイル」の切り替えで、posesフォルダーの.vmdと.vpdのポーズファイルが一覧に出ます。選ぶと、選択中の人物がそのポーズになります。",
+          "ポーズ › プレイヤーを召喚: 近くにいないプレイヤーを名前かUIDで検索して呼び出し、他の人と同じようにポーズを付けられます。見えるのは自分だけで、召喚中は本人が自分の画面で隠れます。人物一覧には顔写真と「召喚」タグが付き、✕ で帰せます。",
+          "ポーズ › 配置: 人物を左右・前後・上下に(最大50 m)動かし、向きを変えられます。スライダーのほか、「ワールドで移動」でワールド上のハンドルをドラッグしても操作できます。自分を動かすと自分のコピーが作られ、本物の自分は自分の画面でだけ隠れます。「位置をリセット」で、向きも含めて元の立ち位置に戻ります。",
+          "新しい「コピーを削除」ボタンで、ポーズ用のコピーを消して本人を再び表示できます。"
         ],
         "changed": [
-          "一部の設定の場所が変わりました: 視野角は「カメラ › レンズ」、写真の品質は「撮影」、時刻は「カメラ › シーン」にあり、ポーズは専用の「ポーズ」セクションになりました。",
-          "フォトスタジオを閉じるときやルックを削除するときは、小さなウィンドウで確認するようになりました。Esc で「キー」と「その他」のポップアップを閉じられます。",
-          "初回はパネルが新しいサイズと位置で開きます。別の場所に置いていた場合は、もう一度移動してください。",
-          "Stellar 2.37.0 が必要です。"
-        ],
-        "fixed": [
-          "写真でも、髪のリムライトなど明るい光の輝きがライブ画面と同じように残るようになりました。",
-          "シーンの停止中も、フォトモードのサイドパネルなどゲーム本体のメニューが途中で止まらず、普通に開閉するようになりました。",
-          "停止中に選んだポーズや瞬間が、すぐに反映されるようになりました。"
+          "ポーズセクションの「回転」は「配置」に置き換わり、回転のスライダーも配置の中に移りました。",
+          "「この人物をリセット」はポーズだけを元に戻し、コピーはシーンに残すようになりました。",
+          "ゲームの名前検索の待ち時間中でも、UIDでの検索はできるようになりました。",
+          "フォトスタジオのファイルは stellar\\plugindata\\stellar.photostudio.data(motions と poses フォルダー)に置かれるようになりました。今あるファイルは初回に自動で移動されます。",
+          "Stellar 2.38.0 が必要です。"
         ]
       }
     },
@@ -96,33 +99,31 @@
       "name": "สตูดิโอภาพถ่าย",
       "description": "ถ่ายภาพที่สวยงาม: กล้องอิสระ, หยุดทั้งฉาก, ให้ใครก็ได้ทำท่าทาง, ภาพแนวตั้งและจัตุรัส, โทนภาพและแสงไฟ, ซ่อนทุกอย่างที่หน้าจอถ่ายภาพของเกมซ่อนได้ — และ ReShade",
       "captions": [
-        "แผงสตูดิโอภาพถ่ายข้างการต่อสู้บอสที่หยุดภาพไว้ — กล้องอิสระหมุนรอบใครก็ตามที่คุณเลือก",
+        "แผงสตูดิโอภาพถ่ายพร้อมตัวเลือกท่าทางที่ค้นหาได้: หยุดช่วงเวลาไว้ เลือกท่าทางและสีหน้า แล้วกล้องอิสระจะหมุนรอบใครก็ได้ที่คุณเลือก",
+        "สตูดิโอโมชัน: นักเต้นหลายคนเต้นพร้อมกันตามเพลงเดียวกัน",
+        "ผู้เล่นที่เรียกตัวมา จัดท่าทางแล้วย้ายไปวางด้วยตัวจับของ ตำแหน่ง",
         "ภาพถ่ายกลุ่มที่จัดท่าทางแล้ว ถ่ายด้วยสตูดิโอภาพถ่าย",
         "ภาพแนวตั้งจะถูกวาดในรูปทรงแนวตั้งแบบเต็มรายละเอียด ไม่ใช่การครอป"
       ],
       "changelog": {
         "added": [
-          "หน้าตาใหม่ของสตูดิโอภาพถ่าย: รวมเป็นแผงเดียวที่มี 7 หมวดเรียงทางซ้าย ได้แก่ ถ่ายภาพ ซ่อน กล้อง ท่าทาง แสงไฟ โทนภาพ และ ReShade",
-          "โทนภาพที่บันทึกไว้จะอยู่ในแถบด้านบนของหมวดโทนภาพ กด ‹ › เพื่อเลื่อนดู หรือบันทึกโทนภาพปัจจุบัน",
-          "ปุ่ม ปุ่มลัด ที่ด้านล่างของแผงจะแสดงปุ่มทั้งหมดของกล้องอิสระ",
-          "แสงไฟ และ ท่าทาง: เลือกคนจากรายการที่พิมพ์ค้นหาได้ คนที่อยู่ใกล้จะเรียงจากใกล้ไปไกล และมีจุดบอกว่าใครมีแสงไฟหรือท่าทางอยู่แล้ว",
-          "สีหน้า: เลือกสีหน้าจากรายการที่ค้นหาได้",
-          "รายการท่าทาง: ใช้ได้ทุกท่าในเกม ไม่ใช่แค่ท่าที่ปลดล็อกแล้ว กรองได้ด้วย ทั้งหมด, ของฉัน หรือ NPC และท่าที่ยังไม่มีจะขึ้นว่า \"ยังไม่มี\" ท่าทางจะแสดงบนหน้าจอของคุณเท่านั้น",
-          "ซ่อน › เฉพาะบางคน: เลือกคนที่จะซ่อน หรือสลับเป็น แสดงเฉพาะคนเหล่านี้ เพื่อให้เหลือแค่คนที่เลือกไว้และซ่อนคนอื่นทั้งหมด รวมถึงคนที่มาทีหลัง",
-          "คนที่ซ่อนไว้จะไม่ติดในภาพถ่าย และสัตว์เลี้ยงกับสิ่งที่อัญเชิญจะเป็นไปตามเจ้าของ",
-          "คนที่เดินออกไปไกลจะยังอยู่ในรายการ และจะถูกซ่อนอีกครั้งเมื่อกลับมา",
-          "มีผลเฉพาะบนหน้าจอของคุณ และรายการจะถูกล้างเมื่อจบฉากหรือย้ายพื้นที่"
+          "สตูดิโอโมชัน (เบต้า) ไทล์ใหม่: ให้ตัวละครเต้นตามโมชัน MMD (ไฟล์ .vmd ที่คุณใส่ไว้ในโฟลเดอร์ motions) เต้นได้ทั้งตัวคุณเอง สำเนา ผู้เล่นที่ไม่ได้อยู่ใกล้ (โคลนผู้เล่น: ค้นหาด้วยชื่อหรือ UID) และมอนสเตอร์ ทุกคนเต้นพร้อมกัน",
+          "เล่น หยุดชั่วคราว ข้ามไปช่วงไหนก็ได้ หรือหยุด ปากจะขยับตามแทร็กลิปของเพลง",
+          "โหมดตำแหน่ง: ย้ายและหมุนนักเต้นแต่ละคนได้ไกลสูงสุด 50 ม. หรือย้ายจุดฐานของกล้อง ด้วยตัวจับในโลก",
+          "แต่ละเพลงจะจำไลน์อัปไว้ ว่าใครเต้นและยืนตรงไหน",
+          "ซ่อน HUD จะซ่อน HUD ของเกมและหน้าต่าง HUD ของม็อด แต่หน้าต่างของสตูดิโอโมชันยังเปิดอยู่",
+          "ไฟล์ใหม่ที่ใส่ในโฟลเดอร์จะขึ้นมาเองโดยไม่ต้องเปิดสตูดิโอโมชันใหม่",
+          "ท่าทาง › ไฟล์ท่า MMD: สวิตช์ เกม / ไฟล์ MMD จะแสดงไฟล์ท่า .vmd และ .vpd ในโฟลเดอร์ poses เลือกไฟล์หนึ่งเพื่อให้คนที่เลือกไว้ทำท่านั้น",
+          "ท่าทาง › เรียกตัวผู้เล่น: เรียกผู้เล่นที่ไม่ได้อยู่ใกล้มาด้วยการค้นหาชื่อหรือ UID แล้วจัดท่าทางได้เหมือนคนอื่น มีแค่คุณที่เห็น และตัวจริงจะถูกซ่อนบนจอของคุณระหว่างที่ถูกเรียกมา รายชื่อคนจะแสดงรูปโปรไฟล์และป้าย ถูกเรียก และ ✕ จะส่งกลับไป",
+          "ท่าทาง › ตำแหน่ง: ย้ายคนไปซ้าย-ขวา หน้า-หลัง และขึ้น-ลง (สูงสุด 50 ม.) และหมุนตัวได้ ด้วยแถบเลื่อนหรือลากตัวจับในโลก (ย้ายในโลก) ถ้าย้ายตัวคุณเองจะสร้างสำเนาของคุณขึ้นมา และตัวจริงจะถูกซ่อนเฉพาะบนจอของคุณ รีเซ็ตตำแหน่ง จะพากลับไปยืนที่เดิม หันทางเดิม",
+          "ปุ่มใหม่ ลบสำเนา จะเอาสำเนาที่จัดท่าออกและแสดงตัวจริงอีกครั้ง"
         ],
         "changed": [
-          "การตั้งค่าบางอย่างย้ายที่: มุมมอง (FOV) อยู่ใน กล้อง › เลนส์ คุณภาพอยู่ใน ถ่ายภาพ เวลาในเกมอยู่ใน กล้อง › ฉาก และท่าทางมีหมวด ท่าทาง ของตัวเอง",
-          "เมื่อปิดสตูดิโอภาพถ่ายหรือลบโทนภาพ จะมีหน้าต่างเล็กๆ ถามยืนยันก่อน และกด Esc เพื่อปิดป๊อปอัป ปุ่มลัด และ เพิ่มเติม ได้",
-          "ครั้งแรกแผงจะเปิดในขนาดและตำแหน่งใหม่ ถ้าเคยวางไว้ที่อื่น ให้ย้ายอีกครั้ง",
-          "ต้องใช้ Stellar 2.37.0"
-        ],
-        "fixed": [
-          "ภาพถ่ายจะเก็บแสงเรืองจากแสงสว่างจ้า เช่น แสงขอบที่ผม ได้เหมือนกับที่เห็นบนจอแล้ว",
-          "ระหว่างหยุดภาพ เมนูของเกมเอง เช่น แผงด้านข้างของโหมดถ่ายภาพ จะเปิดปิดได้ตามปกติ ไม่ค้างกลางทางอีกต่อไป",
-          "ท่าทางหรือจังหวะที่เลือกระหว่างหยุดภาพจะแสดงผลทันที"
+          "ตำแหน่ง มาแทน หมุน ในหมวดท่าทาง และแถบเลื่อนหมุนตัวย้ายมาอยู่ในนั้นแล้ว",
+          "รีเซ็ตคนนี้ จะรีเซ็ตแค่ท่าทาง และเก็บสำเนาไว้ในฉาก",
+          "ค้นหาด้วย UID ได้แม้ตอนที่การค้นหาชื่อของเกมยังติดคูลดาวน์อยู่",
+          "ไฟล์ของสตูดิโอภาพถ่ายย้ายไปอยู่ที่ stellar\\plugindata\\stellar.photostudio.data (โฟลเดอร์ motions และ poses) ไฟล์เดิมของคุณจะถูกย้ายไปให้อัตโนมัติในครั้งแรก",
+          "ต้องใช้ Stellar 2.38.0"
         ]
       }
     },
@@ -130,66 +131,62 @@
       "name": "Studio Foto",
       "description": "Ambil screenshot yang indah: kamera bebas, bekukan seluruh scene, pose siapa saja, foto potret dan persegi, tampilan dan cahaya, sembunyikan apa pun yang bisa disembunyikan layar foto game — dan ReShade.",
       "captions": [
-        "Panel Studio Foto di samping pertarungan bos yang dibekukan — kamera bebas mengorbit siapa pun yang kamu pilih.",
+        "Panel Studio Foto dengan pemilih pose yang bisa dicari: bekukan momennya, pilih pose dan ekspresi, dan kamera bebas mengorbit siapa pun yang kamu pilih.",
+        "Studio Gerak: beberapa penari bergerak serempak mengikuti lagu yang sama.",
+        "Pemain yang dipanggil, di-pose lalu dipindahkan ke tempatnya dengan pegangan Posisi.",
         "Foto grup yang di-pose, diambil dengan Studio Foto.",
         "Foto potret digambar dalam bentuk tinggi dengan detail penuh, bukan di-crop."
       ],
       "changelog": {
         "added": [
-          "Tampilan baru Studio Foto: satu panel dengan tujuh bagian di sisi kiri: Tangkap, Sembunyi, Kamera, Gaya, Cahaya, Tampilan dan ReShade.",
-          "Tampilan yang kamu simpan ada di bilah atas bagian Tampilan. Gulir dengan ‹ ›, atau simpan yang sekarang.",
-          "Tombol Tombol di bawah panel menampilkan semua tombol kamera bebas.",
-          "Cahaya dan Gaya: pilih orang dari daftar yang bisa dicari dengan mengetik. Orang di dekatmu diurutkan dari yang terdekat, dan titik menandai siapa yang sudah punya cahaya atau gaya.",
-          "Ekspresi: pilih ekspresi dari daftar yang bisa dicari.",
-          "Daftar gaya: semua gaya di game, bukan hanya yang sudah kamu buka. Saring dengan Semua, Milikku atau NPC; gaya yang belum kamu miliki ditandai \"belum dimiliki\". Gaya hanya terlihat di layarmu.",
-          "Sembunyi › Orang tertentu: pilih orang yang ingin disembunyikan, atau beralih ke Tampilkan hanya ini untuk menyisakan orang pilihanmu saja dan menyembunyikan semua orang lain, termasuk yang datang belakangan.",
-          "Orang yang disembunyikan tidak muncul di fotomu, dan peliharaan serta panggilan mengikuti pemiliknya.",
-          "Orang yang pergi menjauh tetap ada di daftar dan disembunyikan lagi saat kembali.",
-          "Hanya mengubah layarmu sendiri, dan daftarnya dikosongkan saat adegan berakhir atau kamu pindah area."
+          "Studio Gerak (beta), ubin baru: buat orang menari dengan gerakan MMD (file .vmd yang kamu taruh di folder motions). Menari sebagai dirimu sendiri, bersama salinan, pemain yang tidak ada di dekatmu (Klon pemain: cari dengan nama atau UID) dan monster, semuanya serempak.",
+          "Putar, jeda, lompat ke momen mana pun, atau hentikan. Mulut bergerak mengikuti trek bibir lagunya.",
+          "Mode Posisi: geser dan putar tiap penari sampai 50 m jauhnya, atau pindahkan titik dasar kamera, dengan pegangan di dunia.",
+          "Setiap lagu mengingat susunannya: siapa yang menari dan di mana mereka berdiri.",
+          "Sembunyikan HUD menyembunyikan HUD game dan jendela HUD dari mod-mu, tapi jendela Studio Gerak tetap terbuka.",
+          "File baru yang kamu taruh di folder langsung muncul tanpa perlu membuka ulang Studio Gerak.",
+          "Gaya › File pose MMD: switch Game / File MMD menampilkan file pose .vmd dan .vpd di folder poses-mu. Pilih satu untuk mem-pose orang yang dipilih.",
+          "Gaya › Panggil pemain: datangkan pemain yang tidak ada di dekatmu dengan mencari nama atau UID-nya, lalu pose dia seperti orang lain. Hanya kamu yang melihatnya, dan pemain aslinya disembunyikan di layarmu selama dia dipanggil. Daftar orang menampilkan potretnya dan tanda DIPANGGIL, dan ✕ memulangkannya.",
+          "Gaya › Posisi: geser orang ke kiri atau kanan, maju atau mundur, dan naik atau turun (sampai 50 m) lalu putar dia, dengan slider atau dengan menyeret pegangan di dunia (Geser di dunia). Menggeser dirimu sendiri membuat salinan dirimu, dan dirimu yang asli hanya disembunyikan di layarmu. Reset posisi mengembalikannya ke tempat semula, menghadap ke arah yang sama.",
+          "Tombol baru Hapus salinan menghapus salinan yang di-pose dan menampilkan orang aslinya lagi."
         ],
         "changed": [
-          "Beberapa pengaturan pindah: sudut pandang ada di Kamera › Lensa, kualitas foto di Tangkap, waktu di Kamera › Adegan, dan pose punya bagian Gaya sendiri.",
-          "Menutup Studio Foto atau menghapus tampilan sekarang meminta konfirmasi di jendela kecil. Esc menutup pop-up Tombol dan Lainnya.",
-          "Pertama kali, panel terbuka dengan ukuran dan posisi barunya. Pindahkan lagi kalau sebelumnya kamu menaruhnya di tempat lain.",
-          "Butuh Stellar 2.37.0."
-        ],
-        "fixed": [
-          "Foto sekarang tetap menyimpan pendar dari cahaya terang, seperti cahaya tepi di rambut, sama seperti tampilan langsung.",
-          "Saat adegan dibekukan, menu game itu sendiri, seperti panel samping mode foto, kini terbuka dan tertutup dengan normal, tidak lagi macet di tengah jalan.",
-          "Pose atau momen yang kamu pilih saat adegan dibekukan kini langsung terlihat."
+          "Posisi menggantikan Putar di bagian Gaya, dan slider putarnya sekarang ada di sana.",
+          "Atur ulang orang ini sekarang hanya mengatur ulang pose dan membiarkan salinannya tetap di adegan.",
+          "Mencari dengan UID tetap bisa walaupun jeda pencarian nama game sedang berjalan.",
+          "File Studio Foto sekarang ada di stellar\\plugindata\\stellar.photostudio.data (folder motions dan poses). File-mu dipindahkan ke sana secara otomatis pada kali pertama.",
+          "Butuh Stellar 2.38.0."
         ]
       }
     },
     "fil": {
       "description": "Kumuha ng magagandang screenshot: free camera, i-freeze ang buong eksena, pumose ang kahit sino, mga litratong portrait at square, mga look at ilaw, itago ang kahit anong kayang itago ng photo screen ng laro — at ReShade.",
       "captions": [
-        "Ang panel ng Photo Studio sa tabi ng frozen na labanan sa boss — umiikot ang free camera sa kahit kaninong piliin mo.",
+        "Ang panel ng Photo Studio na may nahahanap na pagpili ng pose: i-freeze ang sandali, pumili ng pose at ekspresyon, at iikot ang free camera sa kahit kaninong piliin mo.",
+        "Motion Studio: sabay-sabay na sumasayaw ang ilang mananayaw sa iisang kanta.",
+        "Isang ipinatawag na player, naka-pose at inilipat sa puwesto gamit ang mga hawakan ng Puwesto.",
         "Isang posado na litrato ng grupo na kinuha gamit ang Photo Studio.",
         "Iginuhit ang mga litratong portrait sa mataas na hugis nang may buong detalye, hindi pinutol (cropped)."
       ],
       "changelog": {
         "added": [
-          "Bagong itsura ng Photo Studio: isang panel na may pitong seksyon sa kaliwa: Kuha, Itago, Kamera, Postura, Ilaw, Itsura at ReShade.",
-          "Nasa bar sa itaas ng seksyong Itsura ang mga naka-save mong look. Lumipat sa mga ito gamit ang ‹ ›, o i-save ang kasalukuyan.",
-          "Ipinapakita ng button na Mga key sa ibaba ng panel ang lahat ng key ng free camera.",
-          "Ilaw at Postura: pumili ng tao mula sa listahang mahahanap mo sa pag-type. Nakaayos ang mga nasa malapit mula sa pinakamalapit, at may tuldok ang sinumang may ilaw o postura na.",
-          "Ekspresyon: pumili ng ekspresyon mula sa listahang mahahanap.",
-          "Listahan ng postura: lahat ng postura sa laro, hindi lang ang mga na-unlock mo. I-filter ayon sa Lahat, Akin o NPC; may markang \"wala pa\" ang mga posturang wala ka pa. Sa screen mo lang makikita ang mga postura.",
-          "Itago › Mga partikular na tao: pumili ng mga taong itatago, o lumipat sa Ipakita lang ang mga ito para matira lang ang mga pinili mo at maitago ang lahat ng iba, pati ang mga darating mamaya.",
-          "Hindi kasama sa mga litrato mo ang mga nakatagong tao, at sumusunod ang mga pet at summon sa may-ari nila.",
-          "Ang taong lumayo ay nananatili sa listahan at itinatago ulit pagbalik niya.",
-          "Sa screen mo lang ito may epekto, at nabubura ang listahan kapag natapos ang eksena o lumipat ka ng lugar."
+          "Motion Studio (beta), bagong tile: pasayawin ang mga tao gamit ang MMD motion (mga .vmd file na inilagay mo sa motions folder nito). Sumayaw bilang ikaw, kasama ang mga kopya, mga player na wala sa malapit (I-clone ang player: hanapin sila ayon sa pangalan o UID) at mga halimaw, lahat nang sabay-sabay.",
+          "I-play, i-pause, tumalon sa kahit anong sandali o ihinto. Gumagalaw ang bibig ayon sa lip track ng kanta.",
+          "Puwesto mode: ilipat at iikot ang bawat mananayaw hanggang 50 m ang layo, o ilipat ang base ng camera, gamit ang hawakan sa mundo.",
+          "Naaalala ng bawat kanta ang line-up nito: kung sino ang sumasayaw at kung saan sila nakatayo.",
+          "Itinatago ng Itago ang HUD ang HUD ng laro at ang mga HUD window ng mga mod mo, pero nananatiling bukas ang mga window ng Motion Studio.",
+          "Lumalabas ang mga bagong file na inilagay mo sa folder nang hindi na kailangang buksan ulit ang Motion Studio.",
+          "Postura › Mga MMD pose file: inililista ng switch na Laro / Mga MMD file ang mga .vmd at .vpd na pose file sa poses folder mo. Pumili ng isa para ma-pose ang napiling tao.",
+          "Postura › Ipatawag ang player: magdala ng player na wala sa malapit sa paghahanap ng pangalan o UID niya, at i-pose siya gaya ng iba. Ikaw lang ang nakakakita sa kanya, at nakatago sa screen mo ang tunay na player habang nakatawag siya. Ipinapakita ng listahan ng tao ang portrait niya at tag na TINAWAG, at pinauuwi siya ng ✕.",
+          "Postura › Puwesto: ilipat ang tao pakaliwa o pakanan, pasulong o paatras at pataas o pababa (hanggang 50 m) at iikot siya, gamit ang mga slider o sa pag-drag ng mga hawakan sa mundo (Ilipat sa mundo). Kapag inilipat mo ang sarili mo, gagawa ito ng kopya mo, at sa screen mo lang nakatago ang tunay na ikaw. Ibinabalik siya ng I-reset ang puwesto sa dati niyang kinatayuan at pagkakaharap.",
+          "Inaalis ng bagong button na Alisin ang kopya ang naka-pose na kopya at ipinapakita ulit ang tunay na tao."
         ],
         "changed": [
-          "May mga setting na lumipat: ang field of view ay nasa Kamera › Lente, ang kalidad ng litrato ay nasa Kuha, ang oras ay nasa Kamera › Eksena, at may sariling seksyong Postura na ang pag-pose.",
-          "Kapag isinara ang Photo Studio o nagbura ng look, magtatanong muna ito sa isang maliit na window. Isinasara ng Esc ang mga pop-up na Mga key at Iba pa.",
-          "Sa unang bukas, lalabas ang panel sa bago nitong laki at puwesto. Ilipat itong muli kung inilagay mo ito sa ibang lugar dati.",
-          "Kailangan ng Stellar 2.37.0."
-        ],
-        "fixed": [
-          "Nananatili na sa mga litrato ang liwanag mula sa maliwanag na ilaw, gaya ng rim light sa buhok, tulad ng nakikita mo nang live.",
-          "Habang naka-freeze ang eksena, normal nang nagbubukas at nagsasara ang sariling mga menu ng laro, gaya ng mga side panel ng photo mode, sa halip na maipit sa kalagitnaan.",
-          "Agad nang lumalabas ang pose o sandaling pinili mo habang naka-freeze ang eksena."
+          "Pinalitan ng Puwesto ang Iikot sa seksyong Postura, at nandoon na rin ang slider ng pag-ikot.",
+          "Ang I-reset ang taong ito ay pose na lang ang nire-reset at iniiwan ang kopya sa eksena.",
+          "Gumagana ang paghahanap gamit ang UID kahit tumatakbo pa ang cooldown ng paghahanap ng pangalan sa laro.",
+          "Nasa stellar\\plugindata\\stellar.photostudio.data na ang mga file ng Photo Studio (ang mga folder na motions at poses). Awtomatikong inililipat doon ang mga file mo sa unang beses.",
+          "Kailangan ng Stellar 2.38.0."
         ]
       }
     },
@@ -197,41 +194,39 @@
       "name": "포토 스튜디오",
       "description": "아름다운 스크린샷을 찍으세요: 자유 카메라, 씬 전체 일시정지, 누구든 포즈 취하기, 세로형과 정방형 사진, 룩과 조명, 게임의 사진 화면이 숨길 수 있는 모든 것을 숨기는 기능 — 그리고 ReShade.",
       "captions": [
-        "정지된 보스 전투 옆의 포토 스튜디오 패널 — 자유 카메라는 선택한 대상을 중심으로 궤도를 돕니다.",
+        "검색할 수 있는 포즈 선택기가 있는 포토 스튜디오 패널: 순간을 멈추고 포즈와 표정을 고르면, 자유 카메라가 고른 대상을 중심으로 돕니다.",
+        "모션 스튜디오: 여러 댄서가 같은 곡에 맞춰 함께 춤춥니다.",
+        "소환한 플레이어에게 포즈를 주고 배치 핸들로 원하는 자리에 옮긴 모습.",
         "포토 스튜디오로 촬영한, 포즈를 취한 그룹 사진.",
         "세로형 사진은 잘라내는 것이 아니라, 세로 형태 그대로 전체 디테일로 그려집니다."
       ],
       "changelog": {
         "added": [
-          "포토 스튜디오의 새로운 디자인: 왼쪽에 7개 섹션(촬영, 숨김, 카메라, 포즈, 조명, 룩, ReShade)이 있는 하나의 패널로 바뀌었습니다.",
-          "저장한 룩은 룩 섹션 위쪽 바에 있습니다. ‹ › 로 넘겨 보거나 현재 상태를 저장할 수 있습니다.",
-          "패널 아래쪽의 단축키 버튼으로 자유 카메라의 키 목록을 볼 수 있습니다.",
-          "조명과 포즈: 입력해서 검색할 수 있는 목록에서 인물을 고를 수 있습니다. 가까운 사람부터 순서대로 표시되고, 이미 조명이나 포즈가 있는 사람에게는 점이 붙습니다.",
-          "표정: 검색할 수 있는 목록에서 표정을 고를 수 있습니다.",
-          "포즈 목록: 해금한 포즈뿐 아니라 게임의 모든 포즈를 쓸 수 있습니다. 전체, 보유, NPC로 거를 수 있고, 갖고 있지 않은 포즈에는 \"미보유\"가 표시됩니다. 포즈는 내 화면에서만 보입니다.",
-          "숨김 › 특정 캐릭터: 숨길 사람을 고르거나, 이 사람만 표시로 바꿔 고른 사람만 남기고 나중에 온 사람까지 나머지를 모두 숨길 수 있습니다.",
-          "숨긴 사람은 사진에도 나오지 않으며, 펫과 소환수는 주인을 따라갑니다.",
-          "멀리 간 사람도 목록에 남아 있다가 돌아오면 다시 숨겨집니다.",
-          "내 화면에만 적용되며, 씬이 끝나거나 지역을 옮기면 목록이 비워집니다."
+          "모션 스튜디오(베타) 새 타일: MMD 모션(motions 폴더에 넣은 .vmd 파일)으로 캐릭터를 춤추게 합니다. 나, 사본, 근처에 없는 플레이어(플레이어 복제: 이름이나 UID로 검색), 몬스터가 모두 맞춰서 함께 춤춥니다.",
+          "재생, 일시정지, 원하는 순간으로 이동, 정지를 할 수 있습니다. 입은 곡의 립 트랙에 맞춰 움직입니다.",
+          "배치 모드: 월드의 핸들로 각 댄서를 최대 50 m까지 옮기고 돌리거나, 카메라 기준점을 옮길 수 있습니다.",
+          "곡마다 누가 춤추고 어디에 서는지 라인업을 기억합니다.",
+          "HUD 숨기기는 게임 HUD와 모드의 HUD 창을 숨기고, 모션 스튜디오 창은 열어 둡니다.",
+          "폴더에 새로 넣은 파일은 모션 스튜디오를 다시 열지 않아도 바로 나타납니다.",
+          "포즈 › MMD 포즈 파일: 게임 / MMD 파일 전환으로 poses 폴더의 .vmd, .vpd 포즈 파일 목록을 봅니다. 하나를 고르면 선택한 사람이 그 포즈를 취합니다.",
+          "포즈 › 플레이어 소환: 근처에 없는 플레이어를 이름이나 UID로 검색해 불러오고, 다른 사람처럼 포즈를 줄 수 있습니다. 나에게만 보이며, 소환 중에는 실제 플레이어가 내 화면에서 숨겨집니다. 인물 목록에는 초상화와 소환됨 태그가 표시되고, ✕ 로 돌려보냅니다.",
+          "포즈 › 배치: 사람을 좌우, 앞뒤, 위아래로(최대 50 m) 옮기고 돌릴 수 있습니다. 슬라이더를 쓰거나 월드의 핸들을 드래그합니다(월드에서 이동). 나를 옮기면 내 사본이 만들어지고, 실제 나는 내 화면에서만 숨겨집니다. 위치 초기화는 방향까지 포함해 원래 서 있던 자리로 되돌립니다.",
+          "새 사본 제거 버튼은 포즈용 사본을 없애고 실제 인물을 다시 보여 줍니다."
         ],
         "changed": [
-          "일부 설정의 위치가 바뀌었습니다: 시야각은 카메라 › 렌즈, 사진 품질은 촬영, 시간대는 카메라 › 씬에 있고, 포즈는 별도의 포즈 섹션이 생겼습니다.",
-          "포토 스튜디오를 닫거나 룩을 삭제할 때 작은 창에서 확인을 묻습니다. Esc 로 단축키와 더 보기 팝업을 닫을 수 있습니다.",
-          "처음에는 패널이 새로운 크기와 위치로 열립니다. 다른 곳에 두었다면 다시 옮겨 주세요.",
-          "Stellar 2.37.0 이 필요합니다."
-        ],
-        "fixed": [
-          "사진에서도 머리카락의 림 라이트처럼 밝은 빛의 번짐이 실시간 화면과 똑같이 남습니다.",
-          "씬 일시정지 중에도 사진 모드의 사이드 패널 같은 게임 자체 메뉴가 중간에 멈추지 않고 정상적으로 열리고 닫힙니다.",
-          "일시정지 중에 고른 포즈나 순간이 바로 반영됩니다."
+          "포즈 섹션의 회전이 배치로 바뀌었고, 회전 슬라이더도 그 안으로 옮겨졌습니다.",
+          "이 사람 초기화는 이제 포즈만 초기화하고 사본은 씬에 남겨 둡니다.",
+          "게임의 이름 검색 대기 시간 중에도 UID 검색은 됩니다.",
+          "포토 스튜디오 파일은 이제 stellar\\plugindata\\stellar.photostudio.data(motions, poses 폴더)에 있습니다. 기존 파일은 처음 한 번 자동으로 옮겨집니다.",
+          "Stellar 2.38.0 이 필요합니다."
         ]
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarPhotoStudioPlugin.git",
-  "commit": "02172a19ff6e2bf42166545763c5a1c501427c90",
+  "commit": "982e985b33f37d2ed679eba7e51922f49853c72b",
   "projectPath": ".",
-  "tag": "v2.0.0",
+  "tag": "v2.1.0",
   "dependencies": [
     {
       "id": "reshade",

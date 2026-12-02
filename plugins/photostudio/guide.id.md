@@ -1,15 +1,16 @@
 # Studio Foto
 
-Ambil screenshot yang indah: sembunyikan antarmuka, gerakkan kamera bebas ke mana saja di
-sekitar adegan, bekukan momennya, pose-kan siapa saja, foto dalam bentuk potret atau persegi,
-tambahkan tampilan dan cahaya — lalu simpan foto beresolusi tinggi.
+Ambil screenshot yang indah: sembunyikan antarmuka, gerakkan kamera bebas ke mana saja di sekitar
+adegan, bekukan momennya, pose-kan siapa saja, foto dalam bentuk potret atau persegi, tambahkan
+tampilan dan cahaya — lalu simpan foto beresolusi tinggi. Dengan **Studio Gerak**, kamu bahkan bisa
+membuat orang menari.
 
 ![Panel Studio Foto](media/photostudio-inworld.png)
 
 ## Mulai cepat
 
 1. Pasang plugin-nya lalu jalankan game dalam mode **Dengan mod**. Studio Foto butuh Stellar
-   2.37.0 atau yang lebih baru.
+   2.38.0 atau yang lebih baru.
 2. Tekan **Shift+F10** untuk membuka panel Studio Foto.
 3. Tekan **F10** (atau **Tangkap** di bagian bawah panel) untuk mengambil foto. Foto disimpan ke
    folder screenshot-mu (Tangkap → Simpan ke).
@@ -28,7 +29,7 @@ Satu panel, dengan tujuh bagian berjajar di sisi kiri:
 - **Sembunyi** — apa yang disembunyikan di layarmu dan di fotomu.
 - **Kamera** — kamera bebas, **Lensa** (sudut pandang), **Adegan** (bekukan, reset, waktu) dan
   **Gerakan**.
-- **Gaya** — pose-kan siapa saja: pose, ekspresi, kepala dan mata, serta arah hadapnya.
+- **Gaya** — pose-kan siapa saja: pose, ekspresi, kepala dan mata, serta posisi berdirinya.
 - **Cahaya** — lampu, dan key light serta rim untuk satu orang.
 - **Tampilan** — tampilan yang kamu simpan di bagian atas, lalu warna, kedalaman ruang, white
   balance, LUT, bloom, vinyet dan butiran film.
@@ -180,11 +181,42 @@ Di kamera bebas kamu juga bisa mengeklik karakter.
 - **Kepala dan mata** — **Bawaan**, **Lensa** (melihat ke kamera) atau **Bebas**, dan **Kunci**.
   Di **Bebas**, seret titik di grid untuk membidik, atau geser dengan panah; **Langkah** (Halus ·
   Normal · Kasar) mengatur seberapa jauh tiap tekan panah bergerak.
-- **Putar** — memutar mereka menghadap ke arah yang kamu mau. **Atur ulang orang ini**
-  mengembalikannya.
+- **Posisi** — geser mereka ke **samping**, **maju** atau mundur, dan naik atau turun (**tinggi**),
+  sampai 50 m ke tiap arah dari tempat mereka berdiri, lalu **Putar** mereka. Pakai slider, atau
+  tekan **Geser di dunia** untuk menyeret pegangan di kaki mereka: titiknya menggeser di sepanjang
+  tanah (**Shift** = naik / turun), panah menggeser di satu garis, dan cincin memutar (**Ctrl** =
+  langkah 15°). Menyeret ruang kosong tetap memutar kamera seperti biasa. Menggeser dirimu sendiri
+  membuat salinan dirimu, dan dirimu yang asli hanya disembunyikan di layarmu. **Reset posisi**
+  mengembalikan mereka ke tempat semula, menghadap ke arah yang sama.
 
-Pemain lain dan NPC di-pose sebagai salinan yang hanya kamu bisa lihat; orang aslinya
-disembunyikan sampai kamu mereset adegan.
+**Atur ulang orang ini** mengembalikan pose, ekspresi, kepala dan mata, arah hadap, dan posisinya ke
+normal, dan orangnya tetap ada di adegan. **Hapus salinan** menghapus salinannya dan menampilkan
+orang aslinya lagi.
+
+Pemain lain dan NPC di-pose sebagai salinan yang hanya kamu bisa lihat; orang aslinya disembunyikan
+sampai kamu menghapus salinannya atau mereset adegan.
+
+![Pemain yang dipanggil, dipindahkan dengan pegangan Posisi](media/photostudio-summon-place.png)
+
+### File pose MMD
+
+Switch **Game / File MMD** di atas daftar pose memilih dari mana pose diambil. **File MMD**
+menampilkan file pose .vmd dan .vpd di folder poses (lihat **Lokasi file** di bawah); sub-folder
+menjadi grup. **Buka folder** membukanya dan **Muat ulang** membacanya lagi. Pilih file untuk
+langsung mem-pose orang yang dipilih: pose satu frame ditahan, dan .vmd yang bergerak diputar
+berulang, dengan **Momen** untuk memilih frame. Ekspresi, kepala dan mata, serta Posisi tetap bisa
+dipakai di atasnya. File pose berlaku untukmu dan pemain lain, bukan untuk NPC, dan hanya
+menggerakkan tubuh.
+
+### Panggil pemain
+
+**+ Panggil** mendatangkan pemain yang tidak ada di dekatmu. Ketik nama atau UID lalu tekan
+**Cari**. Nama bisa kembar, jadi cek UID-nya, lalu tekan **Panggil**. Mencari dengan UID tetap bisa
+walaupun jeda pencarian nama game sedang berjalan. Pemain yang dipanggil langsung dipilih di Gaya,
+dan kamu bisa mem-pose serta memindahkannya seperti orang lain. Hanya kamu yang melihatnya, dan
+pemain aslinya disembunyikan di layarmu selama dia dipanggil. Di daftar orang, dia tampil dengan
+potretnya dan tanda **DIPANGGIL**; ✕ (atau **Hapus salinan**) memulangkannya. Sampai 20 pemain bisa
+dipanggil sekaligus.
 
 ## Cahaya
 
@@ -209,6 +241,54 @@ Foto tetap menyimpan pendar dari cahaya terang, misalnya rim light yang kuat.
 **Atur ulang adegan** (Kamera → Adegan) membatalkan pembekuan, menghapus salinan yang di-pose dan
 cahaya, dan mengembalikan semua orang ke normal. Pindah zona, cutscene, atau mematikan Studio
 Foto melakukan hal yang sama.
+
+## Studio Gerak (beta)
+
+Studio Gerak membuat orang menari dengan gerakan MMD (file .vmd) — kamu, salinan, pemain yang tidak
+ada di dekatmu, bahkan monster, semuanya serempak. Buka dengan ubin **Studio Gerak** di peluncur
+Stellar setelah kamu masuk ke dunia. Hotkey-nya (putar semua / hentikan, jeda / lanjutkan,
+tampilkan / sembunyikan jendela) belum punya tombol sampai kamu memasangnya di Pengaturan Stellar → Hotkey.
+
+![Studio Gerak dengan beberapa penari yang serempak](media/photostudio-motionstudio.png)
+
+1. **Lagu** — taruh setiap lagu di foldernya sendiri di dalam folder motions, persis seperti saat
+   kamu mengunduhnya (**Buka folder** membukanya). File yang ditaruh langsung di folder motions
+   tampil sebagai **File lepas**. File baru muncul sendiri. **Pakai lagu ini** memberi tiap penari
+   sebuah tarian, menambahkan file wajah / bibir, dan memilih kamera serta musiknya; kamu tetap bisa
+   mengganti file tiap penari setelahnya.
+2. **Penari** — kamu selalu ada di daftar; ikon mata menyembunyikanmu hanya di layarmu.
+   **+ Salinan** menambahkan salinan dirimu. **+ Pemain** membuka **Klon pemain**: cari pemain mana pun
+   dengan nama atau UID, bahkan yang tidak ada di dekatmu, lalu tambahkan sebagai salinan yang hanya
+   kamu lihat. **+ Monster** membuka **Tambah monster** (eksperimental: banyak monster hanya menari
+   sebagian atau tidak sama sekali, dan yang menari dengan baik ditandai hijau). Sampai 20 salinan.
+   Tiap penari mendapat file **Tarian** dan bisa ditambah file wajah, bibir, atau tangan.
+3. **Putar** — **Putar semua** memulai semua orang serempak. **Jeda** menahan semua orang di
+   posenya, seret linimasa atau ketik waktu untuk melompat, **Putar dari sini** melanjutkan dari
+   momen itu, dan **Hentikan** mengakhirinya. **Ulang** mengulang lagunya, dan **Hitung mundur**
+   memberimu beberapa detik sebelum mulai.
+4. **Simpan setelan** mengingat susunan lagu: siapa yang menari dan di mana mereka berdiri.
+
+- **Posisi** — panah di kartu salinan menggeser dan memutarnya sampai 50 m dari tempatnya, dengan
+  slider atau pegangan di dunia yang sama seperti di Gaya › Posisi. **Ke saya**, **Hadap aku**, dan
+  **Hadap kamera** adalah pintasan; **Selesai** atau **Esc** mengakhirinya. Tombol kamera melakukan
+  hal yang sama untuk **Titik dasar kamera**, titik yang dikelilingi file kamera.
+- **Musik** memutar file .wav atau .mp3 lagunya dengan **Volume** sendiri; hanya kamu yang
+  mendengarnya.
+- **Kamera** memutar file kamera lagunya dan disimpan untuk lagu itu; hanya kamu yang melihatnya.
+  **Sembunyikan HUD** menyembunyikan HUD game dan jendela HUD dari mod-mu selama diputar, tapi
+  jendela Studio Gerak tetap terbuka.
+- **Mulut** bergerak mengikuti file wajah / bibir lagunya. Kalau ada yang terlihat aneh, **Lainnya ›
+  Perbaikan gerak…** bisa menurunkan lengan yang masuk ke badan (**Perbaiki lengan**), membuka mulut
+  lebih lebar, atau menggeser waktunya.
+
+## Lokasi file
+
+Studio Foto menyimpan filenya di folder game, di `stellar\plugindata\stellar.photostudio.data`:
+
+- `motions` — lagu dan tarian untuk Studio Gerak.
+- `poses` — file pose MMD untuk Gaya › File MMD.
+
+File dari versi sebelumnya dipindahkan ke sana secara otomatis pada kali pertama.
 
 ## Meminimalkan dan menutup
 

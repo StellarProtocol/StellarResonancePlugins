@@ -1,13 +1,14 @@
 # Photo Studio
 
 Take beautiful screenshots: hide the interface, move a free camera anywhere around the scene, freeze the moment, pose
-anyone, shoot in portrait or square, add looks and lights — then save a high-resolution photo.
+anyone, shoot in portrait or square, add looks and lights — then save a high-resolution photo. With **Motion Studio**
+you can even make people dance.
 
 ![The Photo Studio panel](media/photostudio-inworld.png)
 
 ## Quick start
 
-1. Install the plugin and launch the game **Modded**. Photo Studio needs Stellar 2.37.0 or newer.
+1. Install the plugin and launch the game **Modded**. Photo Studio needs Stellar 2.38.0 or newer.
 2. Press **Shift+F10** to open the Photo Studio panel.
 3. Press **F10** (or **Capture** at the bottom of the panel) to take a photo. Photos are saved to your screenshots
    folder (Capture → Save to).
@@ -25,7 +26,7 @@ One panel, with seven sections down the left side:
   the game's own photo mode.
 - **Hide** — what to hide on your screen and in your photos.
 - **Camera** — the free camera, **Lens** (field of view), **Scene** (freeze, reset, time of day) and **Movement**.
-- **Pose** — pose anyone: pose, expression, head and eyes, and turning them.
+- **Pose** — pose anyone: pose, expression, head and eyes, and where they stand.
 - **Lights** — lamps, and a key light and rim for one person.
 - **Look** — your saved looks at the top, then colour, depth of field, white balance, LUT, bloom, vignette and film
   grain.
@@ -152,9 +153,35 @@ already have a pose. In the free camera you can also click a character.
 - **Head and eyes** — **Default**, **Lens** (look at the camera) or **Free**, and **Lock**.
   In **Free**, drag the dot on the grid to aim, or nudge it with the arrows; **Step** (Fine · Normal · Coarse) sets how
   far each arrow press moves.
-- **Rotate** — turn them to face where you want. **Reset this person** puts them back.
+- **Place** — move them **side** to side, **forward** and back and up or down (**height**), up to 50 m each way from
+  where they stood, and **Turn** them. Use the sliders, or press **Move in world** to drag handles at their feet: the
+  point slides them along the ground (**Shift** = up / down), an arrow moves them along one line, and the ring turns
+  them (**Ctrl** = 15° steps). Dragging empty space still turns the camera. Moving yourself makes a copy of you, and the
+  real you is hidden on your screen only. **Reset place** puts them back where they stood, facing the same way.
 
-Other players and NPCs are posed as a copy only you can see; the real person is hidden until you reset the scene.
+**Reset this person** returns their pose, expression, head and eyes, facing and place to normal and keeps them in the
+scene. **Remove copy** takes the copy away and shows the real person again.
+
+Other players and NPCs are posed as a copy only you can see; the real person is hidden until you remove the copy or
+reset the scene.
+
+![A summoned player moved with the Place handles](media/photostudio-summon-place.png)
+
+### MMD pose files
+
+The **Game / MMD files** switch above the pose list picks where poses come from. **MMD files** lists the .vmd and .vpd
+pose files in the poses folder (see **Your files** below); sub-folders become groups. **Open folder** opens it and
+**Refresh** reads it again. Pick a file to pose the selected person at once: a one-frame pose is held, and an animated
+.vmd plays in a loop, with **Moment** picking the frame. Expression, head and eyes, and Place still work on top. Pose
+files work on you and other players, not on NPCs, and they only move the body.
+
+### Summon player
+
+**+ Summon** brings in a player who isn't nearby. Type a name or UID and press **Search**. Names can repeat, so check
+the UID, then press **Summon**. Searching by UID works even while the game's name-search cooldown is running. The
+summoned player is selected in Pose, and you pose and place them like anyone else. Only you see them, and the real
+player is hidden on your screen while their summon is out. In the person list they have their portrait and a
+**SUMMONED** tag; ✕ (or **Remove copy**) sends them away. Up to 20 players can be summoned at once.
 
 ## Lights
 
@@ -175,6 +202,47 @@ Photos keep the glow of bright light, such as a strong rim light.
 
 **Reset scene** (Camera → Scene) unfreezes, removes posed copies and lights, and brings everyone back to normal.
 Changing zone, a cutscene or turning Photo Studio off does the same.
+
+## Motion Studio (beta)
+
+Motion Studio makes people dance to MMD motions (.vmd files) — you, copies, players who aren't nearby and even
+monsters, all in sync. Open it with the **Motion Studio** tile in the Stellar launcher once you are in the world. Its
+hotkeys (play all / stop, pause / resume, show / hide the window) have no key until you set one in Stellar Settings →
+Hotkeys.
+
+![Motion Studio with several dancers in sync](media/photostudio-motionstudio.png)
+
+1. **Song** — put each song in its own folder inside the motions folder, just as you downloaded it (**Open folder**
+   opens it). Files placed straight in the motions folder are listed as **Loose files**. New files show up on their
+   own. **Use this song** gives each dancer a dance, adds the face / lip file and picks the camera and music; you can
+   still change any dancer's files afterwards.
+2. **Dancers** — you are always on the list; the eye hides you on your screen only. **+ Copy** adds a copy of you.
+   **+ Player** opens **Clone player**: find any player by name or UID, even one who isn't nearby, and add them as a
+   copy only you see. **+ Monster** opens **Add monster** (experimental: many monsters dance only partly or not at all,
+   and green marks the ones that dance well). Up to 20 copies. Each dancer gets a **Dance** file and can take an extra
+   face, lip or hands file.
+3. **Play** — **Play all** starts everyone in sync. **Pause** holds everyone in their pose, drag the timeline or type a
+   time to jump, **Play from here** carries on from that moment and **Stop** ends it. **Loop** repeats the song, and
+   **Count-in** gives you a few seconds before it starts.
+4. **Save setup** remembers the song's line-up: who dances and where they stand.
+
+- **Place** — the arrows on a copy's card move and turn it, up to 50 m from its spot, with sliders or the same handles
+  in the world as Pose › Place. **To me**, **Face me** and **Face camera** are shortcuts; **Done** or **Esc** finishes.
+  The camera button does the same for the **Camera base**, the point a camera file moves around.
+- **Music** plays the song's .wav or .mp3 with its own **Volume**; only you hear it.
+- **Camera** plays the song's camera file and is saved for that song; only you see it. **Hide HUD** hides the game HUD
+  and your mods' HUD windows while it plays, and keeps Motion Studio's own windows open.
+- **Mouths** move with the song's face / lip file. If something looks off, **More › Motion fixes…** can tilt down arms
+  that sink into the body (**Fix arms**), open the mouth wider or shift its timing.
+
+## Your files
+
+Photo Studio keeps its files in the game folder under `stellar\plugindata\stellar.photostudio.data`:
+
+- `motions` — songs and dances for Motion Studio.
+- `poses` — MMD pose files for Pose › MMD files.
+
+Files from older versions are moved there automatically the first time.
 
 ## Minimizing and closing
 
