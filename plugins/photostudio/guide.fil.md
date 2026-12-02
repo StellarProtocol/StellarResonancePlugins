@@ -1,16 +1,16 @@
 # Photo Studio
 
-Kumuha ng magagandang screenshot: itago ang interface, igalaw ang free camera kahit saan sa
-paligid ng eksena, i-freeze ang sandali, pumose ang kahit sino, kumuha ng portrait at square na
-litrato, magdagdag ng mga look at ilaw — pagkatapos i-save bilang litratong mataas ang
-resolusyon.
+Kumuha ng magagandang screenshot: itago ang interface, igalaw ang free camera kahit saan sa paligid
+ng eksena, i-freeze ang sandali, pumose ang kahit sino, kumuha ng portrait at square na litrato,
+magdagdag ng mga look at ilaw — pagkatapos i-save bilang litratong mataas ang resolusyon. Sa
+**Motion Studio**, puwede mo pa silang pasayawin.
 
 ![Ang panel ng Photo Studio](media/photostudio-inworld.png)
 
 ## Mabilisang simula
 
 1. I-install ang plugin at i-launch ang laro nang **May mod**. Kailangan ng Photo Studio ang
-   Stellar 2.37.0 o mas bago.
+   Stellar 2.38.0 o mas bago.
 2. Pindutin ang **Shift+F10** para buksan ang panel ng Photo Studio.
 3. Pindutin ang **F10** (o ang **Kumuha** sa ibaba ng panel) para kumuha ng litrato. Nase-save
    ang mga litrato sa folder ng screenshot mo (Kuha → I-save sa).
@@ -30,7 +30,7 @@ Iisang panel, may pitong seksyon pababa sa kaliwang gilid:
 - **Itago** — kung ano ang itatago sa screen mo at sa mga litrato mo.
 - **Kamera** — ang free camera, **Lente** (field of view), **Eksena** (freeze, reset, oras) at
   **Galaw**.
-- **Postura** — pumose ang kahit sino: pose, ekspresyon, ulo at mata, at pagbaling sa kanila.
+- **Postura** — pumose ang kahit sino: pose, ekspresyon, ulo at mata, at kung saan sila nakatayo.
 - **Ilaw** — mga lampara, at key light saka rim para sa isang tao.
 - **Itsura** — ang mga na-save mong itsura sa itaas, pagkatapos kulay, depth of field, white
   balance, LUT, bloom, vignette at film grain.
@@ -197,10 +197,44 @@ Sa free camera, puwede mo ring i-click ang isang karakter.
   Sa **Malaya**, i-drag ang tuldok sa grid para mag-aim, o itulak gamit ang mga arrow;
   tinutukoy ng **Hakbang** (Pino · Normal · Magaspang) kung gaano kalayo ang kada pindot ng
   arrow.
-- **Iikot** — ibaling sila sa direksyong gusto mo. Ibinabalik sila ng **I-reset ang taong ito**.
+- **Puwesto** — ilipat sila sa **gilid**, **abante** o atras at pataas o pababa (**taas**), hanggang
+  50 m sa bawat direksyon mula sa kinatayuan nila, at **Ikot** sila. Gamitin ang mga slider, o
+  pindutin ang **Ilipat sa mundo** para i-drag ang mga hawakan sa paanan nila: ang tuldok ay
+  nagpapadulas sa kanila sa lupa (**Shift** = pataas / pababa), ang arrow ay naglilipat sa isang
+  linya lang, at ang singsing ay umiikot sa kanila (**Ctrl** = 15° kada hakbang). Ang pag-drag sa
+  bakanteng espasyo ay umiikot pa rin sa camera. Kapag inilipat mo ang sarili mo, gagawa ito ng
+  kopya mo, at sa screen mo lang nakatago ang tunay na ikaw. Ibinabalik sila ng **I-reset ang
+  puwesto** sa dati nilang kinatayuan at pagkakaharap.
 
-Pinopose ang ibang manlalaro at NPC bilang kopya na ikaw lang ang nakakakita; nakatago ang
-tunay na tao hanggang i-reset mo ang eksena.
+Ibinabalik ng **I-reset ang taong ito** sa normal ang pose, ekspresyon, ulo at mata, pagkakaharap at
+puwesto nila, at nananatili sila sa eksena. Inaalis ng **Alisin ang kopya** ang kopya at ipinapakita
+ulit ang tunay na tao.
+
+Pinopose ang ibang manlalaro at NPC bilang kopya na ikaw lang ang nakakakita; nakatago ang tunay na
+tao hanggang alisin mo ang kopya o i-reset ang eksena.
+
+![Isang ipinatawag na player na inilipat gamit ang mga hawakan ng Puwesto](media/photostudio-summon-place.png)
+
+### Mga MMD pose file
+
+Pinipili ng switch na **Laro / Mga MMD file** sa itaas ng listahan ng pose kung saan manggagaling
+ang mga pose. Inililista ng **Mga MMD file** ang mga .vmd at .vpd na pose file sa poses folder
+(tingnan ang **Lokasyon ng mga file** sa ibaba); nagiging grupo ang mga sub-folder. Binubuksan ito
+ng **Buksan ang folder** at binabasa ulit ng **I-refresh**. Pumili ng file para agad ma-pose ang
+napiling tao: hinahawakan ang pose na iisang frame, at umuulit ang gumagalaw na .vmd, kung saan ang
+**Sandali** ang pumipili ng frame. Gumagana pa rin sa ibabaw nito ang ekspresyon, ulo at mata, at
+Puwesto. Para sa iyo at sa ibang player ang mga pose file, hindi sa NPC, at katawan lang ang
+ginagalaw nila.
+
+### Ipatawag ang player
+
+Nagdadala ang **+ Ipatawag** ng player na wala sa malapit. I-type ang pangalan o UID at pindutin ang
+**Hanapin**. Puwedeng magkapareho ang mga pangalan kaya tingnan ang UID, saka pindutin ang
+**Ipatawag**. Gumagana ang paghahanap gamit ang UID kahit tumatakbo pa ang cooldown ng paghahanap ng
+pangalan sa laro. Napipili sa Postura ang ipinatawag na player, at puwede mo siyang i-pose at ilipat
+gaya ng iba. Ikaw lang ang nakakakita sa kanya, at nakatago sa screen mo ang tunay na player habang
+nakatawag siya. Sa listahan ng tao, may portrait siya at tag na **TINAWAG**; pinauuwi siya ng ✕ (o
+ng **Alisin ang kopya**). Hanggang 20 player ang puwedeng ipatawag nang sabay.
 
 ## Ilaw
 
@@ -226,6 +260,59 @@ Nananatili sa litrato ang liwanag ng matinding ilaw, gaya ng malakas na rim ligh
 Inaalis ng **I-reset ang eksena** (Kamera → Eksena) ang freeze, tinatanggal ang mga na-pose na
 kopya at ilaw, at ibinabalik ang lahat sa normal. Ginagawa rin ito ng pagpalit ng zone, isang
 cutscene, o pag-off sa Photo Studio.
+
+## Motion Studio (beta)
+
+Pinasasayaw ng Motion Studio ang mga tao gamit ang MMD motion (mga .vmd file) — ikaw, mga kopya, mga
+player na wala sa malapit at pati mga halimaw, lahat nang sabay-sabay. Buksan ito gamit ang tile na
+**Motion Studio** sa Stellar launcher kapag nasa mundo ka na. Walang key ang mga hotkey nito (i-play
+lahat / ihinto, i-pause / ituloy, ipakita / itago ang window) hangga't hindi mo itinatakda sa Mga
+Setting ng Stellar → Mga Hotkey.
+
+![Motion Studio na may ilang mananayaw na sabay-sabay](media/photostudio-motionstudio.png)
+
+1. **Kanta** — ilagay ang bawat kanta sa sarili nitong folder sa loob ng motions folder, gaya ng
+   pagkaka-download mo (binubuksan ito ng **Buksan ang folder**). Nakalista bilang **Hiwalay na
+   file** ang mga file na direktang nasa motions folder. Kusang lumalabas ang mga bagong file.
+   Binibigyan ng **Gamitin ito** ng sayaw ang bawat mananayaw, idinadagdag ang file ng mukha / labi,
+   at pinipili ang camera at musika; puwede mo pa ring palitan ang mga file ng bawat mananayaw
+   pagkatapos.
+2. **Mga mananayaw** — lagi kang nasa listahan; itinatago ka ng icon na mata sa screen mo lang.
+   Nagdadagdag ang **+ Kopya** ng kopya mo. Binubuksan ng **+ Player** ang **I-clone ang player**:
+   hanapin ang kahit sinong player ayon sa pangalan o UID, kahit wala siya sa malapit, at idagdag
+   siya bilang kopyang ikaw lang ang nakakakita. Binubuksan ng **+ Halimaw** ang **Magdagdag ng
+   halimaw** (eksperimental: maraming halimaw ang bahagya lang o hindi talaga sumasayaw, at berde
+   ang mga mahusay sumayaw). Hanggang 20 kopya. May file na **Sayaw** ang bawat mananayaw at
+   puwedeng dagdagan ng file ng mukha, labi o kamay.
+3. **I-play** — sabay-sabay na sinisimulan ng **I-play lahat** ang lahat. Pinahihinto ng **I-pause**
+   ang lahat sa pose nila; i-drag ang timeline o mag-type ng oras para tumalon, itinutuloy ng
+   **I-play mula rito** mula sa sandaling iyon, at tinatapos ito ng **Ihinto**. Inuulit ng
+   **Ulitin** ang kanta, at binibigyan ka ng **Bilang** ng ilang segundo bago ito magsimula.
+4. Naaalala ng **I-save ang setup** ang line-up ng kanta: kung sino ang sumasayaw at kung saan sila
+   nakatayo.
+
+- **Puwesto** — inililipat at iniikot ng mga arrow sa card ng kopya ang kopya, hanggang 50 m mula sa
+  puwesto nito, gamit ang mga slider o ang parehong mga hawakan sa mundo gaya ng sa Postura ›
+  Puwesto. Mga shortcut ang **Sa tabi ko**, **Sa akin** at **Sa kamera**; tinatapos ito ng **Tapos**
+  o **Esc**. Ganoon din ang ginagawa ng button ng camera para sa **Base ng camera**, ang puntong
+  iniikutan ng camera file.
+- Pinapatugtog ng **Musika** ang .wav o .mp3 ng kanta na may sariling **Lakas**; ikaw lang ang
+  nakakarinig.
+- Pinapatakbo ng **Camera** ang camera file ng kanta at naka-save ito para sa kantang iyon; ikaw
+  lang ang nakakakita. Itinatago ng **Itago ang HUD** ang HUD ng laro at ang mga HUD window ng mga
+  mod mo habang tumatakbo ito, pero nananatiling bukas ang mga window ng Motion Studio.
+- Gumagalaw ang **bibig** ayon sa file ng mukha / labi ng kanta. Kapag may mukhang mali, kaya ng
+  **Iba pa › Ayos ng galaw…** na ibaba ang mga brasong lumulubog sa katawan (**Ayusin braso**),
+  ibuka nang mas malaki ang bibig, o iusog ang timing nito.
+
+## Lokasyon ng mga file
+
+Nasa folder ng laro ang mga file ng Photo Studio, sa `stellar\plugindata\stellar.photostudio.data`:
+
+- `motions` — mga kanta at sayaw para sa Motion Studio.
+- `poses` — mga MMD pose file para sa Postura › Mga MMD file.
+
+Awtomatikong inililipat doon ang mga file mula sa mga lumang bersyon sa unang beses.
 
 ## Pagliit at pagsasara
 
