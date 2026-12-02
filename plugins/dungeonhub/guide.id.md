@@ -83,6 +83,7 @@ Pakai layanan NPC dari mana saja, tanpa perlu berjalan ke tempatnya.
   melepasnya. Sematan Anda tersimpan.
 - Layanan dari event terbatas hanya muncul selama event berlangsung. Kalau sebuah layanan tidak bisa dipakai saat
   ini, pesan akan menjelaskan alasannya.
+- Stasiun crafting dan toko yang dibuka dari sini menjaga kamera tetap pada karakter Anda.
 
 ## Konfirmasi Dungeon
 

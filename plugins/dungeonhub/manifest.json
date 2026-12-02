@@ -2,7 +2,7 @@
   "id": "dungeonhub",
   "name": "Dungeon Hub",
   "description": "Every dungeon in one window: pick a dungeon and a difficulty, then go in Solo, start a Match or enter with your Party. Also swaps the game's full-screen entry confirm for a small window that shows who is ready.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "dll": "Stellar.DungeonHub.dll",
   "author": "Stellar",
   "tags": [
@@ -35,14 +35,14 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.30.0",
-  "date": "2026-11-23",
+  "date": "2026-12-02",
   "changelog": {
     "added": [
-      "Dungeon Confirm: party leaders get a Kidnap button. It accepts for everyone who isn't ready yet, so the party gets in without waiting on them. You can press it again until the confirm closes."
+      "New NPC: Reynal, with the Merchant Guild Shop and the Mobius Merchant Guild, where you can sell items for vouchers."
     ],
     "changed": [],
     "fixed": [
-      "Pictures in the hub's lists now show straight away when you scroll or reopen the hub, instead of popping in."
+      "Culinary opened from the hub now works properly."
     ],
     "removed": []
   },
@@ -58,11 +58,11 @@
       ],
       "changelog": {
         "added": [
-          "入場確認：パーティーリーダーに「誘拐」ボタンが追加されました。まだ準備完了していないメンバー全員の代わりに承諾するので、待たずにパーティーで入場できます。確認画面が閉じるまで何度でも押せます。"
+          "新しいNPC：Reynalを追加しました。商会ショップと、アイテムを売って引換券に換えられる商会のサービスが使えます。"
         ],
         "changed": [],
         "fixed": [
-          "ハブのリストの画像が、スクロールしたときやハブを開き直したときに遅れて出ず、すぐに表示されるようになりました。"
+          "ハブから開いた料理が正しく動作するようになりました。"
         ]
       }
     },
@@ -77,11 +77,11 @@
       ],
       "changelog": {
         "added": [
-          "ยืนยันเข้าดันเจี้ยน: หัวหน้าปาร์ตี้มีปุ่ม \"ลักพาตัว\" แล้ว ปุ่มนี้กดยอมรับแทนทุกคนที่ยังไม่พร้อม ปาร์ตี้จึงเข้าได้โดยไม่ต้องรอ กดซ้ำได้จนกว่าหน้าต่างยืนยันจะปิด"
+          "NPC ใหม่: Reynal พร้อมร้านสมาคมพ่อค้า และบริการขายไอเทมเพื่อแลกเป็นบัตรแลกของ"
         ],
         "changed": [],
         "fixed": [
-          "รูปภาพในรายการแสดงทันทีเมื่อเลื่อนหรือเปิดศูนย์ดันเจี้ยนอีกครั้ง ไม่โผล่ขึ้นมาทีหลังแล้ว"
+          "ทำอาหารที่เปิดจากศูนย์ดันเจี้ยนทำงานได้ถูกต้องแล้ว"
         ]
       }
     },
@@ -96,11 +96,11 @@
       ],
       "changelog": {
         "added": [
-          "Konfirmasi Dungeon: ketua party kini punya tombol Culik. Tombol ini menerima atas nama semua anggota yang belum siap, jadi party bisa masuk tanpa menunggu mereka. Bisa ditekan lagi sampai konfirmasi ditutup."
+          "NPC baru: Reynal, dengan Toko Serikat Dagang dan layanan untuk menjual item demi voucher."
         ],
         "changed": [],
         "fixed": [
-          "Gambar di daftar hub kini langsung tampil saat menggulir atau membuka hub lagi, tidak muncul belakangan."
+          "Kuliner yang dibuka dari hub kini berfungsi dengan benar."
         ]
       }
     },
@@ -115,11 +115,11 @@
       ],
       "changelog": {
         "added": [
-          "Kumpirmasyon sa Dungeon: may button na Dukutin na ang mga party leader. Tumatanggap ito para sa lahat ng hindi pa handa, kaya makakapasok ang party nang hindi na naghihintay. Puwede mo itong pindutin ulit hanggang magsara ang confirm."
+          "Bagong NPC: si Reynal, kasama ang Tindahan ng Merchant Guild at ang Mobius Merchant Guild, kung saan puwede kang magbenta ng items kapalit ng mga voucher."
         ],
         "changed": [],
         "fixed": [
-          "Agad nang lumalabas ang mga larawan sa mga listahan ng hub kapag nag-scroll ka o binuksan ulit ang hub, sa halip na sumulpot nang huli."
+          "Gumagana na nang maayos ang Pagluluto na binuksan mula sa hub."
         ]
       }
     },
@@ -134,17 +134,17 @@
       ],
       "changelog": {
         "added": [
-          "입장 확인: 파티장에게 \"납치\" 버튼이 생겼습니다. 아직 준비하지 않은 파티원 모두를 대신해 수락하므로 기다리지 않고 입장할 수 있습니다. 확인 창이 닫힐 때까지 다시 누를 수 있습니다."
+          "새 NPC: Reynal이 추가되었습니다. 상회 상점과, 아이템을 팔아 교환권으로 바꾸는 상회 서비스를 이용할 수 있습니다."
         ],
         "changed": [],
         "fixed": [
-          "허브 목록의 그림이 스크롤하거나 허브를 다시 열 때 늦게 뜨지 않고 바로 표시됩니다."
+          "허브에서 연 요리가 이제 정상적으로 작동합니다."
         ]
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarDungeonHubPlugin.git",
-  "commit": "601fb0e0c6c2d68037af1a21045f04f878b3ce24",
+  "commit": "3f8606b7fb2d22318008f20d4e53a61a9d817ad3",
   "projectPath": ".",
-  "tag": "v1.2.0"
+  "tag": "v1.2.1"
 }
