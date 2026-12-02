@@ -42,8 +42,7 @@
     ],
     "changed": [],
     "fixed": [
-      "Culinary opened from the hub now cooks every dish in a batch. It used to stop after the first one.",
-      "Crafting stations and shops opened from the hub keep the camera on your character instead of jumping to the station or shop."
+      "Culinary opened from the hub now works properly."
     ],
     "removed": []
   },
@@ -63,8 +62,7 @@
         ],
         "changed": [],
         "fixed": [
-          "ハブから開いた料理で、まとめて作るときに1品目で止まらず、すべて作れるようになりました。",
-          "ハブから開いた製作台やショップで、カメラが製作台やショップに飛ばず、キャラクターを映したままになりました。"
+          "ハブから開いた料理が正しく動作するようになりました。"
         ]
       }
     },
@@ -83,8 +81,7 @@
         ],
         "changed": [],
         "fixed": [
-          "ทำอาหารที่เปิดจากศูนย์ดันเจี้ยนทำครบทุกจานเมื่อทำทีละหลายจานแล้ว ไม่หยุดหลังจานแรกอีก",
-          "โต๊ะคราฟต์และร้านค้าที่เปิดจากศูนย์ดันเจี้ยน กล้องจะอยู่ที่ตัวละครของคุณ ไม่กระโดดไปที่โต๊ะคราฟต์หรือร้านค้าแล้ว"
+          "ทำอาหารที่เปิดจากศูนย์ดันเจี้ยนทำงานได้ถูกต้องแล้ว"
         ]
       }
     },
@@ -103,8 +100,7 @@
         ],
         "changed": [],
         "fixed": [
-          "Kuliner yang dibuka dari hub kini memasak semua hidangan dalam satu kali masak. Sebelumnya berhenti setelah hidangan pertama.",
-          "Stasiun crafting dan toko yang dibuka dari hub kini menjaga kamera tetap pada karakter Anda, tidak melompat ke stasiun atau toko."
+          "Kuliner yang dibuka dari hub kini berfungsi dengan benar."
         ]
       }
     },
@@ -123,8 +119,7 @@
         ],
         "changed": [],
         "fixed": [
-          "Niluluto na ng Pagluluto na binuksan mula sa hub ang bawat ulam sa isang batch. Dati, humihinto ito pagkatapos ng una.",
-          "Nananatili na sa character mo ang camera kapag nagbukas ka ng crafting station o shop mula sa hub, sa halip na tumalon papunta sa station o shop."
+          "Gumagana na nang maayos ang Pagluluto na binuksan mula sa hub."
         ]
       }
     },
@@ -143,8 +138,7 @@
         ],
         "changed": [],
         "fixed": [
-          "허브에서 연 요리가 여러 개를 한 번에 만들 때 첫 번째에서 멈추지 않고 모두 만듭니다.",
-          "허브에서 연 제작대와 상점에서 카메라가 제작대나 상점으로 튀지 않고 캐릭터를 계속 비춥니다."
+          "허브에서 연 요리가 이제 정상적으로 작동합니다."
         ]
       }
     }
