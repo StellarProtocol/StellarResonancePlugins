@@ -85,6 +85,7 @@ Gamitin ang mga serbisyo ng isang NPC kahit saan, nang hindi naglalakad papunta 
   **Naka-pin** para i-unpin. Nase-save ang mga pin mo.
 - Lumalabas lang ang mga serbisyo mula sa isang limited-time event habang tumatakbo ang event. Kapag hindi magagamit
   ngayon ang isang serbisyo, may mensaheng magsasabi kung bakit.
+- Kapag nagbukas ka rito ng crafting station o shop, nananatili sa character mo ang camera.
 
 ## Kumpirmasyon sa Dungeon
 

@@ -82,6 +82,7 @@ Use an NPC's services from anywhere, without walking to them.
   unpin. Your pins are saved.
 - Services from a limited-time event only show while the event is running. If a service can't be used right
   now, a message tells you why.
+- Crafting stations and shops opened here keep the camera on your character.
 
 ## Dungeon Confirm
 
