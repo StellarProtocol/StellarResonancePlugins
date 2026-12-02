@@ -11,106 +11,107 @@ client na ito, agad na ipakita ang usapan ng NPC, mas maayos na laban, screensav
 1. I-install ang plugin at i-launch ang laro nang **May mod**.
 2. Mag-log in sa isang character, buksan ang Stellar menu at i-click ang **MultiTool**.
 3. I-click ang card ng tool para buksan ito. Ipinapakita ng bawat card kung ano ang ginagawa ng tool na iyon ngayon.
+4. Ipinapakita ng MultiTool ang mga window nito sa wikang pinili mo sa settings ng Stellar. Kapag pinalitan mo ang wika roon, agad itong sumusunod.
 
-## Mute Instruments (I-mute ang mga instrumento)
+## I-mute ang Instrumento
 
 Patahimikin ang instrumento ng ibang player na tumutugtog sa malapit. Ang mga nota lang ang nawawala: ang tumutugtog,
 ang animation niya at ang nameplate niya ay nananatiling gaya ng dati.
 
-![Mute Instruments (I-mute ang mga instrumento)](media/band-mute.png)
+![I-mute ang Instrumento](media/band-mute.png)
 
-- **Enable** (I-on): ino-on o ino-off ang pag-mute.
+- **Paganahin**: ino-on o ino-off ang pag-mute.
 - **Mode**: pinipili kung paano gagana ang listahan:
   - **Blacklist**: naka-mute ang mga player sa listahan mo, normal na tumutugtog ang iba.
   - **Whitelist**: naka-mute ang lahat maliban sa mga player sa listahan mo.
-- **Hearing now** (Naririnig ngayon): nakalista ang lahat ng naririnig mong tumutugtog ngayon. I-click ang pangalan
+- **Naririnig ngayon**: nakalista ang lahat ng naririnig mong tumutugtog ngayon. I-click ang pangalan
   para idagdag ito sa listahan mo.
-- **Muted** (Naka-mute) / **Allowed** (Pinapayagan): ang naka-save mong listahan. I-click ang pangalan para alisin
-  ulit ito. Binubura ng **Unmute all** (I-unmute lahat) o **Clear allow-list** (Burahin ang allow-list) ang laman nito.
+- **Naka-mute** / **Pinapayagan**: ang naka-save mong listahan. I-click ang pangalan para alisin
+  ulit ito. Binubura ng **I-unmute lahat** o **Burahin ang allow-list** ang laman nito.
 
 Nananatili ang listahan mo kahit isara mo ang laro, kaya ang player na na-mute mo ay naka-mute pa rin sa susunod na
 tumugtog siya malapit sa iyo.
 
-## Auto-Accept Invites (Awtomatikong pagtanggap ng imbitasyon)
+## Auto-Tanggap ng Imbitasyon
 
-Awtomatikong tanggapin ang mga imbitasyon at request. May tatlong pagpipilian ang bawat uri: **Off** (ikaw ang sasagot), **Listed** (mula lang sa mga player sa listahan) at **Everyone** (mula kahit kanino).
+Awtomatikong tanggapin ang mga imbitasyon at request. May tatlong pagpipilian ang bawat uri: **Sarado** (ikaw ang sasagot), **Nakalista** (mula lang sa mga player sa listahan) at **Lahat** (mula kahit kanino).
 
-![Auto-Accept Invites (Awtomatikong pagtanggap ng imbitasyon)](media/auto-accept.png)
+![Auto-Tanggap ng Imbitasyon](media/auto-accept.png)
 
 - **Party**: mga imbitasyon sa party, at mga request na sumali sa party mo.
-- **Social**: mga imbitasyon sa co-op emote at sa pagsakay nang magkasama.
-- **Party leader requests** (Mga request na maging leader): humihiling ang isang miyembro na siya na ang maging leader habang ikaw ang leader.
-- May sariling **Party**, **Social** at **Leader** na switch ang bawat player sa listahan, na ginagamit kapag **Listed** ang napili para sa uring iyon. Alisin ang isang player gamit ang **✕** sa row niya, o burahin ang buong listahan gamit ang **Clear all** (Burahin lahat).
+- **Sosyal**: mga imbitasyon sa co-op emote at sa pagsakay nang magkasama.
+- **Hiling na maging lider**: humihiling ang isang miyembro na siya na ang maging lider habang ikaw ang lider.
+- May sariling **Party**, **Sosyal** at **Lider** na switch ang bawat player sa listahan, na ginagamit kapag **Nakalista** ang napili para sa uring iyon. Alisin ang isang player gamit ang **✕** sa row niya, o burahin ang buong listahan gamit ang **Burahin lahat**.
 - Kapag natanggap na, kusang nagsasara ang invite card ng laro.
 
 ### Pagdagdag ng player
 
-![Pagdagdag ng player](media/add-player.png)
+![Magdagdag ng Player](media/add-player.png)
 
-- **From the name card** (Mula sa name card): buksan ang name card ng kahit sinong player (i-click ang pangalan o
-  avatar niya) at pindutin ang **Auto-Accept** sa hanay ng mga button ng card. Madadagdag siya sa listahan mo at
-  magbubukas ang isang maliit na window kung saan pipiliin mo kung ano ang tatanggapin mula sa kanya. Naka-off ang lahat ng switch sa simula.
-- **Gamit ang pangalan o UID**: i-click ang **Add player…** (Magdagdag ng player), i-type ang bahagi ng pangalan o ang UID, at pindutin ang **Search** (Hanapin). Puwedeng magkapareho ang mga pangalan, kaya tingnan muna ang UID bago pindutin ang **Add** (Idagdag). Nililimitahan ng laro kung gaano kadalas ka makakapaghanap, kaya maghintay ng ilang segundo sa pagitan.
+- **Mula sa name card**: buksan ang name card ng kahit sinong player (i-click ang pangalan o
+  avatar niya) at pindutin ang **Auto-Tanggap** sa hanay ng mga button ng card. Madadagdag siya sa listahan mo at
+  magbubukas ang isang maliit na window kung saan pipiliin mo kung ano ang tatanggapin mula sa kanya. **Sarado** ang lahat ng switch sa simula.
+- **Gamit ang pangalan o UID**: i-click ang **Magdagdag ng player…**, i-type ang bahagi ng pangalan o ang UID, at pindutin ang **Hanapin**. Puwedeng magkapareho ang mga pangalan, kaya tingnan muna ang UID bago pindutin ang **Idagdag**. Nililimitahan ng laro kung gaano kadalas ka makakapaghanap, kaya maghintay ng ilang segundo sa pagitan.
 
-## Language & Text (Wika at text)
+## Wika at Teksto
 
-Ipakita ang lahat ng wika ng text at boses na laman ng game client na ito sa **Mga Setting › Wika** ng laro, hindi
-lang ang mga inaalok sa rehiyon mo, at palabasin agad ang text ng usapan ng NPC.
+Ipakita ang lahat ng wika ng teksto at boses na laman ng game client na ito sa **Mga Setting › Wika** ng laro, hindi
+lang ang mga inaalok sa rehiyon mo, at palabasin agad ang teksto ng usapan ng NPC.
 
-![Language & Text (Wika at text)](media/language-text.png)
+![Wika at Teksto](media/language-text.png)
 
-- **Unlock all text languages** (I-unlock lahat ng wika ng text): idinadagdag ang bawat wika ng text sa listahan ng
+- **I-unlock lahat ng wika ng teksto**: idinadagdag ang bawat wika ng teksto sa listahan ng
   wika ng laro.
-- **Unlock extra voice languages** (I-unlock ang dagdag na wika ng boses): idinadagdag ang mga wika ng boses na nasa
+- **I-unlock ang dagdag na wika ng boses**: idinadagdag ang mga wika ng boses na nasa
   client mo.
 - Magkakabisa ang pagbabago ng wika pagkatapos mong i-restart ang laro. Saka mo piliin ang wika sa sariling setting
   ng laro.
-- **No text animation** (Walang animation ng text, nasa **NPC dialog**): buo nang lumalabas agad ang bawat linya ng
-  NPC sa halip na isa-isang titik. Gumagana mula sa susunod na linya, hindi kailangang mag-restart. Naka-off sa simula.
+- **Walang text animation** (nasa **Usapan ng NPC**): buo nang lumalabas agad ang bawat linya ng
+  NPC sa halip na isa-isang titik. Gumagana mula sa susunod na linya, hindi kailangang mag-restart. **Sarado** sa simula.
 
-## Performance
+## Pagganap
 
 Mas maayos na laban sa mga siksikang dungeon at raid. Itago ang mga skill effect ng ibang player, at hindi gaanong madalas i-redraw ang party list.
 
-![Performance](media/performance.png)
+![Pagganap](media/performance.png)
 
-**Hide (Itago)** (kapag On ang switch, nakatago ang ganoong uri ng effect):
+**Itago** (kapag **Bukas** ang switch, nakatago ang ganoong uri ng effect):
 
-- **Other players' effects (Effects ng ibang player)**: itinatago ang mga skill effect na ginamit ng ibang player. Batay ito sa kung sino ang gumamit ng skill, kaya nakikita pa rin ang atake ng boss na tumama sa ibang player. May tatlong row sa ilalim para i-fine-tune:
-  - **…their pets & summons (Mga pet at summon nila)**: itago rin ang mga pet, summon at mga projectile na pinapakawalan nila.
-  - **…their heals & buffs (Mga heal at buff nila)**: itago rin ang mga healing circle at support zone. Iwanang Off para makita mo pa rin kung saan tatayo.
-  - **…their effects on me (Mga effect nila sa akin)**: itago rin ang heal, shield at iba pang effect na inilagay nila sa iyo.
-- **My own effects (Sarili kong effects)**: itinatago ang visuals ng sarili mong mga skill.
-- **Boss & monster effects (Effects ng boss at monster)**: itinatago ang visuals ng sariling skill ng boss at mga monster.
-- **Telegraphs & important markers (Mga babala at mahalagang marker)**: mga babala ng atake ng boss, danger zone at aiming circle.
-  ⚠️ Kapag in-On ito, maitatago ang mga babala ng boss at puwedeng hindi na malaro ang raid. Iwanang Off.
+- **Effect ng ibang player**: itinatago ang mga skill effect na ginamit ng ibang player. Batay ito sa kung sino ang gumamit ng skill, kaya nakikita pa rin ang atake ng boss na tumama sa ibang player. May tatlong row sa ilalim para i-fine-tune:
+  - **…ng pets at summon nila**: itago rin ang mga pet, summon at mga projectile na pinapakawalan nila.
+  - **…ng heal at buff nila**: itago rin ang mga healing circle at support zone. Iwanang **Sarado** para makita mo pa rin kung saan tatayo.
+  - **…ng effect nila sa akin**: itago rin ang heal, shield at iba pang effect na inilagay nila sa iyo.
+- **Sarili kong effect**: itinatago ang visuals ng sarili mong mga skill.
+- **Effect ng boss at halimaw**: itinatago ang visuals ng sariling skill ng boss at mga halimaw.
+- **Babala at mahahalagang marker**: mga babala ng atake ng boss, danger zone at aiming circle.
+  ⚠️ Kapag **Bukas** ito, maitatago ang mga babala ng boss at puwedeng hindi na malaro ang raid. Iwanang **Sarado**.
 
 Laging nakikita ang mga marka sa sahig ng raid at dungeon. Wala ring tunog ang mga nakatagong effect.
 
-**Party list**: ang **Reduce party list updates (Bawasan ang update ng party list)** ay nire-redraw ang HP bar at buff icon ng party list nang hanggang **10** o **5** beses lang bawat segundo. Pinakamalaki ang tulong nito sa raid. Puwedeng ma-late ang HP bar nang hanggang 0.1 s (o 0.2 s sa 5 / sec), at lumalabas pa rin ang mga buff icon.
+**Listahan ng party**: ang **Bawasan ang update ng party list** ay nire-redraw ang HP bar at buff icon ng party list nang hanggang **10 / seg** o **5 / seg** lang. Pinakamalaki ang tulong nito sa raid. Puwedeng ma-late ang HP bar nang hanggang 0.1 s (o 0.2 s sa 5 / seg), at lumalabas pa rin ang mga buff icon.
 
-Pinipili ng **Where (Saan)** kung gagana ang dalawang feature **Everywhere (Kahit saan)** o sa **Dungeons & raids (Dungeon at raid lang, default)**. Lahat ay nagsisimulang Off, kaya i-On ang gusto mo.
+Pinipili ng **Saan** kung gagana ang dalawang feature **Kahit saan** o sa **Dungeon at raid** lang (default). Lahat ay nagsisimulang **Sarado**, kaya buksan ang gusto mo.
 
-## Power Saving (Pagtitipid ng power)
+## Pagtitipid ng Power
 
 Buksan ang screensaver ng laro habang wala ka. Binababa nito ang frame rate at tinatakpan ang screen.
 
-![Power Saving (Pagtitipid ng power)](media/power-saving.png)
+![Pagtitipid ng Power](media/power-saving.png)
 
-- Sinisimulan agad ng **Enter power saving** (Pumasok sa power saving).
+- Sinisimulan agad ng **Pumasok sa power saving**.
 - Binubuksan at isinasara ito ng hotkey mo: **End** sa simula, mapapalitan sa **Settings › Hotkeys**.
 - Para lumabas, pindutin ang **Exit** button sa screensaver o ang hotkey mo. Natatapos din ito kapag nag-log out ka.
 
-## Game UI Tweaks (Mga tweak sa UI ng laro)
+## Mga Ayos sa UI ng Laro
 
-Maliliit na ayos para sa sariling mga screen ng laro. May sariling switch ang bawat isa, at parehong **Off** sa simula.
+Maliliit na ayos para sa sariling mga screen ng laro. May sariling switch ang bawat isa, at parehong **Sarado** sa simula.
 
-![Game UI Tweaks (Mga tweak sa UI ng laro)](media/game-ui-tweaks.png)
+![Mga Ayos sa UI ng Laro](media/game-ui-tweaks.png)
 
-- **Monthly card reward › Close it automatically** (Awtomatikong isara ang reward ng monthly card):
+- **Reward ng monthly card › Kusang isara**:
   naibigay na ang daily reward ng monthly card pagka-log in mo. Isinasara nito ang reward popup para sa
   iyo at minamarkahan itong nakita na, kaya hindi na ito bumabalik.
-- **Wardrobe › Merge clothes and accessory tabs** (Pagsamahin ang tab ng damit at accessories):
+- **Wardrobe › Pagsamahin ang tab ng damit at accessory**:
   ipinapakita ng Wardrobe nang magkatabi ang mga slot ng damit at ng accessories sa iisang tab, kaya hindi
   mo na kailangang magpalit ng tab. Naka-zoom pa rin sa ulo ang mga slot ng accessories gaya ng dati, at
   nasa gitna ng natitirang espasyo ang character mo. Walang pagbabago sa tab ng weapon skin. Magkakabisa ito

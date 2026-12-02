@@ -11,6 +11,7 @@ instantly, hide other players' effects for smoother fights, turn on a screensave
 1. Install the plugin and launch the game **Modded**.
 2. Log in to a character, open the Stellar menu and click **MultiTool**.
 3. Click a tool card to open it. Each card shows what that tool is doing right now.
+4. MultiTool shows its windows in the language chosen in Stellar's settings. Switching the language there updates it straight away.
 
 ## Mute Instruments
 
