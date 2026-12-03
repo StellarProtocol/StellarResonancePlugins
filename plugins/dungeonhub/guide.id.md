@@ -39,9 +39,27 @@ Ada lima tab: **Dungeon**, **Raid**, **Bos & Perburuan**, **Lainnya**, dan **NPC
 
 - **Disarankan**: skor yang disarankan game untuk tingkat kesulitan ini.
 - **Skor Anda**: hijau kalau sudah mencapai saran, kuning kalau masih di bawahnya.
-- **Clear pertama**: apakah hadiah clear pertama masih menunggu (**Siap diklaim**) atau **Sudah diklaim**.
-- **Sisa hadiah**: berapa kali lagi Anda bisa mendapat hadiah. Di angka 0 Anda tetap bisa masuk, hanya saja tanpa
-  hadiah.
+- **Hadiah**: **Clear pertama siap** (hijau) selama hadiah clear pertama masih menunggu. Untuk dungeon Labil dan
+  raid, kotak ini menunjukkan berapa kali lagi Anda bisa mendapat hadiah (misalnya **2 / 2**); di angka 0 Anda
+  tetap bisa masuk, hanya saja tanpa hadiah. Selain itu tertulis **Lihat drop**. Tekan kotaknya untuk melihat
+  hadiahnya.
+
+**Hadiah**
+
+![Hadiah](media/rewards.png)
+
+Tekan kotak **Hadiah** untuk melihat apa yang diberikan dungeon yang dipilih. Sebuah kartu terbuka di sisi kanan
+jendela.
+
+- **CLEAR PERTAMA · SIAP**: item untuk clear pertama Anda. Hanya tampil selama hadiah itu belum diklaim.
+- **SETIAP CLEAR**: yang Anda dapat setiap kali menyelesaikannya.
+- Item ditampilkan dengan jumlahnya, kelangkaan tertinggi lebih dulu, dengan warna kelangkaan seperti di game.
+- Daftar mengikuti tingkat kesulitan yang Anda pilih: **Normal**, **Sulit**, setiap level **Master**, Labil, dan
+  setiap tingkat kesulitan raid. Memilih dungeon atau level lain saat kartu terbuka akan memperbaruinya.
+- Klik item untuk membuka info item bawaan game di samping hub.
+- Tutup kartu dengan **✕** atau dengan mengeklik area yang digelapkan.
+- Daftar ini diambil dari pratinjau hadiah bawaan game, jadi item untuk gender lain dan kostum yang sudah Anda
+  miliki tidak ditampilkan, sama seperti di game.
 
 ## Cara masuk
 
@@ -135,10 +153,15 @@ Klik tombol roda gigi (**⚙**) di bagian atas Pusat Dungeon untuk membuka **Pen
 
 ## Hotkey
 
-Keduanya belum diikat ke tombol. Atur tombolnya di **Pengaturan Stellar → Hotkey**:
+Semuanya belum diikat ke tombol. Atur tombolnya di **Pengaturan Stellar → Hotkey**:
 
 - **Buka/tutup jendela Pusat Dungeon**: membuka atau menutup Pusat Dungeon.
-- **Dungeon: Alihkan pengganti konfirmasi**: menyalakan atau mematikan jendela konfirmasi kecil.
+- **Dungeon: Terima masuk**: menekan **Konfirmasi** di jendela konfirmasi kecil.
+- **Dungeon: Tolak masuk**: menekan **Tolak** di jendela konfirmasi kecil.
+- **Dungeon: Culik (Ketua)**: menekan **Culik**, untuk ketua party selama masih ada yang belum konfirmasi.
+
+Ketiga tombol **Dungeon:** hanya bekerja saat jendela konfirmasi kecil menampilkan tombol tersebut (**Ganti layar
+konfirmasi game** harus menyala). Di luar itu, tombolnya berfungsi seperti biasa di game.
 
 ## Catatan
 

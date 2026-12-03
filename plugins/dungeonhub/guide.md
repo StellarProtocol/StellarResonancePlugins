@@ -38,9 +38,25 @@ The hub has five tabs: **Dungeons**, **Raid**, **Boss & Hunt**, **Other** and **
 
 - **Recommended**: the score the game recommends for this difficulty.
 - **Your score**: green when you meet the recommendation, amber when you're below it.
-- **First clear**: whether the first-clear reward is still waiting (**Reward ready**) or already **Claimed**.
-- **Rewards left**: how many rewarded runs you have left. At 0 you can still enter; you just won't get the
-  rewards.
+- **Rewards**: **First clear ready** (green) while the first-clear reward is still waiting. For Unstable
+  dungeons and raids it shows how many rewarded runs you have left (for example **2 / 2**); at 0 you can still
+  enter, you just won't get the rewards. Otherwise it says **View drops**. Press the tile to see the rewards.
+
+**Rewards**
+
+![Rewards](media/rewards.png)
+
+Press the **Rewards** tile to see what the picked dungeon gives. A card opens over the right side of the window.
+
+- **FIRST CLEAR · READY**: the items for your first clear. Shown only while that reward hasn't been claimed.
+- **EVERY CLEAR**: what you get each time you clear it.
+- Items show their amounts, highest rarity first, in the game's rarity colours.
+- The list follows the difficulty you pick: **Normal**, **Hard**, each **Master** level, Unstable and each raid
+  difficulty. Picking another dungeon or level while the card is open updates it.
+- Click an item to open the game's own item info next to the hub.
+- Close the card with **✕** or by clicking the dimmed area.
+- The list comes from the game's own reward preview, so items for the other gender and outfits you already own
+  are left out, just like in the game.
 
 ## How to go
 
@@ -133,10 +149,15 @@ Click the gear button (**⚙**) in the Dungeon Hub header to open **Dungeon Hub 
 
 ## Hotkeys
 
-Both start unbound. Assign a key in **Stellar Settings → Hotkeys**:
+All of them start unbound. Assign a key in **Stellar Settings → Hotkeys**:
 
 - **Toggle Dungeon Hub window**: open or close the hub.
-- **Dungeon: Toggle Confirm Replacement**: turn the small confirm window on or off.
+- **Dungeon: Accept Entry**: press **Confirm** on the small confirm window.
+- **Dungeon: Decline Entry**: press **Decline** on the small confirm window.
+- **Dungeon: Kidnap (Leader)**: press **Kidnap**, for the party leader while someone hasn't confirmed yet.
+
+The three **Dungeon:** keys work only while the small confirm window shows that button (**Replace the game's
+confirm screen** must be on). The rest of the time, the key does what it normally does in the game.
 
 ## Notes
 

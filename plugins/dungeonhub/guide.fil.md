@@ -40,9 +40,28 @@ May limang tab ang hub: **Mga Dungeon**, **Raid**, **Boss at Pangangaso**, **Iba
 
 - **Inirerekomenda**: ang score na inirerekomenda ng laro para sa hirap na ito.
 - **Iyong score**: berde kapag naabot mo ang rekomendasyon, dilaw kapag kulang pa.
-- **Unang clear**: kung naghihintay pa ang premyo ng unang clear (**Handang kunin**) o **Nakuha na**.
-- **Natitirang premyo**: ilang beses ka pang may makukuhang premyo. Kahit 0 na, puwede ka pa ring pumasok, wala ka lang
-  makukuhang premyo.
+- **Premyo**: **Unang clear: handa** (berde) habang naghihintay pa ang premyo ng unang clear. Sa mga Unstable na
+  dungeon at raid, ipinapakita nito kung ilang beses ka pang may makukuhang premyo (halimbawa **2 / 2**); kahit 0
+  na, puwede ka pa ring pumasok, wala ka lang makukuhang premyo. Kung hindi, **Tingnan ang drops** ang nakasulat.
+  Pindutin ang tile para makita ang mga premyo.
+
+**Premyo**
+
+![Premyo](media/rewards.png)
+
+Pindutin ang **Premyo** na tile para makita kung ano ang ibinibigay ng napiling dungeon. May card na magbubukas sa
+kanang bahagi ng window.
+
+- **UNANG CLEAR · HANDA**: ang mga item para sa unang clear mo. Lumalabas lang ito habang hindi mo pa nakukuha ang
+  premyong iyon.
+- **BAWAT CLEAR**: ang makukuha mo tuwing matatapos mo ito.
+- May kasamang dami ang bawat item, nauuna ang pinakamataas na rarity, sa mga kulay ng rarity ng laro.
+- Sumusunod ang listahan sa hirap na pinili mo: **Normal**, **Mahirap**, bawat level ng **Master**, Unstable at
+  bawat hirap ng raid. Kapag pumili ka ng ibang dungeon o level habang bukas ang card, nag-a-update ito.
+- I-click ang isang item para buksan ang sariling item info ng laro sa tabi ng hub.
+- Isara ang card gamit ang **✕** o sa pag-click sa madilim na bahagi.
+- Galing ang listahan sa sariling reward preview ng laro, kaya hindi kasama ang mga item para sa ibang kasarian at
+  ang mga outfit na mayroon ka na, gaya sa laro.
 
 ## Paano pumasok
 
@@ -139,10 +158,16 @@ I-click ang gear button (**⚙**) sa header ng Dungeon Hub para buksan ang **Set
 
 ## Mga Hotkey
 
-Parehong walang naka-bind na key sa simula. Mag-assign ng key sa **Settings ng Stellar → Mga Hotkey**:
+Lahat ay walang naka-bind na key sa simula. Mag-assign ng key sa **Settings ng Stellar → Mga Hotkey**:
 
 - **Buksan/isara ang Dungeon Hub**: buksan o isara ang hub.
-- **Dungeon: I-toggle ang kapalit ng kumpirmasyon**: i-on o i-off ang maliit na confirm window.
+- **Dungeon: Tanggapin ang pagpasok**: pindutin ang **Kumpirmahin** sa maliit na confirm window.
+- **Dungeon: Tanggihan ang pagpasok**: pindutin ang **Tanggihan** sa maliit na confirm window.
+- **Dungeon: Dukutin (Lider)**: pindutin ang **Dukutin**, para sa party leader habang may hindi pa nagkukumpirma.
+
+Gumagana lang ang tatlong **Dungeon:** na key habang ipinapakita ng maliit na confirm window ang button na iyon
+(dapat naka-on ang **Palitan ang screen ng kumpirmasyon ng laro**). Sa ibang pagkakataon, ginagawa ng key ang
+karaniwan nitong ginagawa sa laro.
 
 ## Mga Paalala
 
