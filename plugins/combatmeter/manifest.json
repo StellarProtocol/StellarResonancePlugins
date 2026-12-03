@@ -2,7 +2,7 @@
   "id": "combatmeter",
   "name": "CombatMeter",
   "description": "Real-time party DPS/HPS meter with role or class colours.",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "dll": "Stellar.CombatMeter.dll",
   "author": "Stellar",
   "tags": [
@@ -45,8 +45,8 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.33.0",
-  "date": "2026-11-20",
+  "minModSystemVersion": "2.39.0",
+  "date": "2026-12-03",
   "changelog": {
     "added": [
       "Party leaders can mark teammates with the Season 4 head markers: in a dungeon, right-click a player in the meter and pick one of the six symbols at the top of the menu. Click the same symbol again to remove it.",
@@ -178,7 +178,7 @@
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarCombatMeterPlugin.git",
-  "commit": "affe4459eb93847a9110b1b1336b2de0b1cce144",
+  "commit": "b8a63b04136397212363249e6497e7ba4018b4d6",
   "projectPath": ".",
-  "tag": "v3.0.1"
+  "tag": "v3.1.0"
 }
