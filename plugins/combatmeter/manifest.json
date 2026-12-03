@@ -48,10 +48,15 @@
   "minModSystemVersion": "2.33.0",
   "date": "2026-11-20",
   "changelog": {
-    "added": [],
+    "added": [
+      "Party leaders can mark teammates with the Season 4 head markers: in a dungeon, right-click a player in the meter and pick one of the six symbols at the top of the menu. Click the same symbol again to remove it.",
+      "Each player's head marker now shows right after their name on the meter, for everyone in the party. Turn it off under Settings › Look › Row › Show teammate marks on rows.",
+      "Not the leader? Right-click the party leader in Party view and choose Apply for Leader to ask for the lead.",
+      "The meter now steps aside while the game's ground-marker window is open on top of it, and comes back when you close the window."
+    ],
     "changed": [],
     "fixed": [
-      "Season 4 potion and food buffs now show in the party Buffs slots. A ticked Potion or Cuisine group now also covers buffs the game adds to it later, and your saved choices update on their own."
+      "The Mark button on the Leader line opens the ground-marker window again after the Season 4 update."
     ],
     "removed": []
   },
@@ -67,10 +72,15 @@
         "スキル内訳 — 被ダメージを含む合計と、スキルごとのダメージ・会心・幸運。"
       ],
       "changelog": {
-        "added": [],
+        "added": [
+          "パーティリーダーがシーズン4の頭上マーカーで味方にマークを付けられるようになりました。ダンジョン内でメーターのプレイヤーを右クリックし、メニュー上部の6つのシンボルから1つを選びます。同じシンボルをもう一度クリックすると外れます。",
+          "各プレイヤーの頭上マーカーが、メーターの名前のすぐ後ろに表示されるようになりました。パーティ全員に見えます。設定 › 外観 › 行 › 「行にチームメイトのマークを表示」でオフにできます。",
+          "リーダーでなくても、パーティ表示でパーティリーダーを右クリックして「リーダーを申請」を選べば、リーダーを申請できます。",
+          "ゲームの地面マーカーウィンドウがメーターの上に開いている間、メーターは邪魔にならないよう退避し、ウィンドウを閉じると元に戻ります。"
+        ],
         "changed": [],
         "fixed": [
-          "シーズン4のポーションと料理のバフが、パーティーのバフ枠に表示されるようになりました。ポーションや料理のグループにチェックを入れておくと、あとでゲームに追加されるバフも対象になります。保存済みの設定は自動で更新されます。"
+          "シーズン4アップデート以降、リーダー行の「マーク」ボタンで地面マーカーウィンドウが再び開くようになりました。"
         ]
       }
     },
@@ -85,10 +95,15 @@
         "รายละเอียดสกิล — ยอดรวมซึ่งรวมดาเมจที่รับด้วย และดาเมจ คริ และโชคของทุกสกิล"
       ],
       "changelog": {
-        "added": [],
+        "added": [
+          "หัวหน้าปาร์ตี้มาร์กเพื่อนร่วมทีมด้วยเครื่องหมายเหนือหัวของซีซัน 4 ได้แล้ว: ในดันเจียน คลิกขวาที่ผู้เล่นในมิเตอร์แล้วเลือกหนึ่งในหกสัญลักษณ์ที่ด้านบนของเมนู คลิกสัญลักษณ์เดิมอีกครั้งเพื่อเอาออก",
+          "เครื่องหมายเหนือหัวของผู้เล่นแต่ละคนแสดงต่อท้ายชื่อบนมิเตอร์แล้ว ทุกคนในปาร์ตี้มองเห็น ปิดได้ที่ ตั้งค่า › รูปลักษณ์ › แถว › แสดงมาร์กเพื่อนร่วมทีมบนแถว",
+          "ไม่ได้เป็นหัวหน้า? คลิกขวาที่หัวหน้าปาร์ตี้ในมุมมองปาร์ตี้แล้วเลือก สมัครเป็นหัวหน้า เพื่อขอเป็นหัวหน้า",
+          "มิเตอร์จะหลบให้ขณะที่หน้าต่างมาร์กพื้นของเกมเปิดทับอยู่ และกลับมาเมื่อคุณปิดหน้าต่างนั้น"
+        ],
         "changed": [],
         "fixed": [
-          "บัฟยาและอาหารของซีซัน 4 แสดงในช่องบัฟของปาร์ตี้แล้ว กลุ่ม Potion หรือ Cuisine ที่ติ๊กไว้จะครอบคลุมบัฟที่เกมเพิ่มเข้ามาภายหลังด้วย และการตั้งค่าที่บันทึกไว้จะอัปเดตเอง"
+          "ปุ่ม มาร์ก บนบรรทัดหัวหน้าเปิดหน้าต่างมาร์กพื้นได้อีกครั้งหลังอัปเดตซีซัน 4"
         ]
       }
     },
@@ -103,10 +118,15 @@
         "Rincian Skill: total termasuk damage yang diterima, lalu damage, CRIT, dan LUCK tiap skill."
       ],
       "changelog": {
-        "added": [],
+        "added": [
+          "Ketua party kini bisa menandai rekan tim dengan penanda kepala Season 4: di dungeon, klik kanan pemain di meter lalu pilih salah satu dari enam simbol di bagian atas menu. Klik simbol yang sama lagi untuk menghapusnya.",
+          "Penanda kepala tiap pemain kini muncul tepat setelah namanya di meter, untuk semua anggota party. Matikan di Pengaturan › Tampilan › Baris › Tampilkan tanda rekan tim di baris.",
+          "Bukan ketua? Klik kanan ketua party di tampilan Party lalu pilih Ajukan Jadi Pemimpin untuk meminta posisi ketua.",
+          "Meter kini menyingkir saat jendela penanda tanah dari game terbuka di atasnya, lalu kembali saat jendela itu ditutup."
+        ],
         "changed": [],
         "fixed": [
-          "Buff ramuan dan makanan Season 4 kini muncul di slot Buff party. Grup Potion atau Cuisine yang dicentang kini juga mencakup buff yang ditambahkan game nanti, dan pilihan yang tersimpan diperbarui dengan sendirinya."
+          "Tombol Tanda di baris Ketua kembali membuka jendela penanda tanah setelah pembaruan Season 4."
         ]
       }
     },
@@ -121,10 +141,15 @@
         "Detalye ng Skill: mga kabuuan kasama ang natanggap na damage, at ang damage, CRIT at LUCK ng bawat skill."
       ],
       "changelog": {
-        "added": [],
+        "added": [
+          "Puwede nang markahan ng party leader ang mga kakampi gamit ang mga marka sa ulo ng Season 4: sa dungeon, i-right-click ang isang player sa meter at pumili ng isa sa anim na simbolo sa itaas ng menu. I-click ulit ang parehong simbolo para tanggalin ito.",
+          "Lumalabas na ang marka sa ulo ng bawat player kasunod ng pangalan nila sa meter, at nakikita ito ng lahat sa party. I-off ito sa Mga Setting › Itsura › Hilera › Ipakita ang marka ng kakampi sa mga hilera.",
+          "Hindi ka leader? I-right-click ang party leader sa Party view at piliin ang Mag-apply bilang Leader para hilingin ang pagiging leader.",
+          "Umiiwas na ang meter habang nakabukas sa ibabaw nito ang ground marker window ng laro, at bumabalik ito kapag isinara mo ang window."
+        ],
         "changed": [],
         "fixed": [
-          "Lumalabas na sa party Buffs slots ang mga potion at food buff ng Season 4. Kasama na rin sa naka-tick na Potion o Cuisine group ang mga buff na idadagdag ng laro sa susunod, at kusang naa-update ang mga naka-save mong pinili."
+          "Nabubuksan na ulit ng Marka na button sa Leader na linya ang ground marker window matapos ang Season 4 update."
         ]
       }
     },
@@ -139,10 +164,15 @@
         "스킬별 상세: 받은 피해를 포함한 합계와 스킬별 피해량·치명타·행운."
       ],
       "changelog": {
-        "added": [],
+        "added": [
+          "파티장이 시즌 4 머리 위 표식으로 팀원을 표시할 수 있습니다: 던전에서 미터의 플레이어를 우클릭하고 메뉴 맨 위의 기호 여섯 개 중 하나를 고르세요. 같은 기호를 다시 누르면 해제됩니다.",
+          "각 플레이어의 머리 위 표식이 미터에서 이름 바로 뒤에 표시되며, 파티원 모두에게 보입니다. 설정 › 모양 › 행 › 행에 팀원 표식 표시에서 끌 수 있습니다.",
+          "파티장이 아닌가요? 파티 보기에서 파티장을 우클릭하고 파티장 신청을 선택하면 파티장을 요청할 수 있습니다.",
+          "게임의 바닥 표식 창이 미터 위에 열려 있는 동안 미터가 비켜 주고, 창을 닫으면 다시 돌아옵니다."
+        ],
         "changed": [],
         "fixed": [
-          "시즌 4 물약·요리 버프가 파티 버프 칸에 표시됩니다. 물약 또는 요리 그룹을 체크해 두면 나중에 게임에 추가되는 버프도 함께 적용되며, 저장된 설정은 자동으로 갱신됩니다."
+          "시즌 4 업데이트 이후 파티장 줄의 표식 버튼이 다시 바닥 표식 창을 엽니다."
         ]
       }
     }

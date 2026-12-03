@@ -44,6 +44,17 @@ nito ang kasalukuyang status ng meter, at may tatlong card ito:
   row: ang icon ng skill kapag galing sa skill ang effect, kung hindi ay icon ng kategorya.
 - Sa Party view, may **Leader** na linya ang party leader sa ilalim ng header, may **Marka**,
   **Ready check**, **Tipunin** at **Countdown** (ang pull timer ng laro para sa buong party).
+  Binubuksan ng **Marka** ang ground marker window ng laro. Kapag natatakpan ng window na iyon
+  ang meter, umiiwas ang meter hanggang isara mo ito.
+- I-right-click ang row ng isang player para sa mga party action. Sa dungeon, may **Marka** na
+  row din ang party leader sa itaas ng menu na iyon: ang anim na marka sa ulo ng Season 4.
+  I-click ang isa para ilagay ito sa ulo ng player na iyon, at i-click ulit ang naka-highlight
+  na simbolo para tanggalin ito. Ang simbolong may berdeng tsek ay nasa ibang player na;
+  kapag pinili mo ito, ililipat ito.
+- Lumalabas din ang marka sa ulo ng bawat player kasunod ng pangalan nila sa meter. I-off ito
+  sa **Mga Setting → Itsura → Hilera → Ipakita ang marka ng kakampi sa mga hilera**.
+- Hindi ka leader? I-right-click ang row ng leader sa Party view at piliin ang **Mag-apply
+  bilang Leader**.
 
 ## Laki ng hilera
 
