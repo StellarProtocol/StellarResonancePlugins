@@ -24,6 +24,11 @@
     },
     {
       "type": "image",
+      "file": "media/rewards.png",
+      "caption": "Rewards: press the Rewards tile to see what a dungeon gives, highest rarity first; click an item for the game's item info."
+    },
+    {
+      "type": "image",
       "file": "media/confirm.png",
       "caption": "Dungeon Confirm: a small entry check with your party's ready state, affixes and a countdown."
     },
@@ -54,6 +59,7 @@
       "captions": [
         "すべてのダンジョン・レイド・アクティビティを1つのウィンドウに。ダンジョン、難易度、参加方法を選ぶだけ。",
         "NPCタブ：どこからでもNPCのサービスを利用。検索やお気に入りのピン留めもできます。",
+        "報酬：報酬タイルを押すと、そのダンジョンで手に入るアイテムをレア度の高い順に表示。アイテムをクリックするとゲームのアイテム情報が開きます。",
         "入場確認：パーティーの準備状況、特性、カウントダウンが見える小さな確認ウィンドウ。",
         "設定：入場確認ウィンドウのオン・オフ、プレビュー、サウンドの選択。"
       ],
@@ -75,6 +81,7 @@
       "captions": [
         "ทุกดันเจี้ยน เรด และกิจกรรมในหน้าต่างเดียว: เลือกดันเจี้ยน ความยาก และวิธีเข้าร่วม",
         "แท็บ NPC: ใช้บริการของ NPC ได้จากทุกที่ ค้นหา และปักหมุด NPC ที่ชอบได้",
+        "รางวัล: กดไทล์รางวัลเพื่อดูว่าดันเจี้ยนให้อะไรบ้าง เรียงจากความหายากสูงสุด คลิกไอเทมเพื่อเปิดข้อมูลไอเทมของเกม",
         "ยืนยันเข้าดันเจี้ยน: หน้าต่างยืนยันขนาดเล็กที่แสดงความพร้อมของปาร์ตี้ คุณสมบัติพิเศษ และการนับถอยหลัง",
         "การตั้งค่า: เปิดหรือปิดหน้าต่างยืนยัน ดูตัวอย่าง และเลือกเสียง"
       ],
@@ -96,6 +103,7 @@
       "captions": [
         "Semua dungeon, raid, dan aktivitas dalam satu jendela: pilih dungeon, tingkat kesulitan, dan cara masuk.",
         "Tab NPC: gunakan layanan NPC dari mana saja, cari NPC, dan sematkan favorit Anda.",
+        "Hadiah: tekan petak Hadiah untuk melihat apa yang diberikan dungeon, dari kelangkaan tertinggi; klik item untuk membuka info item game.",
         "Konfirmasi Dungeon: jendela konfirmasi kecil dengan status siap party, afiks, dan hitung mundur.",
         "Pengaturan: aktifkan atau matikan jendela konfirmasi, lihat pratinjaunya, dan pilih suaranya."
       ],
@@ -117,6 +125,7 @@
       "captions": [
         "Lahat ng dungeon, raid at activity sa iisang window: pumili ng dungeon, hirap at kung paano papasok.",
         "NPC tab: gamitin ang mga serbisyo ng NPC kahit saan, hanapin sila, at i-pin ang mga paborito mo.",
+        "Mga gantimpala: pindutin ang Rewards tile para makita ang makukuha sa dungeon, mula sa pinakamataas na rarity; i-click ang item para sa item info ng laro.",
         "Kumpirmasyon sa Dungeon: maliit na entry check na nagpapakita kung sino sa party ang handa na, ang mga affix at ang countdown.",
         "Settings: i-on o i-off ang confirm window, i-preview ito, at pumili ng mga tunog."
       ],
@@ -138,6 +147,7 @@
       "captions": [
         "모든 던전, 레이드, 활동을 창 하나에. 던전, 난이도, 참가 방법만 고르면 됩니다.",
         "NPC 탭: 어디서든 NPC 서비스를 이용하고, 검색하고, 자주 쓰는 NPC를 고정하세요.",
+        "보상: 보상 타일을 누르면 던전에서 얻을 수 있는 아이템을 높은 등급 순으로 보여 줍니다. 아이템을 클릭하면 게임의 아이템 정보가 열립니다.",
         "입장 확인: 파티의 준비 상태, 특성, 카운트다운이 보이는 작은 입장 확인 창.",
         "설정: 입장 확인 창 켜기/끄기, 미리보기, 사운드 선택."
       ],
