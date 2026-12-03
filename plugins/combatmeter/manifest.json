@@ -20,6 +20,11 @@
     },
     {
       "type": "image",
+      "file": "media/combatmeter-teammate-mark.png",
+      "caption": "Party leaders right-click a teammate to give them a Season 4 head marker. Each player's marker also shows beside their name."
+    },
+    {
+      "type": "image",
       "file": "media/combatmeter-compact.png",
       "caption": "Compact rows fit each player on one line, so a 20-player raid takes far less space."
     },
@@ -65,6 +70,7 @@
       "description": "ロールまたはクラスの色分けに対応したリアルタイムパーティDPS/HPSメーター。",
       "captions": [
         "パーティ表示のメーター — ロールカラーの行、リーダー用ツール、ヘッダーの一時停止・アーカイブボタン。",
+        "パーティリーダーはメンバーを右クリックしてシーズン4の頭上マーカーを付けられます。各プレイヤーのマーカーは名前の横にも表示されます。",
         "コンパクト行なら1人1行に収まり、20人のレイドでも場所を大きく取りません。",
         "ミニ行はバーに順位・名前・数値だけを表示する、いちばん小さなメーターです。",
         "ランチャーのハブ — メーターの表示/非表示、戦闘履歴や設定を開く。",
@@ -88,6 +94,7 @@
       "description": "มิเตอร์ DPS/HPS ของปาร์ตี้แบบเรียลไทม์ พร้อมสีตามบทบาทหรือคลาส",
       "captions": [
         "มิเตอร์ในมุมมองปาร์ตี้ — แถวสีตามบทบาท เครื่องมือของหัวหน้า และปุ่มหยุดชั่วคราวกับอาร์ไคฟ์ที่ส่วนหัว",
+        "หัวหน้าปาร์ตี้คลิกขวาที่เพื่อนร่วมทีมเพื่อติดมาร์กเหนือหัวของซีซั่น 4 และมาร์กของแต่ละคนจะแสดงข้างชื่อด้วย",
         "แถวแบบกะทัดรัดแสดงผู้เล่นคนละหนึ่งบรรทัด เรด 20 คนจึงใช้พื้นที่น้อยลงมาก",
         "แถวแบบมินิเป็นแถบที่มีแค่อันดับ ชื่อ และตัวเลข สำหรับมิเตอร์ที่เล็กที่สุด",
         "ฮับบนลอนเชอร์ — แสดงหรือซ่อนมิเตอร์ เปิดประวัติการต่อสู้หรือการตั้งค่า",
@@ -111,6 +118,7 @@
       "description": "Meter DPS/HPS party real-time dengan warna berdasarkan peran atau kelas.",
       "captions": [
         "Meter di tampilan Party: baris berwarna peran, alat ketua, serta tombol Jeda dan Arsip di header.",
+        "Ketua party klik kanan rekan tim untuk memberi penanda kepala Season 4. Penanda tiap pemain juga tampil di samping namanya.",
         "Baris Ringkas memuat tiap pemain dalam satu baris, jadi raid 20 orang memakan jauh lebih sedikit tempat.",
         "Baris Mini hanya bar berisi peringkat, nama, dan angka, untuk meter paling kecil.",
         "Hub di launcher: tampilkan atau sembunyikan meter, buka Riwayat Pertempuran atau Pengaturan.",
@@ -134,6 +142,7 @@
       "description": "Real-time na party DPS/HPS meter na may kulay ayon sa papel o class.",
       "captions": [
         "Ang meter sa Party view: mga row na may kulay ayon sa papel, mga tool ng leader, at ang I-pause at I-archive na button sa header.",
+        "I-right-click ng party leader ang kakampi para lagyan ng Season 4 head marker. Makikita rin ang marker ng bawat player sa tabi ng pangalan nila.",
         "Isang linya lang bawat player sa Compact na row, kaya mas kaunti ang espasyong kinukuha ng raid na 20.",
         "Bar lang ang Mini na row, may rank, pangalan at numero, para sa pinakamaliit na meter.",
         "Ang hub sa launcher: ipakita o itago ang meter, buksan ang Kasaysayan ng Laban o Mga Setting.",
@@ -157,6 +166,7 @@
       "description": "역할 또는 클래스 색상을 지원하는 실시간 파티 DPS/HPS 미터.",
       "captions": [
         "파티 보기의 미터: 역할 색상 행, 파티장 도구, 헤더의 일시정지·보관 버튼.",
+        "파티장은 파티원을 우클릭해 시즌 4 머리 위 표식을 붙일 수 있습니다. 각 플레이어의 표식은 이름 옆에도 표시됩니다.",
         "컴팩트 행은 한 사람을 한 줄에 담아 20인 레이드도 훨씬 적은 공간을 차지합니다.",
         "미니 행은 순위·이름·수치만 있는 막대로, 가장 작은 미터입니다.",
         "런처의 허브: 미터 표시/숨기기, 전투 기록이나 설정 열기.",
