@@ -2,7 +2,7 @@
   "id": "dungeonhub",
   "name": "Dungeon Hub",
   "description": "Every dungeon in one window: pick a dungeon and a difficulty, then go in Solo, start a Match or enter with your Party. Also swaps the game's full-screen entry confirm for a small window that shows who is ready.",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "dll": "Stellar.DungeonHub.dll",
   "author": "Stellar",
   "tags": [
@@ -24,6 +24,11 @@
     },
     {
       "type": "image",
+      "file": "media/rewards.png",
+      "caption": "Rewards: press the Rewards tile to see what a dungeon gives, highest rarity first; click an item for the game's item info."
+    },
+    {
+      "type": "image",
       "file": "media/confirm.png",
       "caption": "Dungeon Confirm: a small entry check with your party's ready state, affixes and a countdown."
     },
@@ -34,17 +39,18 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.30.0",
-  "date": "2026-12-02",
+  "minModSystemVersion": "2.33.0",
+  "date": "2026-12-03",
   "changelog": {
     "added": [
-      "New NPC: Reynal, with the Merchant Guild Shop and the Mobius Merchant Guild, where you can sell items for vouchers."
+      "Rewards panel: on the Dungeons and Raid tabs, press the new Rewards tile to see what the picked dungeon gives, with amounts and rarity colours, including your first-clear items while they are still waiting. It follows the difficulty you pick, down to each Master level, and clicking an item opens the game's item info.",
+      "Dungeon Confirm hotkeys: Accept Entry, Decline Entry and Kidnap (Leader), all unbound by default. Set them in Stellar Settings → Hotkeys. They only work while the small confirm window shows that button."
     ],
     "changed": [],
-    "fixed": [
-      "Culinary opened from the hub now works properly."
-    ],
-    "removed": []
+    "fixed": [],
+    "removed": [
+      "The Toggle Confirm Replacement hotkey. You can still turn the small confirm window on or off in the Dungeon Hub settings."
+    ]
   },
   "i18n": {
     "ja": {
@@ -53,16 +59,19 @@
       "captions": [
         "すべてのダンジョン・レイド・アクティビティを1つのウィンドウに。ダンジョン、難易度、参加方法を選ぶだけ。",
         "NPCタブ：どこからでもNPCのサービスを利用。検索やお気に入りのピン留めもできます。",
+        "報酬：報酬タイルを押すと、そのダンジョンで手に入るアイテムをレア度の高い順に表示。アイテムをクリックするとゲームのアイテム情報が開きます。",
         "入場確認：パーティーの準備状況、特性、カウントダウンが見える小さな確認ウィンドウ。",
         "設定：入場確認ウィンドウのオン・オフ、プレビュー、サウンドの選択。"
       ],
       "changelog": {
         "added": [
-          "新しいNPC：Reynalを追加しました。商会ショップと、アイテムを売って引換券に換えられる商会のサービスが使えます。"
+          "報酬パネル：ダンジョンタブとレイドタブに新しい「報酬」タイルが追加されました。押すと、選んだダンジョンで手に入るものを数量とレアリティの色つきで確認できます。初回クリア報酬がまだ受け取れるときは、その報酬も表示されます。選んだ難易度（マスターの各レベルまで）に合わせて切り替わり、アイテムをクリックするとゲームのアイテム情報が開きます。",
+          "入場確認のホットキー：「入場を承諾」「入場を辞退」「誘拐（リーダー）」を追加しました。初期状態ではすべて未設定で、Stellar 設定 → ホットキーで割り当てられます。小さな入場確認ウィンドウにそのボタンが表示されているときだけ働きます。"
         ],
         "changed": [],
-        "fixed": [
-          "ハブから開いた料理が正しく動作するようになりました。"
+        "fixed": [],
+        "removed": [
+          "「入場確認の置き換え切替」ホットキーを削除しました。小さな入場確認ウィンドウのオン・オフは、引き続きダンジョンハブの設定で切り替えられます。"
         ]
       }
     },
@@ -72,16 +81,19 @@
       "captions": [
         "ทุกดันเจี้ยน เรด และกิจกรรมในหน้าต่างเดียว: เลือกดันเจี้ยน ความยาก และวิธีเข้าร่วม",
         "แท็บ NPC: ใช้บริการของ NPC ได้จากทุกที่ ค้นหา และปักหมุด NPC ที่ชอบได้",
+        "รางวัล: กดไทล์รางวัลเพื่อดูว่าดันเจี้ยนให้อะไรบ้าง เรียงจากความหายากสูงสุด คลิกไอเทมเพื่อเปิดข้อมูลไอเทมของเกม",
         "ยืนยันเข้าดันเจี้ยน: หน้าต่างยืนยันขนาดเล็กที่แสดงความพร้อมของปาร์ตี้ คุณสมบัติพิเศษ และการนับถอยหลัง",
         "การตั้งค่า: เปิดหรือปิดหน้าต่างยืนยัน ดูตัวอย่าง และเลือกเสียง"
       ],
       "changelog": {
         "added": [
-          "NPC ใหม่: Reynal พร้อมร้านสมาคมพ่อค้า และบริการขายไอเทมเพื่อแลกเป็นบัตรแลกของ"
+          "แผงรางวัล: ในแท็บดันเจี้ยนและเรด กดไทล์ \"รางวัล\" ใหม่เพื่อดูว่าดันเจี้ยนที่เลือกให้อะไรบ้าง พร้อมจำนวนและสีระดับความหายาก รวมถึงไอเทมเคลียร์ครั้งแรกเมื่อยังไม่ได้รับ รายการจะเปลี่ยนตามความยากที่เลือก ไปจนถึงแต่ละระดับของมาสเตอร์ และคลิกไอเทมเพื่อเปิดข้อมูลไอเทมของเกมได้",
+          "ปุ่มลัดยืนยันเข้าดันเจี้ยน: ยอมรับการเข้า ปฏิเสธการเข้า และลักพาตัว (หัวหน้า) ทั้งหมดยังไม่ได้กำหนดปุ่มไว้ ตั้งได้ที่ การตั้งค่า Stellar → ปุ่มลัด ใช้ได้เฉพาะตอนที่หน้าต่างยืนยันขนาดเล็กแสดงปุ่มนั้นอยู่"
         ],
         "changed": [],
-        "fixed": [
-          "ทำอาหารที่เปิดจากศูนย์ดันเจี้ยนทำงานได้ถูกต้องแล้ว"
+        "fixed": [],
+        "removed": [
+          "ปุ่มลัด \"สลับหน้าจอยืนยันแบบใหม่\" ยังเปิดหรือปิดหน้าต่างยืนยันขนาดเล็กได้ในการตั้งค่าของศูนย์ดันเจี้ยน"
         ]
       }
     },
@@ -91,16 +103,19 @@
       "captions": [
         "Semua dungeon, raid, dan aktivitas dalam satu jendela: pilih dungeon, tingkat kesulitan, dan cara masuk.",
         "Tab NPC: gunakan layanan NPC dari mana saja, cari NPC, dan sematkan favorit Anda.",
+        "Hadiah: tekan petak Hadiah untuk melihat apa yang diberikan dungeon, dari kelangkaan tertinggi; klik item untuk membuka info item game.",
         "Konfirmasi Dungeon: jendela konfirmasi kecil dengan status siap party, afiks, dan hitung mundur.",
         "Pengaturan: aktifkan atau matikan jendela konfirmasi, lihat pratinjaunya, dan pilih suaranya."
       ],
       "changelog": {
         "added": [
-          "NPC baru: Reynal, dengan Toko Serikat Dagang dan layanan untuk menjual item demi voucher."
+          "Panel Hadiah: di tab Dungeon dan Raid, tekan kotak Hadiah yang baru untuk melihat apa yang diberikan dungeon yang dipilih, lengkap dengan jumlah dan warna kelangkaan, termasuk item clear pertama selama masih menunggu. Daftarnya mengikuti tingkat kesulitan yang Anda pilih, sampai tiap level Master, dan mengeklik item membuka info item dari game.",
+          "Hotkey Konfirmasi Dungeon: Terima masuk, Tolak masuk, dan Culik (Ketua), semuanya belum diikat ke tombol. Atur di Pengaturan Stellar → Hotkey. Hotkey ini hanya bekerja saat jendela konfirmasi kecil menampilkan tombol tersebut."
         ],
         "changed": [],
-        "fixed": [
-          "Kuliner yang dibuka dari hub kini berfungsi dengan benar."
+        "fixed": [],
+        "removed": [
+          "Hotkey Alihkan pengganti konfirmasi. Jendela konfirmasi kecil tetap bisa dinyalakan atau dimatikan di pengaturan Pusat Dungeon."
         ]
       }
     },
@@ -110,16 +125,19 @@
       "captions": [
         "Lahat ng dungeon, raid at activity sa iisang window: pumili ng dungeon, hirap at kung paano papasok.",
         "NPC tab: gamitin ang mga serbisyo ng NPC kahit saan, hanapin sila, at i-pin ang mga paborito mo.",
+        "Mga gantimpala: pindutin ang Rewards tile para makita ang makukuha sa dungeon, mula sa pinakamataas na rarity; i-click ang item para sa item info ng laro.",
         "Kumpirmasyon sa Dungeon: maliit na entry check na nagpapakita kung sino sa party ang handa na, ang mga affix at ang countdown.",
         "Settings: i-on o i-off ang confirm window, i-preview ito, at pumili ng mga tunog."
       ],
       "changelog": {
         "added": [
-          "Bagong NPC: si Reynal, kasama ang Tindahan ng Merchant Guild at ang Mobius Merchant Guild, kung saan puwede kang magbenta ng items kapalit ng mga voucher."
+          "Premyo panel: sa mga tab na Dungeons at Raid, pindutin ang bagong Premyo na tile para makita kung ano ang ibinibigay ng napiling dungeon, kasama ang dami at mga kulay ng rarity, pati ang mga item ng unang clear habang naghihintay pa ang mga ito. Sumusunod ito sa hirap na pinili mo, hanggang sa bawat level ng Master, at kapag nag-click ka ng item, bubukas ang item info ng laro.",
+          "Mga hotkey ng Kumpirmasyon sa Dungeon: Tanggapin ang pagpasok, Tanggihan ang pagpasok at Dukutin (Lider), lahat ay walang naka-bind na key sa simula. I-set ang mga ito sa Settings ng Stellar → Mga Hotkey. Gumagana lang ang mga ito habang ipinapakita ng maliit na confirm window ang button na iyon."
         ],
         "changed": [],
-        "fixed": [
-          "Gumagana na nang maayos ang Pagluluto na binuksan mula sa hub."
+        "fixed": [],
+        "removed": [
+          "Ang hotkey na I-toggle ang kapalit ng kumpirmasyon. Puwede mo pa ring i-on o i-off ang maliit na confirm window sa settings ng Dungeon Hub."
         ]
       }
     },
@@ -129,22 +147,25 @@
       "captions": [
         "모든 던전, 레이드, 활동을 창 하나에. 던전, 난이도, 참가 방법만 고르면 됩니다.",
         "NPC 탭: 어디서든 NPC 서비스를 이용하고, 검색하고, 자주 쓰는 NPC를 고정하세요.",
+        "보상: 보상 타일을 누르면 던전에서 얻을 수 있는 아이템을 높은 등급 순으로 보여 줍니다. 아이템을 클릭하면 게임의 아이템 정보가 열립니다.",
         "입장 확인: 파티의 준비 상태, 특성, 카운트다운이 보이는 작은 입장 확인 창.",
         "설정: 입장 확인 창 켜기/끄기, 미리보기, 사운드 선택."
       ],
       "changelog": {
         "added": [
-          "새 NPC: Reynal이 추가되었습니다. 상회 상점과, 아이템을 팔아 교환권으로 바꾸는 상회 서비스를 이용할 수 있습니다."
+          "보상 패널: 던전 탭과 레이드 탭에서 새 \"보상\" 타일을 누르면 고른 던전에서 얻을 수 있는 것을 수량, 등급 색과 함께 볼 수 있습니다. 최초 클리어 보상을 아직 받지 않았다면 그 아이템도 표시됩니다. 고른 난이도(마스터의 각 레벨까지)에 맞춰 바뀌며, 아이템을 클릭하면 게임의 아이템 정보가 열립니다.",
+          "입장 확인 단축키: \"입장 수락\", \"입장 거절\", \"납치 (파티장)\"를 추가했습니다. 모두 기본적으로 지정되어 있지 않으며 Stellar 설정 → 단축키에서 지정할 수 있습니다. 작은 입장 확인 창에 해당 버튼이 보일 때만 작동합니다."
         ],
         "changed": [],
-        "fixed": [
-          "허브에서 연 요리가 이제 정상적으로 작동합니다."
+        "fixed": [],
+        "removed": [
+          "\"입장 확인 대체 전환\" 단축키를 삭제했습니다. 작은 입장 확인 창은 계속 던전 허브 설정에서 켜고 끌 수 있습니다."
         ]
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarDungeonHubPlugin.git",
-  "commit": "3f8606b7fb2d22318008f20d4e53a61a9d817ad3",
+  "commit": "810c9f814e887c1817a88df8645816fe86f32d73",
   "projectPath": ".",
-  "tag": "v1.2.1"
+  "tag": "v1.3.0"
 }
