@@ -44,6 +44,15 @@ meter saat ini, dan ada tiga kartu:
   skill-nya jika efek berasal dari skill, selain itu ikon kategori.
 - Di tampilan Party, ketua party mendapat baris **Ketua** di bawah header berisi **Tanda**,
   **Cek siap**, **Kumpulkan**, dan **Hitung mundur** (timer pull game untuk seluruh party).
+  **Tanda** membuka jendela penanda tanah dari game. Jika jendela itu menutupi meter, meter
+  menyingkir sampai jendelanya ditutup.
+- Klik kanan baris pemain untuk aksi party. Di dungeon, ketua party juga mendapat baris
+  **Tanda** di bagian atas menu itu: enam penanda kepala Season 4. Klik salah satunya untuk
+  memasangnya di atas kepala pemain itu, dan klik lagi simbol yang tersorot untuk menghapusnya.
+  Simbol bercentang hijau sudah dipakai pemain lain; memilihnya akan memindahkannya.
+- Penanda kepala tiap pemain juga muncul tepat setelah namanya di meter. Matikan di
+  **Pengaturan → Tampilan → Baris → Tampilkan tanda rekan tim di baris**.
+- Bukan ketua? Klik kanan baris ketua di tampilan Party lalu pilih **Ajukan Jadi Pemimpin**.
 
 ## Ukuran baris
 

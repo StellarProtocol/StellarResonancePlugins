@@ -42,6 +42,15 @@ meter's live status, and it has three cards:
   the effect comes from a skill, otherwise a category icon.
 - In Party view, the party leader gets a **Leader** line under the header with **Mark**,
   **Ready check**, **Convene** and **Countdown** (the game's pull timer for the whole party).
+  **Mark** opens the game's ground-marker window. If that window sits on top of the meter, the
+  meter steps aside until you close it.
+- Right-click a player's row for party actions. In a dungeon, the party leader also gets a
+  **Mark** row at the top of that menu: the six Season 4 head markers. Click one to put it over
+  that player's head, and click their highlighted symbol again to remove it. A symbol with a
+  green tick is already on someone else; picking it moves it.
+- Each player's head marker also shows right after their name on the meter. Turn it off under
+  **Settings → Look → Row → Show teammate marks on rows**.
+- Not the leader? Right-click the leader's row in Party view and choose **Apply for Leader**.
 
 ## Row size
 
