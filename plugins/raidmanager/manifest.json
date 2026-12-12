@@ -2,7 +2,7 @@
   "id": "raidmanager",
   "name": "Raid Manager",
   "description": "ZDPS-compatible raid coordination HUD — pull countdown, raid warnings, savable and shareable dungeon marker presets, and boss mechanic callouts.",
-  "version": "2.9.1",
+  "version": "2.10.0",
   "dll": "Stellar.RaidManager.dll",
   "author": "Stellar",
   "tags": [
@@ -58,13 +58,18 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.33.0",
-  "date": "2026-11-21",
+  "date": "2026-12-12",
   "changelog": {
-    "added": [],
-    "changed": [],
+    "added": [
+      "Mechanic Callouts now cover Mirror Judgment and Illusory Moonveil Wilds: callouts for each boss mechanic, a minimap of the whole boss room, and alerts when a mechanic targets you.",
+      "Mark Presets can now use all 10 Season 4 markers (0–9)."
+    ],
+    "changed": [
+      "Alerts no longer show the same mechanic twice, and long names shrink to fit instead of being cut off."
+    ],
     "fixed": [
-      "My Party and the party and dungeon screens no longer get stuck on \"Loading\" when \"Replace game countdown\" is on. In 2.9.0 this could happen on some PCs and stayed until Raid Manager was turned off.",
-      "If the party screen was already stuck, Raid Manager now repairs it on its own within a few seconds."
+      "Mark Presets work again in Season 4: saving, placing, stepping through and clearing markers. Your saved presets and share codes keep their marker numbers.",
+      "The mechanic minimap shows party markers again in Season 4."
     ],
     "removed": []
   },
@@ -84,11 +89,16 @@
         "レイドマネージャーのウィンドウ：マーカープリセット、ギミック通知、カウントダウン & レイド警告のカードがそれぞれ並んでいます。"
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "ギミック通知が「Mirror Judgment」と「Illusory Moonveil Wilds」に対応しました。ボスの各ギミックの通知、ボス部屋全体のミニマップ、自分が対象のときのアラートが表示されます。",
+          "マーカープリセットでシーズン4の10個すべてのマーカー（0〜9）を使えるようになりました。"
+        ],
+        "changed": [
+          "アラートで同じギミックが二重に表示されなくなり、長い名前は途中で切れずに縮小して収まるようになりました。"
+        ],
         "fixed": [
-          "「ゲームのカウントダウンを置き換え」がオンのとき、マイパーティーやパーティー・ダンジョン画面が「読み込み中」のまま止まらなくなりました。2.9.0 では一部のPCでこの状態になり、レイドマネージャーをオフにするまで直りませんでした。",
-          "パーティー画面がすでに止まっていた場合も、レイドマネージャーが数秒以内に自動で直します。"
+          "シーズン4でマーカープリセットが再び使えるようになりました（マーカーの保存・設置・ステップ切り替え・消去）。保存済みのプリセットと共有コードのマーカー番号はそのままです。",
+          "シーズン4でギミックのミニマップにパーティーのマーカーが再び表示されるようになりました。"
         ],
         "removed": []
       }
@@ -108,11 +118,16 @@
         "หน้าต่างตัวจัดการเรด: มีการ์ดแยกสำหรับพรีเซ็ตมาร์ก แจ้งเตือนกลไก และนับถอยหลังและแจ้งเตือนเรด"
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "แจ้งเตือนกลไกรองรับ Mirror Judgment และ Illusory Moonveil Wilds แล้ว: แจ้งเตือนทุกกลไกของบอส มินิแมปทั้งห้องบอส และการแจ้งเตือนเมื่อกลไกเล็งมาที่คุณ",
+          "พรีเซ็ตมาร์กใช้มาร์กเกอร์ของซีซัน 4 ได้ครบทั้ง 10 อัน (0–9)"
+        ],
+        "changed": [
+          "การแจ้งเตือนไม่แสดงกลไกเดียวกันซ้ำสองครั้งอีกต่อไป และชื่อที่ยาวจะย่อให้พอดีแทนที่จะถูกตัด"
+        ],
         "fixed": [
-          "ปาร์ตี้ของฉัน รวมถึงหน้าปาร์ตี้และดันเจี้ยน จะไม่ค้างที่ \"กำลังโหลด\" อีกต่อไปเมื่อเปิด \"แทนที่การนับถอยหลังของเกม\" ไว้ ใน 2.9.0 อาการนี้เกิดได้ในบางเครื่อง และค้างอยู่จนกว่าจะปิด Raid Manager",
-          "ถ้าหน้าปาร์ตี้ค้างอยู่แล้ว Raid Manager จะแก้ให้เองภายในไม่กี่วินาที"
+          "พรีเซ็ตมาร์กกลับมาใช้ได้ในซีซัน 4: บันทึก วาง เปลี่ยนสเต็ป และล้างมาร์กเกอร์ พรีเซ็ตและโค้ดแชร์ที่บันทึกไว้ยังใช้หมายเลขมาร์กเกอร์เดิม",
+          "มินิแมปกลไกกลับมาแสดงมาร์กเกอร์ของปาร์ตี้ในซีซัน 4"
         ],
         "removed": []
       }
@@ -132,11 +147,16 @@
         "Jendela Manajer Raid: satu kartu masing-masing untuk Preset Mark, Panggilan Mekanik, serta Hitung Mundur & Peringatan Raid."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "Panggilan Mekanik kini mendukung Mirror Judgment dan Illusory Moonveil Wilds: panggilan untuk setiap mekanik bos, minimap seluruh ruang bos, dan peringatan saat mekanik menargetkan kamu.",
+          "Preset Mark kini bisa memakai ke-10 marker Season 4 (0–9)."
+        ],
+        "changed": [
+          "Peringatan tidak lagi menampilkan mekanik yang sama dua kali, dan nama yang panjang mengecil agar muat alih-alih terpotong."
+        ],
         "fixed": [
-          "My Party serta layar party dan dungeon tidak lagi macet di \"Loading\" saat \"Ganti hitung mundur game\" aktif. Di 2.9.0 hal ini bisa terjadi di sebagian PC dan baru hilang setelah Raid Manager dimatikan.",
-          "Jika layar party sudah telanjur macet, Raid Manager kini memperbaikinya sendiri dalam beberapa detik."
+          "Preset Mark berfungsi lagi di Season 4: menyimpan, memasang, berpindah langkah, dan menghapus marker. Preset dan kode berbagi yang sudah disimpan tetap memakai nomor marker yang sama.",
+          "Minimap mekanik kembali menampilkan marker party di Season 4."
         ],
         "removed": []
       }
@@ -156,11 +176,16 @@
         "Ang window ng Tagapamahala ng Raid: tig-iisang card para sa Mga Preset ng Mark, Mga Tawag ng Mekaniko, at Countdown at Babala sa Raid."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "Sinusuportahan na ng Mga Tawag ng Mekaniko ang Mirror Judgment at Illusory Moonveil Wilds: mga tawag para sa bawat mekaniko ng boss, minimap ng buong silid ng boss, at alerto kapag ikaw ang tinatarget ng mekaniko.",
+          "Magagamit na ng Mga Preset ng Mark ang lahat ng 10 marker ng Season 4 (0–9)."
+        ],
+        "changed": [
+          "Hindi na dalawang beses lumalabas ang parehong mekaniko sa mga alerto, at lumiliit na ang mahahabang pangalan para magkasya sa halip na maputol."
+        ],
         "fixed": [
-          "Hindi na naiipit sa \"Loading\" ang My Party at ang mga screen ng party at dungeon kapag naka-on ang \"Palitan ang countdown ng laro\". Sa 2.9.0, nangyayari ito sa ilang PC at hindi nawawala hangga't hindi pinapatay ang Raid Manager.",
-          "Kung naipit na ang party screen, kusa na itong inaayos ng Raid Manager sa loob ng ilang segundo."
+          "Gumagana na ulit ang Mga Preset ng Mark sa Season 4: pag-save, paglalagay, paglipat ng hakbang at pag-clear ng mga marker. Pareho pa rin ang numero ng marker ng mga naka-save na preset at share code.",
+          "Muling ipinapakita ng minimap ng mekaniko ang mga marker ng party sa Season 4."
         ],
         "removed": []
       }
@@ -180,18 +205,23 @@
         "레이드 매니저 창: 표식 프리셋, 기믹 알림, 카운트다운 & 레이드 경고 카드가 각각 하나씩 있습니다."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "기믹 알림이 Mirror Judgment와 Illusory Moonveil Wilds를 지원합니다. 보스의 모든 기믹 알림, 보스 방 전체 미니맵, 기믹이 나를 노릴 때의 경고가 표시됩니다.",
+          "마커 프리셋에서 시즌 4의 마커 10개(0~9)를 모두 사용할 수 있습니다."
+        ],
+        "changed": [
+          "경고에 같은 기믹이 두 번 표시되지 않으며, 긴 이름은 잘리지 않고 크기가 줄어들어 맞춰집니다."
+        ],
         "fixed": [
-          "\"게임 카운트다운 대체\"가 켜져 있을 때 내 파티와 파티·던전 화면이 \"로딩 중\"에서 멈추지 않습니다. 2.9.0에서는 일부 PC에서 이 문제가 생겼고, 레이드 매니저를 끌 때까지 계속되었습니다.",
-          "파티 화면이 이미 멈춰 있었다면 레이드 매니저가 몇 초 안에 자동으로 복구합니다."
+          "시즌 4에서 마커 프리셋이 다시 작동합니다(마커 저장, 배치, 단계 이동, 지우기). 저장된 프리셋과 공유 코드의 마커 번호는 그대로 유지됩니다.",
+          "시즌 4에서 기믹 미니맵에 파티 마커가 다시 표시됩니다."
         ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarRaidManagerPlugin.git",
-  "commit": "ab50429b42fa6ec891e80fd28f8dd337c9a2c726",
+  "commit": "d68ba8248219931f201b007bceeeeb20e30f36d5",
   "projectPath": ".",
-  "tag": "v2.9.1"
+  "tag": "v2.10.0"
 }

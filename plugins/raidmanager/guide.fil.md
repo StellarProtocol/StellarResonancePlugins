@@ -105,6 +105,8 @@ alerto kapag ikaw ang target. Buksan ito mula sa card na **Mga Tawag ng Mekaniko
 - Sea-Ringed Reef
 - Towering Ruin
 - Tina's Mindrealm
+- Mirror Judgment
+- Illusory Moonveil Wilds
 
 Sa labas ng mga ito, mananatiling walang laman ang mga tawag.
 

@@ -102,6 +102,8 @@ besar saat kamu yang kena. Buka dari kartu **Panggilan Mekanik**:
 - Sea-Ringed Reef
 - Towering Ruin
 - Tina's Mindrealm
+- Mirror Judgment
+- Illusory Moonveil Wilds
 
 Di luar konten ini, panggilan tetap kosong.
 

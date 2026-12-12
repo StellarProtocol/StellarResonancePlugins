@@ -81,6 +81,8 @@
 - Sea-Ringed Reef
 - Towering Ruin
 - Tina's Mindrealm
+- Mirror Judgment
+- Illusory Moonveil Wilds
 
 นอกเหนือจากนี้ รายการแจ้งเตือนจะว่างเปล่า
 

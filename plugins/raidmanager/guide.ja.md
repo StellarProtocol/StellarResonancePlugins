@@ -80,6 +80,8 @@ HUDオーバーレイとして表示されるレイド調整ツール — あな
 - Sea-Ringed Reef
 - Towering Ruin
 - Tina's Mindrealm
+- Mirror Judgment
+- Illusory Moonveil Wilds
 
 これら以外では、通知は空のままです。
 

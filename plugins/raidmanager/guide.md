@@ -95,6 +95,8 @@ it's you. Open it from the **Mechanic Callouts** card:
 - Sea-Ringed Reef
 - Towering Ruin
 - Tina's Mindrealm
+- Mirror Judgment
+- Illusory Moonveil Wilds
 
 Outside these, the callouts stay empty.
 
