@@ -149,14 +149,14 @@
       "changelog": {
         "added": [
           "Panggilan Mekanik kini mendukung Mirror Judgment dan Illusory Moonveil Wilds: panggilan untuk setiap mekanik bos, minimap seluruh ruang bos, dan peringatan saat mekanik menargetkan kamu.",
-          "Preset Penanda kini bisa memakai ke-10 penanda Season 4 (0–9)."
+          "Preset Mark kini bisa memakai ke-10 marker Season 4 (0–9)."
         ],
         "changed": [
           "Peringatan tidak lagi menampilkan mekanik yang sama dua kali, dan nama yang panjang mengecil agar muat alih-alih terpotong."
         ],
         "fixed": [
-          "Preset Penanda berfungsi lagi di Season 4: menyimpan, memasang, berpindah langkah, dan menghapus penanda. Preset dan kode berbagi yang sudah disimpan tetap memakai nomor penanda yang sama.",
-          "Minimap mekanik kembali menampilkan penanda party di Season 4."
+          "Preset Mark berfungsi lagi di Season 4: menyimpan, memasang, berpindah langkah, dan menghapus marker. Preset dan kode berbagi yang sudah disimpan tetap memakai nomor marker yang sama.",
+          "Minimap mekanik kembali menampilkan marker party di Season 4."
         ],
         "removed": []
       }
@@ -177,14 +177,14 @@
       ],
       "changelog": {
         "added": [
-          "Sinusuportahan na ng Mechanic Callouts ang Mirror Judgment at Illusory Moonveil Wilds: mga tawag para sa bawat mekaniko ng boss, minimap ng buong silid ng boss, at alerto kapag ikaw ang tinatarget ng mekaniko.",
-          "Magagamit na ng Mark Presets ang lahat ng 10 marker ng Season 4 (0–9)."
+          "Sinusuportahan na ng Mga Tawag ng Mekaniko ang Mirror Judgment at Illusory Moonveil Wilds: mga tawag para sa bawat mekaniko ng boss, minimap ng buong silid ng boss, at alerto kapag ikaw ang tinatarget ng mekaniko.",
+          "Magagamit na ng Mga Preset ng Mark ang lahat ng 10 marker ng Season 4 (0–9)."
         ],
         "changed": [
           "Hindi na dalawang beses lumalabas ang parehong mekaniko sa mga alerto, at lumiliit na ang mahahabang pangalan para magkasya sa halip na maputol."
         ],
         "fixed": [
-          "Gumagana na ulit ang Mark Presets sa Season 4: pag-save, paglalagay, paglipat ng hakbang at pag-clear ng mga marker. Pareho pa rin ang numero ng marker ng mga naka-save na preset at share code.",
+          "Gumagana na ulit ang Mga Preset ng Mark sa Season 4: pag-save, paglalagay, paglipat ng hakbang at pag-clear ng mga marker. Pareho pa rin ang numero ng marker ng mga naka-save na preset at share code.",
           "Muling ipinapakita ng minimap ng mekaniko ang mga marker ng party sa Season 4."
         ],
         "removed": []
