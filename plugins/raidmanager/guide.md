@@ -97,6 +97,7 @@ it's you. Open it from the **Mechanic Callouts** card:
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- Twilight's Edge raid — Clash! (first phase, Lampsis)
 
 Outside these, the callouts stay empty.
 

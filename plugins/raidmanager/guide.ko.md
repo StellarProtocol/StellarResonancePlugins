@@ -98,6 +98,7 @@ HUD 오버레이로 표시되는 레이드 조율 도구입니다 — 여러분�
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- Twilight's Edge 레이드 — Clash! (1페이즈, Lampsis)
 
 그 외 콘텐츠에서는 알림이 비어 있습니다.
 

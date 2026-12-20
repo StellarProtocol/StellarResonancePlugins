@@ -107,6 +107,7 @@ alerto kapag ikaw ang target. Buksan ito mula sa card na **Mga Tawag ng Mekaniko
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- Raid Twilight's Edge — Clash! (unang phase, Lampsis)
 
 Sa labas ng mga ito, mananatiling walang laman ang mga tawag.
 
