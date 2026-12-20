@@ -2,7 +2,7 @@
   "id": "raidmanager",
   "name": "Raid Manager",
   "description": "ZDPS-compatible raid coordination HUD — pull countdown, raid warnings, savable and shareable dungeon marker presets, and boss mechanic callouts.",
-  "version": "2.10.0",
+  "version": "2.11.0",
   "dll": "Stellar.RaidManager.dll",
   "author": "Stellar",
   "tags": [
@@ -57,19 +57,17 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.33.0",
-  "date": "2026-12-12",
+  "minModSystemVersion": "2.40.0",
+  "date": "2026-12-20",
   "changelog": {
     "added": [
-      "Mechanic Callouts now cover Mirror Judgment and Illusory Moonveil Wilds: callouts for each boss mechanic, a minimap of the whole boss room, and alerts when a mechanic targets you.",
-      "Mark Presets can now use all 10 Season 4 markers (0–9)."
+      "Mechanic Callouts now cover the Twilight's Edge raid (Clash!, first phase with Lampsis): callouts for Pacman fans, Light Spears, the Phantom Ring, Scissor Chop and Frontal Cleave, a Rune Wheel panel that shows how to turn each ring, and a minimap of the boss room."
     ],
     "changed": [
-      "Alerts no longer show the same mechanic twice, and long names shrink to fit instead of being cut off."
+      "Party markers on the mechanic minimap now use the same colours as in the game, and the minimap's text is sharper and easier to read."
     ],
     "fixed": [
-      "Mark Presets work again in Season 4: saving, placing, stepping through and clearing markers. Your saved presets and share codes keep their marker numbers.",
-      "The mechanic minimap shows party markers again in Season 4."
+      "Party markers show on the mechanic minimap again in Season 4. They were still missing in 2.10.0."
     ],
     "removed": []
   },
@@ -90,15 +88,13 @@
       ],
       "changelog": {
         "added": [
-          "ギミック通知が「Mirror Judgment」と「Illusory Moonveil Wilds」に対応しました。ボスの各ギミックの通知、ボス部屋全体のミニマップ、自分が対象のときのアラートが表示されます。",
-          "マーカープリセットでシーズン4の10個すべてのマーカー（0〜9）を使えるようになりました。"
+          "ギミック通知がレイド「Twilight's Edge」（Clash!、Lampsisとの第1フェーズ）に対応しました。パックマン型の扇範囲、光の槍、ファントムリング、シザーチョップ、前方なぎ払いの通知に加え、各リングの回し方がわかるルーンホイールのパネルと、ボス部屋のミニマップが表示されます。"
         ],
         "changed": [
-          "アラートで同じギミックが二重に表示されなくなり、長い名前は途中で切れずに縮小して収まるようになりました。"
+          "ギミックのミニマップに表示されるパーティーのマーカーがゲーム内と同じ色になり、ミニマップの文字がくっきり読みやすくなりました。"
         ],
         "fixed": [
-          "シーズン4でマーカープリセットが再び使えるようになりました（マーカーの保存・設置・ステップ切り替え・消去）。保存済みのプリセットと共有コードのマーカー番号はそのままです。",
-          "シーズン4でギミックのミニマップにパーティーのマーカーが再び表示されるようになりました。"
+          "シーズン4でギミックのミニマップにパーティーのマーカーが再び表示されるようになりました。2.10.0ではまだ表示されていませんでした。"
         ],
         "removed": []
       }
@@ -119,15 +115,13 @@
       ],
       "changelog": {
         "added": [
-          "แจ้งเตือนกลไกรองรับ Mirror Judgment และ Illusory Moonveil Wilds แล้ว: แจ้งเตือนทุกกลไกของบอส มินิแมปทั้งห้องบอส และการแจ้งเตือนเมื่อกลไกเล็งมาที่คุณ",
-          "พรีเซ็ตมาร์กใช้มาร์กเกอร์ของซีซัน 4 ได้ครบทั้ง 10 อัน (0–9)"
+          "Mechanic Callouts รองรับเรด Twilight's Edge แล้ว (Clash! เฟสแรกกับ Lampsis): แจ้งเตือนวงพัดแบบแพคแมน, หอกแสง, Phantom Ring, Scissor Chop และฟันกวาดด้านหน้า พร้อมแผง Rune Wheel ที่บอกว่าต้องหมุนแต่ละวงอย่างไร และมินิแมพของห้องบอส"
         ],
         "changed": [
-          "การแจ้งเตือนไม่แสดงกลไกเดียวกันซ้ำสองครั้งอีกต่อไป และชื่อที่ยาวจะย่อให้พอดีแทนที่จะถูกตัด"
+          "มาร์กเกอร์ของปาร์ตี้บนมินิแมพกลไกใช้สีเดียวกับในเกมแล้ว และตัวหนังสือบนมินิแมพคมชัดอ่านง่ายขึ้น"
         ],
         "fixed": [
-          "พรีเซ็ตมาร์กกลับมาใช้ได้ในซีซัน 4: บันทึก วาง เปลี่ยนสเต็ป และล้างมาร์กเกอร์ พรีเซ็ตและโค้ดแชร์ที่บันทึกไว้ยังใช้หมายเลขมาร์กเกอร์เดิม",
-          "มินิแมปกลไกกลับมาแสดงมาร์กเกอร์ของปาร์ตี้ในซีซัน 4"
+          "มาร์กเกอร์ของปาร์ตี้กลับมาแสดงบนมินิแมพกลไกในซีซัน 4 แล้ว (ในเวอร์ชัน 2.10.0 ยังไม่แสดง)"
         ],
         "removed": []
       }
@@ -148,15 +142,13 @@
       ],
       "changelog": {
         "added": [
-          "Panggilan Mekanik kini mendukung Mirror Judgment dan Illusory Moonveil Wilds: panggilan untuk setiap mekanik bos, minimap seluruh ruang bos, dan peringatan saat mekanik menargetkan kamu.",
-          "Preset Mark kini bisa memakai ke-10 marker Season 4 (0–9)."
+          "Mechanic Callouts kini mendukung raid Twilight's Edge (Clash!, fase pertama melawan Lampsis): peringatan untuk kipas Pacman, Light Spear, Phantom Ring, Scissor Chop, dan Frontal Cleave, panel Rune Wheel yang menunjukkan cara memutar setiap cincin, serta minimap ruang bos."
         ],
         "changed": [
-          "Peringatan tidak lagi menampilkan mekanik yang sama dua kali, dan nama yang panjang mengecil agar muat alih-alih terpotong."
+          "Penanda party di minimap mekanik kini memakai warna yang sama dengan di dalam game, dan teks minimap lebih tajam serta mudah dibaca."
         ],
         "fixed": [
-          "Preset Mark berfungsi lagi di Season 4: menyimpan, memasang, berpindah langkah, dan menghapus marker. Preset dan kode berbagi yang sudah disimpan tetap memakai nomor marker yang sama.",
-          "Minimap mekanik kembali menampilkan marker party di Season 4."
+          "Penanda party kembali muncul di minimap mekanik di Season 4. Di versi 2.10.0 penanda ini masih tidak muncul."
         ],
         "removed": []
       }
@@ -177,15 +169,13 @@
       ],
       "changelog": {
         "added": [
-          "Sinusuportahan na ng Mga Tawag ng Mekaniko ang Mirror Judgment at Illusory Moonveil Wilds: mga tawag para sa bawat mekaniko ng boss, minimap ng buong silid ng boss, at alerto kapag ikaw ang tinatarget ng mekaniko.",
-          "Magagamit na ng Mga Preset ng Mark ang lahat ng 10 marker ng Season 4 (0–9)."
+          "Sakop na ng Mechanic Callouts ang raid na Twilight's Edge (Clash!, unang phase laban kay Lampsis): mga callout para sa Pacman fans, Light Spears, Phantom Ring, Scissor Chop at Frontal Cleave, isang Rune Wheel panel na nagpapakita kung paano iikot ang bawat ring, at minimap ng boss room."
         ],
         "changed": [
-          "Hindi na dalawang beses lumalabas ang parehong mekaniko sa mga alerto, at lumiliit na ang mahahabang pangalan para magkasya sa halip na maputol."
+          "Pareho na sa laro ang kulay ng mga party marker sa mechanic minimap, at mas malinaw at madaling basahin ang text ng minimap."
         ],
         "fixed": [
-          "Gumagana na ulit ang Mga Preset ng Mark sa Season 4: pag-save, paglalagay, paglipat ng hakbang at pag-clear ng mga marker. Pareho pa rin ang numero ng marker ng mga naka-save na preset at share code.",
-          "Muling ipinapakita ng minimap ng mekaniko ang mga marker ng party sa Season 4."
+          "Lumalabas na ulit ang mga party marker sa mechanic minimap sa Season 4. Wala pa rin sila sa 2.10.0."
         ],
         "removed": []
       }
@@ -206,22 +196,20 @@
       ],
       "changelog": {
         "added": [
-          "기믹 알림이 Mirror Judgment와 Illusory Moonveil Wilds를 지원합니다. 보스의 모든 기믹 알림, 보스 방 전체 미니맵, 기믹이 나를 노릴 때의 경고가 표시됩니다.",
-          "마커 프리셋에서 시즌 4의 마커 10개(0~9)를 모두 사용할 수 있습니다."
+          "기믹 알림이 레이드 Twilight's Edge(Clash!, Lampsis와의 1페이즈)를 지원합니다. 팩맨 부채꼴, 빛의 창, 팬텀 링, 시저 찹, 전방 베기 알림과 함께 각 링을 어떻게 돌려야 하는지 보여 주는 룬 휠 패널, 보스 방 미니맵이 표시됩니다."
         ],
         "changed": [
-          "경고에 같은 기믹이 두 번 표시되지 않으며, 긴 이름은 잘리지 않고 크기가 줄어들어 맞춰집니다."
+          "기믹 미니맵의 파티 마커가 게임과 같은 색으로 표시되고, 미니맵 글자가 더 선명하고 읽기 쉬워졌습니다."
         ],
         "fixed": [
-          "시즌 4에서 마커 프리셋이 다시 작동합니다(마커 저장, 배치, 단계 이동, 지우기). 저장된 프리셋과 공유 코드의 마커 번호는 그대로 유지됩니다.",
-          "시즌 4에서 기믹 미니맵에 파티 마커가 다시 표시됩니다."
+          "시즌 4에서 기믹 미니맵에 파티 마커가 다시 표시됩니다. 2.10.0에서는 여전히 표시되지 않았습니다."
         ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarRaidManagerPlugin.git",
-  "commit": "d68ba8248219931f201b007bceeeeb20e30f36d5",
+  "commit": "5fe291a91074be68a176a0bb0adf96d940113a62",
   "projectPath": ".",
-  "tag": "v2.10.0"
+  "tag": "v2.11.0"
 }

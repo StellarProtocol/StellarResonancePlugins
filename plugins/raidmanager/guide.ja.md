@@ -82,6 +82,7 @@ HUDオーバーレイとして表示されるレイド調整ツール — あな
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- Twilight's Edge（レイド） — Clash!（第1フェーズ、Lampsis）
 
 これら以外では、通知は空のままです。
 

@@ -104,6 +104,7 @@ besar saat kamu yang kena. Buka dari kartu **Panggilan Mekanik**:
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- Raid Twilight's Edge — Clash! (fase pertama, Lampsis)
 
 Di luar konten ini, panggilan tetap kosong.
 

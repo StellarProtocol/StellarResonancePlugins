@@ -83,6 +83,7 @@
 - Tina's Mindrealm
 - Mirror Judgment
 - Illusory Moonveil Wilds
+- เรด Twilight's Edge — Clash! (เฟสแรก, Lampsis)
 
 นอกเหนือจากนี้ รายการแจ้งเตือนจะว่างเปล่า
 
