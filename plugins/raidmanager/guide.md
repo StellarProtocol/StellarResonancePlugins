@@ -96,8 +96,9 @@ it's you. Open it from the **Mechanic Callouts** card:
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds (including the Hidden Bomb minigame before the boss, Master and up)
 - Twilight's Edge raid — Clash! (first phase, Lampsis)
+- Twilight's Edge raid — second phase (Lampsis: Midnight Sun)
 
 Outside these, the callouts stay empty.
 

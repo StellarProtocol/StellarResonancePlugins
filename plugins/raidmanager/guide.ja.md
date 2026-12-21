@@ -81,8 +81,9 @@ HUDオーバーレイとして表示されるレイド調整ツール — あな
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds（ボス前のミニゲーム「Hidden Bomb」を含む、マスター以上）
 - Twilight's Edge（レイド） — Clash!（第1フェーズ、Lampsis）
+- Twilight's Edge（レイド） — 第2フェーズ（Lampsis: Midnight Sun）
 
 これら以外では、通知は空のままです。
 

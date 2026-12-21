@@ -106,8 +106,9 @@ alerto kapag ikaw ang target. Buksan ito mula sa card na **Mga Tawag ng Mekaniko
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds (kasama ang minigame na Hidden Bomb bago ang boss, Master pataas)
 - Raid Twilight's Edge — Clash! (unang phase, Lampsis)
+- Raid Twilight's Edge — ikalawang phase (Lampsis: Midnight Sun)
 
 Sa labas ng mga ito, mananatiling walang laman ang mga tawag.
 

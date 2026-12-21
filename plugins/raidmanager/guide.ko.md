@@ -97,8 +97,9 @@ HUD 오버레이로 표시되는 레이드 조율 도구입니다 — 여러분�
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds (보스 전 미니게임 Hidden Bomb 포함, 마스터 이상)
 - Twilight's Edge 레이드 — Clash! (1페이즈, Lampsis)
+- Twilight's Edge 레이드 — 2페이즈 (Lampsis: Midnight Sun)
 
 그 외 콘텐츠에서는 알림이 비어 있습니다.
 

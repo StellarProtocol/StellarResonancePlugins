@@ -103,8 +103,9 @@ besar saat kamu yang kena. Buka dari kartu **Panggilan Mekanik**:
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds (termasuk minigame Hidden Bomb sebelum bos, Master ke atas)
 - Raid Twilight's Edge — Clash! (fase pertama, Lampsis)
+- Raid Twilight's Edge — fase kedua (Lampsis: Midnight Sun)
 
 Di luar konten ini, panggilan tetap kosong.
 

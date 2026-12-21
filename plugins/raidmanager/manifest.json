@@ -2,7 +2,7 @@
   "id": "raidmanager",
   "name": "Raid Manager",
   "description": "ZDPS-compatible raid coordination HUD — pull countdown, raid warnings, savable and shareable dungeon marker presets, and boss mechanic callouts.",
-  "version": "2.11.0",
+  "version": "2.12.0",
   "dll": "Stellar.RaidManager.dll",
   "author": "Stellar",
   "tags": [
@@ -58,16 +58,15 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.40.0",
-  "date": "2026-12-20",
+  "date": "2026-12-22",
   "changelog": {
     "added": [
-      "Mechanic Callouts now cover the Twilight's Edge raid (Clash!, first phase with Lampsis): callouts for Pacman fans, Light Spears, the Phantom Ring, Scissor Chop and Frontal Cleave, a Rune Wheel panel that shows how to turn each ring, and a minimap of the boss room."
+      "Mechanic Callouts now cover the second phase of the Twilight's Edge raid (Lampsis: Midnight Sun): Vortex, Judgment with its turning light pillars and yellow circles, your Sin count and Ultimate Sin, real and fake Phantoms with the shape of their attack, Tank Buster, Strips and the Flare Orbs in the sky phase, plus a minimap of the boss room.",
+      "Illusory Moonveil Wilds: callouts and a minimap for the Hidden Bomb minigame before the boss (Master and up), showing which footprints are still left to open."
     ],
-    "changed": [
-      "Party markers on the mechanic minimap now use the same colours as in the game, and the minimap's text is sharper and easier to read."
-    ],
+    "changed": [],
     "fixed": [
-      "Party markers show on the mechanic minimap again in Season 4. They were still missing in 2.10.0."
+      "The Rune Wheel panel no longer appears in the second phase of Twilight's Edge."
     ],
     "removed": []
   },
@@ -88,13 +87,12 @@
       ],
       "changelog": {
         "added": [
-          "ギミック通知がレイド「Twilight's Edge」（Clash!、Lampsisとの第1フェーズ）に対応しました。パックマン型の扇範囲、光の槍、ファントムリング、シザーチョップ、前方なぎ払いの通知に加え、各リングの回し方がわかるルーンホイールのパネルと、ボス部屋のミニマップが表示されます。"
+          "ギミック通知がレイド「Twilight's Edge」の第2フェーズ（Lampsis: Midnight Sun）に対応しました。ボルテックス、回転する光の柱と黄色い円のジャッジメント、自分の罪カウントとUltimate Sin、本物・偽物のファントムとその攻撃範囲、タンクバスター、ストリップ、空中フェーズのフレアオーブの通知に加え、ボス部屋のミニマップが表示されます。",
+          "Illusory Moonveil Wilds：ボス前のミニゲーム「Hidden Bomb」（マスター以上）の通知とミニマップを追加しました。まだ開いていない足跡がわかります。"
         ],
-        "changed": [
-          "ギミックのミニマップに表示されるパーティーのマーカーがゲーム内と同じ色になり、ミニマップの文字がくっきり読みやすくなりました。"
-        ],
+        "changed": [],
         "fixed": [
-          "シーズン4でギミックのミニマップにパーティーのマーカーが再び表示されるようになりました。2.10.0ではまだ表示されていませんでした。"
+          "Twilight's Edgeの第2フェーズでルーンホイールのパネルが表示されなくなりました。"
         ],
         "removed": []
       }
@@ -115,13 +113,12 @@
       ],
       "changelog": {
         "added": [
-          "Mechanic Callouts รองรับเรด Twilight's Edge แล้ว (Clash! เฟสแรกกับ Lampsis): แจ้งเตือนวงพัดแบบแพคแมน, หอกแสง, Phantom Ring, Scissor Chop และฟันกวาดด้านหน้า พร้อมแผง Rune Wheel ที่บอกว่าต้องหมุนแต่ละวงอย่างไร และมินิแมพของห้องบอส"
+          "Mechanic Callouts รองรับเฟสสองของเรด Twilight's Edge แล้ว (Lampsis: Midnight Sun): Vortex, Judgment พร้อมเสาแสงหมุนและวงเหลือง, จำนวนบาปของคุณและ Ultimate Sin, Phantom ตัวจริงและตัวปลอมพร้อมรูปแบบการโจมตี, Tank Buster, Strips และ Flare Orb ในเฟสลอยฟ้า พร้อมมินิแมพของห้องบอส",
+          "Illusory Moonveil Wilds: แจ้งเตือนและมินิแมพสำหรับมินิเกม Hidden Bomb ก่อนถึงบอส (ระดับ Master ขึ้นไป) บอกว่ายังเหลือรอยเท้าไหนที่ต้องเปิด"
         ],
-        "changed": [
-          "มาร์กเกอร์ของปาร์ตี้บนมินิแมพกลไกใช้สีเดียวกับในเกมแล้ว และตัวหนังสือบนมินิแมพคมชัดอ่านง่ายขึ้น"
-        ],
+        "changed": [],
         "fixed": [
-          "มาร์กเกอร์ของปาร์ตี้กลับมาแสดงบนมินิแมพกลไกในซีซัน 4 แล้ว (ในเวอร์ชัน 2.10.0 ยังไม่แสดง)"
+          "แผง Rune Wheel ไม่แสดงในเฟสสองของ Twilight's Edge อีกต่อไป"
         ],
         "removed": []
       }
@@ -142,13 +139,12 @@
       ],
       "changelog": {
         "added": [
-          "Mechanic Callouts kini mendukung raid Twilight's Edge (Clash!, fase pertama melawan Lampsis): peringatan untuk kipas Pacman, Light Spear, Phantom Ring, Scissor Chop, dan Frontal Cleave, panel Rune Wheel yang menunjukkan cara memutar setiap cincin, serta minimap ruang bos."
+          "Panggilan Mekanik kini mendukung fase kedua raid Twilight's Edge (Lampsis: Midnight Sun): Vortex, Judgment dengan pilar cahaya yang berputar dan lingkaran kuning, jumlah Dosa kamu dan Ultimate Sin, Phantom asli dan palsu beserta bentuk serangannya, Tank Buster, Strips, dan Flare Orb di fase langit, ditambah minimap ruang bos.",
+          "Illusory Moonveil Wilds: panggilan dan minimap untuk minigame Hidden Bomb sebelum bos (Master ke atas), menunjukkan jejak kaki mana yang masih harus dibuka."
         ],
-        "changed": [
-          "Penanda party di minimap mekanik kini memakai warna yang sama dengan di dalam game, dan teks minimap lebih tajam serta mudah dibaca."
-        ],
+        "changed": [],
         "fixed": [
-          "Penanda party kembali muncul di minimap mekanik di Season 4. Di versi 2.10.0 penanda ini masih tidak muncul."
+          "Panel Rune Wheel tidak lagi muncul di fase kedua Twilight's Edge."
         ],
         "removed": []
       }
@@ -169,13 +165,12 @@
       ],
       "changelog": {
         "added": [
-          "Sakop na ng Mechanic Callouts ang raid na Twilight's Edge (Clash!, unang phase laban kay Lampsis): mga callout para sa Pacman fans, Light Spears, Phantom Ring, Scissor Chop at Frontal Cleave, isang Rune Wheel panel na nagpapakita kung paano iikot ang bawat ring, at minimap ng boss room."
+          "Sakop na ngayon ng Mga Tawag ng Mekaniko ang ikalawang phase ng raid na Twilight's Edge (Lampsis: Midnight Sun): Vortex, Judgment kasama ang umiikot na mga haligi ng liwanag at dilaw na bilog, ang bilang ng iyong Sin at Ultimate Sin, totoo at pekeng Phantom kasama ang hugis ng atake nila, Tank Buster, Strips at ang Flare Orbs sa sky phase, pati minimap ng boss room.",
+          "Illusory Moonveil Wilds: mga tawag at minimap para sa minigame na Hidden Bomb bago ang boss (Master pataas), na nagpapakita kung aling mga bakas ng paa ang kailangan pang buksan."
         ],
-        "changed": [
-          "Pareho na sa laro ang kulay ng mga party marker sa mechanic minimap, at mas malinaw at madaling basahin ang text ng minimap."
-        ],
+        "changed": [],
         "fixed": [
-          "Lumalabas na ulit ang mga party marker sa mechanic minimap sa Season 4. Wala pa rin sila sa 2.10.0."
+          "Hindi na lumalabas ang Rune Wheel panel sa ikalawang phase ng Twilight's Edge."
         ],
         "removed": []
       }
@@ -196,20 +191,19 @@
       ],
       "changelog": {
         "added": [
-          "기믹 알림이 레이드 Twilight's Edge(Clash!, Lampsis와의 1페이즈)를 지원합니다. 팩맨 부채꼴, 빛의 창, 팬텀 링, 시저 찹, 전방 베기 알림과 함께 각 링을 어떻게 돌려야 하는지 보여 주는 룬 휠 패널, 보스 방 미니맵이 표시됩니다."
+          "기믹 알림이 Twilight's Edge 레이드 2페이즈(Lampsis: Midnight Sun)를 지원합니다: 볼텍스, 회전하는 빛기둥과 노란 원이 있는 저지먼트, 내 죄 카운트와 Ultimate Sin, 진짜·가짜 팬텀과 그 공격 범위, 탱크버스터, 스트립, 공중 페이즈의 플레어 오브, 그리고 보스 방 미니맵이 표시됩니다.",
+          "Illusory Moonveil Wilds: 보스 전 미니게임 Hidden Bomb(마스터 이상)의 알림과 미니맵을 추가했습니다. 아직 열지 않은 발자국을 보여 줍니다."
         ],
-        "changed": [
-          "기믹 미니맵의 파티 마커가 게임과 같은 색으로 표시되고, 미니맵 글자가 더 선명하고 읽기 쉬워졌습니다."
-        ],
+        "changed": [],
         "fixed": [
-          "시즌 4에서 기믹 미니맵에 파티 마커가 다시 표시됩니다. 2.10.0에서는 여전히 표시되지 않았습니다."
+          "Twilight's Edge 2페이즈에서 룬 휠 패널이 더 이상 표시되지 않습니다."
         ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarRaidManagerPlugin.git",
-  "commit": "5fe291a91074be68a176a0bb0adf96d940113a62",
+  "commit": "ab35cedf5a857952c2643b2d84fe2fc0c5b3697a",
   "projectPath": ".",
-  "tag": "v2.11.0"
+  "tag": "v2.12.0"
 }

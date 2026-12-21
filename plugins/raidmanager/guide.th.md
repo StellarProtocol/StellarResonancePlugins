@@ -82,8 +82,9 @@
 - Towering Ruin
 - Tina's Mindrealm
 - Mirror Judgment
-- Illusory Moonveil Wilds
+- Illusory Moonveil Wilds (รวมมินิเกม Hidden Bomb ก่อนถึงบอส ระดับ Master ขึ้นไป)
 - เรด Twilight's Edge — Clash! (เฟสแรก, Lampsis)
+- เรด Twilight's Edge — เฟสสอง (Lampsis: Midnight Sun)
 
 นอกเหนือจากนี้ รายการแจ้งเตือนจะว่างเปล่า
 
