@@ -166,7 +166,7 @@
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarModuleOptimizerPlugin.git",
-  "commit": "70bb880640214c668527e0f8c914643ca3e90fc8",
+  "commit": "498e7b376a2836a50096b5bc4dc3096b4ef1fa0d",
   "projectPath": ".",
   "capPriorVersionsAt": "2.40.0",
   "tag": "v3.0.0"
