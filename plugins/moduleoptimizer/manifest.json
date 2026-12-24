@@ -2,7 +2,7 @@
   "id": "moduleoptimizer",
   "name": "ModuleOptimizer",
   "description": "Module / gear loadout optimizer.",
-  "version": "2.2.0",
+  "version": "3.0.0",
   "dll": "Stellar.ModuleOptimizer.dll",
   "author": "Stellar",
   "tags": [
@@ -13,25 +13,35 @@
     {
       "type": "image",
       "file": "media/module-optimizer.png",
-      "caption": "Suggested module setups — you approve."
+      "caption": "Setup and Results side by side. Here the best set is +123 over what you wear."
     },
     {
       "type": "image",
       "file": "media/moduleoptimizer-results.png",
-      "caption": "Results — scored combos with an aligned stat preview."
+      "caption": "Details: the 5 modules of a set and how each attribute changes."
+    },
+    {
+      "type": "image",
+      "file": "media/moduleoptimizer-targets.png",
+      "caption": "A target without a minimum is explained, and \"Also\" shows each set's other strong attributes."
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.21.0",
-  "date": "2026-10-09",
+  "minModSystemVersion": "2.41.0",
+  "date": "2026-12-24",
   "changelog": {
     "added": [
-      "Korean (한국어) language support — pick 한국어 under Settings → Themes → Language (needs Stellar 2.21.0)."
+      "If you list a target without a minimum, the window now tells you it won't change the result, and that setting a minimum makes it required.",
+      "Each result shows the set's other strong attributes under \"Also\", and when a target has no minimum the results header says \"Ranked by overall score\".",
+      "\"Details\" on a result shows its 5 modules and a Now / New / Change table for every attribute that changes."
     ],
     "changed": [
-      "The launcher tile, the window titles and the toggle hotkey's name now follow your language."
+      "Redesigned window: Setup and Results are now two windows that open side by side. The search runs in the background with a progress display and a Cancel button, so the game no longer freezes while it works.",
+      "Needs Stellar framework 2.41.0 or newer. Modules you get while playing now count right away, with no relog."
     ],
-    "fixed": [],
+    "fixed": [
+      "\"No combination meets the minimums\" no longer appears when the set you are wearing already meets them. The optimizer now finds the real best module set, including with loose minimums, where it used to miss better sets."
+    ],
     "removed": []
   },
   "i18n": {
@@ -39,17 +49,23 @@
       "name": "モジュールオプティマイザー",
       "description": "モジュール／装備ロードアウトのオプティマイザー。",
       "captions": [
-        "提案されたモジュールセットアップ — 承認するのはあなたです。",
-        "結果 — 整列されたステータスプレビュー付きのスコア化された組み合わせ。"
+        "設定と結果のウィンドウが左右に並びます。この例では、最良のセットが現在の装備より +123 高くなっています。",
+        "詳細：セットの5つのモジュールと、各属性がどう変わるか。",
+        "最小値のないターゲットには説明が表示され、「その他」には各セットのほかの強い属性が表示されます。"
       ],
       "changelog": {
         "added": [
-          "韓国語（한국어）対応 — 設定 → テーマ → 言語で 한국어 を選択します（Stellar 2.21.0 が必要）。"
+          "最小値を入れずにターゲットを追加すると、その属性は結果に影響しないこと、最小値を設定すれば必須になることがウィンドウに表示されるようになりました。",
+          "各結果に、そのセットのほかの強い属性が「その他」として表示されます。また、最小値のないターゲットがあるときは、結果に「総合スコア順」と表示されます。",
+          "結果の「詳細」で、5つのモジュールと、変わるすべての属性の「現在／変更後／変化」の表を確認できます。"
         ],
         "changed": [
-          "ランチャータイル、ウィンドウタイトル、トグルホットキーの名前が、使用言語に従うようになりました。"
+          "ウィンドウを一新：設定と結果が2つのウィンドウに分かれ、左右に並んで開きます。検索はバックグラウンドで行われ、進行状況と「キャンセル」ボタンが表示されるので、検索中にゲームが固まらなくなりました。",
+          "Stellar フレームワーク 2.41.0 以降が必要です。プレイ中に手に入れたモジュールが、再ログインなしですぐに反映されるようになりました。"
         ],
-        "fixed": [],
+        "fixed": [
+          "今装備しているセットが条件を満たしているのに「最小条件を満たす組み合わせがありません」と表示される問題を修正しました。最小値がゆるい場合も含めて、本当に最良のモジュールセットを見つけるようになり、以前は見落としていたより良いセットも出るようになりました。"
+        ],
         "removed": []
       }
     },
@@ -57,17 +73,23 @@
       "name": "ตัวปรับโมดูล",
       "description": "ตัวปรับโมดูล/โหลดเอาต์อุปกรณ์ให้เหมาะสม",
       "captions": [
-        "ชุดโมดูลที่แนะนำ — คุณเป็นผู้อนุมัติ",
-        "ผลลัพธ์ — ชุดค่าผสมที่ให้คะแนนพร้อมตัวอย่างค่าสถานะที่จัดเรียงไว้"
+        "หน้าตั้งค่าและผลลัพธ์อยู่เคียงข้างกัน ในภาพนี้ชุดที่ดีที่สุดดีกว่าที่สวมอยู่ +123",
+        "รายละเอียด: โมดูลทั้ง 5 ของชุด และค่าสถานะแต่ละตัวเปลี่ยนไปอย่างไร",
+        "เป้าหมายที่ไม่ได้ตั้งขั้นต่ำจะมีคำอธิบาย และ \"อื่นๆ\" แสดงแอตทริบิวต์เด่นอื่นของแต่ละชุด"
       ],
       "changelog": {
         "added": [
-          "รองรับภาษาเกาหลี (한국어) — เลือก 한국어 ได้ที่ ตั้งค่า → ธีม → ภาษา (ต้องมี Stellar 2.21.0)"
+          "ถ้าใส่เป้าหมายโดยไม่ตั้งขั้นต่ำ หน้าต่างจะบอกว่าเป้าหมายนั้นไม่มีผลต่อผลลัพธ์ และการตั้งขั้นต่ำจะทำให้เป็นเงื่อนไขที่ต้องมี",
+          "ผลลัพธ์แต่ละชุดแสดงแอตทริบิวต์เด่นอื่นของชุดนั้นในแถว \"อื่นๆ\" และเมื่อมีเป้าหมายที่ไม่ได้ตั้งขั้นต่ำ ส่วนหัวของผลลัพธ์จะแสดงข้อความ \"เรียงตามคะแนนรวม\"",
+          "ปุ่ม \"รายละเอียด\" ของผลลัพธ์แสดงโมดูลทั้ง 5 และตาราง ตอนนี้ / ใหม่ / ต่าง ของทุกแอตทริบิวต์ที่เปลี่ยน"
         ],
         "changed": [
-          "ไทล์ของลอนเชอร์ ชื่อหน้าต่าง และชื่อปุ่มลัดสลับตอนนี้เป็นไปตามภาษาของคุณแล้ว"
+          "ออกแบบหน้าต่างใหม่: หน้าตั้งค่าและผลลัพธ์แยกเป็นสองหน้าต่างที่เปิดเคียงข้างกัน การค้นหาทำงานเบื้องหลัง พร้อมแสดงความคืบหน้าและปุ่มยกเลิก เกมจึงไม่ค้างระหว่างค้นหาอีกต่อไป",
+          "ต้องใช้เฟรมเวิร์ก Stellar 2.41.0 ขึ้นไป โมดูลที่ได้ระหว่างเล่นจะนับทันที ไม่ต้องล็อกอินใหม่"
         ],
-        "fixed": [],
+        "fixed": [
+          "แก้ปัญหาข้อความ \"ไม่มีชุดใดผ่านเกณฑ์ขั้นต่ำ\" ขึ้นมาทั้งที่ชุดที่สวมอยู่ผ่านเกณฑ์แล้ว ตอนนี้ตัวปรับจะหาชุดโมดูลที่ดีที่สุดจริงๆ รวมถึงตอนที่ตั้งขั้นต่ำไว้ต่ำ ซึ่งก่อนหน้านี้อาจพลาดชุดที่ดีกว่าไป"
+        ],
         "removed": []
       }
     },
@@ -75,34 +97,46 @@
       "name": "Optimizer Modul",
       "description": "Optimizer loadout modul / gear.",
       "captions": [
-        "Setup modul yang disarankan — kamu yang menyetujui.",
-        "Hasil — kombinasi yang dinilai dengan pratinjau statistik yang sejajar."
+        "Jendela Pengaturan dan Hasil berdampingan. Di sini set terbaik +123 di atas yang kamu pakai.",
+        "Detail: 5 modul dalam satu set dan perubahan tiap atribut.",
+        "Target tanpa minimum diberi penjelasan, dan \"Juga\" menampilkan atribut kuat lain dari tiap set."
       ],
       "changelog": {
         "added": [
-          "Dukungan bahasa Korea (한국어) — pilih 한국어 di Pengaturan → Tema → Bahasa (perlu Stellar 2.21.0)."
+          "Kalau kamu memasukkan target tanpa minimum, jendela kini memberi tahu bahwa target itu tidak mengubah hasil, dan bahwa mengatur minimum membuatnya wajib.",
+          "Setiap hasil menampilkan atribut kuat lain dari set itu di baris \"Juga\", dan saat ada target tanpa minimum, bagian atas hasil menampilkan \"Diurutkan menurut skor total\".",
+          "\"Detail\" pada hasil menampilkan 5 modulnya dan tabel Kini / Baru / Selisih untuk setiap atribut yang berubah."
         ],
         "changed": [
-          "Tile launcher, judul jendela, dan nama hotkey toggle kini mengikuti bahasamu."
+          "Tampilan baru: Pengaturan dan Hasil kini dua jendela yang terbuka berdampingan. Pencarian berjalan di latar belakang dengan tampilan progres dan tombol Batal, jadi game tidak lagi macet selama pencarian.",
+          "Perlu framework Stellar 2.41.0 atau lebih baru. Modul yang kamu dapat selama bermain kini langsung dihitung, tanpa perlu login ulang."
         ],
-        "fixed": [],
+        "fixed": [
+          "\"Tidak ada kombinasi memenuhi minimum\" tidak lagi muncul saat set yang kamu pakai sebenarnya sudah memenuhinya. Optimizer kini menemukan set modul terbaik yang sebenarnya, termasuk saat minimumnya longgar, di mana dulu set yang lebih baik bisa terlewat."
+        ],
         "removed": []
       }
     },
     "fil": {
       "description": "Optimizer ng loadout ng module / gear.",
       "captions": [
-        "Mga iminumungkahing module setup — ikaw ang nag-aaprubar.",
-        "Mga Resulta — mga na-score na combo na may nakahanay na stat preview."
+        "Magkatabi ang Setup at Resulta. Dito, +123 ang pinakamahusay na set kaysa sa suot mo.",
+        "Detalye: ang 5 module ng isang set at kung paano nagbabago ang bawat attribute.",
+        "May paliwanag ang target na walang minimum, at ipinapakita ng \"Pati\" ang iba pang malalakas na attribute ng bawat set."
       ],
       "changelog": {
         "added": [
-          "Suporta sa wikang Korean (한국어) — piliin ang 한국어 sa ilalim ng Mga Setting → Tema → Wika (kailangan ng Stellar 2.21.0)."
+          "Kapag naglagay ka ng target na walang minimum, sinasabi na ngayon ng window na hindi nito mababago ang resulta, at na magiging kailangan ito kapag nilagyan mo ng minimum.",
+          "Ipinapakita ng bawat resulta ang iba pang malalakas na attribute ng set sa ilalim ng \"Pati\", at kapag may target na walang minimum, nakasulat sa itaas ng mga resulta ang \"Nakaayos ayon sa kabuuang score\".",
+          "Ipinapakita ng \"Detalye\" sa isang resulta ang 5 module nito at isang talaang Ngayon / Bago / Pagbabago para sa bawat attribute na nagbabago."
         ],
         "changed": [
-          "Ang launcher tile, mga window title, at pangalan ng toggle hotkey ay sumusunod na ngayon sa wika mo."
+          "Bagong disenyo: dalawang window na ang Setup at Resulta, at magkatabi silang nagbubukas. Tumatakbo sa background ang paghahanap, may progress at button na Kanselahin, kaya hindi na nagfi-freeze ang laro habang naghahanap.",
+          "Kailangan ng Stellar framework 2.41.0 o mas bago. Agad nang nabibilang ang mga module na nakukuha mo habang naglalaro, nang hindi nagre-relog."
         ],
-        "fixed": [],
+        "fixed": [
+          "Hindi na lumalabas ang \"Walang kombinasyong umaabot sa mga minimum\" kapag pasado na pala ang set na suot mo. Nahahanap na ngayon ng optimizer ang tunay na pinakamahusay na module set, kasama kapag maluwag ang mga minimum, kung saan dati ay may mas magandang set na hindi nito nakikita."
+        ],
         "removed": []
       }
     },
@@ -110,24 +144,30 @@
       "name": "모듈 최적화",
       "description": "모듈 / 장비 로드아웃 최적화 도구.",
       "captions": [
-        "제안된 모듈 구성 — 사용자가 승인합니다.",
-        "결과 — 정렬된 능력치 미리보기와 함께 점수가 매겨진 조합들."
+        "설정과 결과 창이 나란히 열립니다. 이 예에서는 최고 세트가 현재 장착보다 +123 높습니다.",
+        "상세: 세트의 모듈 5개와 각 능력치의 변화.",
+        "최소값이 없는 목표에는 설명이 표시되고, \"기타\"에는 각 세트의 다른 강한 능력치가 표시됩니다."
       ],
       "changelog": {
         "added": [
-          "한국어 언어 지원 — 설정 → 테마 → 언어에서 한국어를 선택하세요 (Stellar 2.21.0 필요)."
+          "최소값 없이 목표를 추가하면, 그 목표는 결과에 영향을 주지 않으며 최소값을 설정해야 필수가 된다는 안내가 창에 표시됩니다.",
+          "각 결과에 해당 세트의 다른 강한 능력치가 \"기타\"로 표시되고, 최소값이 없는 목표가 있으면 결과 상단에 \"종합 점수 순\"이라고 표시됩니다.",
+          "결과의 \"상세\"에서 모듈 5개와, 바뀌는 모든 능력치의 현재 / 변경 후 / 변화 표를 볼 수 있습니다."
         ],
         "changed": [
-          "런처 타일, 창 제목, 전환 단축키 이름이 이제 사용 언어를 따릅니다."
+          "창을 새로 디자인했습니다: 설정과 결과가 두 개의 창으로 나뉘어 나란히 열립니다. 검색은 백그라운드에서 진행되며 진행 상황과 취소 버튼이 표시되므로, 검색 중에 게임이 멈추지 않습니다.",
+          "Stellar 프레임워크 2.41.0 이상이 필요합니다. 플레이 중에 얻은 모듈이 재접속 없이 바로 반영됩니다."
         ],
-        "fixed": [],
+        "fixed": [
+          "현재 장착한 세트가 조건을 만족하는데도 \"최소 조건을 만족하는 조합이 없습니다\"가 표시되던 문제를 수정했습니다. 이제 최소값이 느슨한 경우를 포함해 진짜 최고의 모듈 세트를 찾아, 예전에 놓치던 더 좋은 세트도 보여줍니다."
+        ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarModuleOptimizerPlugin.git",
-  "commit": "8ac8767f40427946df24f76b54891c8304ea6605",
+  "commit": "498e7b376a2836a50096b5bc4dc3096b4ef1fa0d",
   "projectPath": ".",
-  "capPriorVersionsAt": "2.20.0",
-  "tag": "v2.2.0"
+  "capPriorVersionsAt": "2.40.0",
+  "tag": "v3.0.0"
 }
