@@ -49,7 +49,7 @@
     "changed": [
       "\"Placed\" is now called \"Floating\".",
       "The settings window now has two columns.",
-      "Season 4 skills and effects show their proper names, and the download is about 10 MB smaller. Requires Stellar 2.43.0 or newer.",
+      "Season 4 skills and effects show their proper names. Requires Stellar 2.43.0 or newer.",
       "Your existing setup is converted automatically and looks the same as before."
     ],
     "fixed": [
@@ -80,7 +80,7 @@
         "changed": [
           "「個別配置」は「フローティング」という名前になりました。",
           "設定ウィンドウが2列になりました。",
-          "シーズン4のスキルと効果に正しい名前が表示され、ダウンロードサイズも約 10 MB 小さくなりました。Stellar 2.43.0 以降が必要です。",
+          "シーズン4のスキルと効果に正しい名前が表示されるようになりました。Stellar 2.43.0 以降が必要です。",
           "今の設定は自動で変換され、見た目はこれまでと同じです。"
         ],
         "fixed": [
@@ -110,7 +110,7 @@
         "changed": [
           "\"วางแยก\" เปลี่ยนชื่อเป็น \"ลอยตัว\"",
           "หน้าต่างการตั้งค่ามีสองคอลัมน์แล้ว",
-          "สกิลและเอฟเฟกต์ของซีซั่น 4 แสดงชื่อที่ถูกต้อง และไฟล์ดาวน์โหลดเล็กลงประมาณ 10 MB ต้องใช้ Stellar 2.43.0 ขึ้นไป",
+          "สกิลและเอฟเฟกต์ของซีซั่น 4 แสดงชื่อที่ถูกต้อง ต้องใช้ Stellar 2.43.0 ขึ้นไป",
           "การตั้งค่าเดิมของคุณจะถูกแปลงให้อัตโนมัติและหน้าตาเหมือนเดิม"
         ],
         "fixed": [
@@ -140,7 +140,7 @@
         "changed": [
           "\"Terpisah\" sekarang bernama \"Mengambang\".",
           "Jendela pengaturan kini punya dua kolom.",
-          "Skill dan efek Season 4 tampil dengan nama yang benar, dan ukuran unduhan sekitar 10 MB lebih kecil. Memerlukan Stellar 2.43.0 atau lebih baru.",
+          "Skill dan efek Season 4 tampil dengan nama yang benar. Memerlukan Stellar 2.43.0 atau lebih baru.",
           "Pengaturanmu yang sudah ada dikonversi otomatis dan tampilannya tetap sama."
         ],
         "fixed": [
@@ -170,7 +170,7 @@
         "changed": [
           "\"Lumulutang\" na ang tawag sa dating \"Nakahiwalay\".",
           "Dalawang column na ang window ng mga setting.",
-          "Lumalabas na ang tamang pangalan ng mga skill at effect ng Season 4, at mga 10 MB na mas maliit ang download. Kailangan ang Stellar 2.43.0 o mas bago.",
+          "Lumalabas na ang tamang pangalan ng mga skill at effect ng Season 4. Kailangan ang Stellar 2.43.0 o mas bago.",
           "Awtomatikong kino-convert ang kasalukuyan mong setup at pareho pa rin ang itsura."
         ],
         "fixed": [
@@ -201,7 +201,7 @@
         "changed": [
           "\"개별 배치\"의 이름이 \"플로팅\"으로 바뀌었습니다.",
           "설정 창이 두 열로 바뀌었습니다.",
-          "시즌 4 스킬과 효과가 올바른 이름으로 표시되고, 다운로드 크기가 약 10 MB 줄었습니다. Stellar 2.43.0 이상이 필요합니다.",
+          "시즌 4 스킬과 효과가 올바른 이름으로 표시됩니다. Stellar 2.43.0 이상이 필요합니다.",
           "기존 설정은 자동으로 변환되며 보이는 모습은 그대로입니다."
         ],
         "fixed": [
