@@ -1,8 +1,8 @@
 # CooldownBar
 
 Cooldown skill, debuff, dan buff-mu dalam sekali lihat, jadi kamu bisa tahu apa yang akan siap
-lagi tanpa harus menatap hotbar. Tampilkan semuanya di satu bilah, atau beri setiap efek tile
-sendiri di mana saja di layar.
+lagi tanpa harus menatap hotbar. Tampilkan semuanya di satu bilah, atau buat efek tertentu
+mengambang di mana saja di layar sebagai ubin atau baris sendiri.
 
 ![Bilah cooldown](media/cooldownbar-bar.png)
 
@@ -20,36 +20,87 @@ sendiri di mana saja di layar.
 
 ## Pengaturan
 
-- **Skill / Debuff / Buff** — berpindah di antara tiga daftar. Setiap chip menunjukkan berapa
-  yang sudah kamu centang.
-- **Hanya yang dicentang / Selain yang dicentang** — tampilkan hanya yang kamu centang, atau
-  semuanya kecuali yang dicentang. Setiap daftar punya pilihannya sendiri.
-- **Cari** di daftar; tombol hapus mengosongkan kotaknya. Saat kamu mencentang sesuatu, barisnya
-  berkedip dan catatan di bagian bawah mengonfirmasinya.
-- **Hapus centang** meminta konfirmasi sebelum mengosongkan daftar.
-- **Mode tampilan** — **Bilah** (satu panel berisi semua efek aktif) atau **Terpisah** (satu tile
-  per efek, lihat di bawah).
-- **Latar** (Bilah) mengatur seberapa pekat panel bilah. Warnanya mengikuti temamu.
-- **Sembunyikan saat kosong** (Bilah, mati secara bawaan) menyembunyikan bilah selama tidak ada
-  yang aktif. Bilah muncul lagi saat cooldown atau efek berikutnya, dan selalu tampil di editor
-  tata letak HUD. Selama tersembunyi, buka Pengaturan dengan **F8** atau dari menu Stellar.
+Pengaturan punya dua kolom. Di kiri: **Profil**, **Tampilkan otomatis**, dan **Tampilan**. Di
+kanan: **Selalu tampilkan**, daftar untuk memilih item satu per satu. Setiap perubahan langsung
+tersimpan.
+
+### Tampilkan otomatis
+
+- **Tampilkan semua cooldown skill**, **Tampilkan semua buff**, dan **Tampilkan semua debuff**
+  menampilkan setiap efek aktif dari jenis itu di Bilah, tanpa perlu memilih apa pun.
+- Di bawah masing-masing, **Tampilkan item tersembunyi** juga menampilkan efek yang biasanya
+  disembunyikan game. Opsi ini hanya bisa dinyalakan saat "Tampilkan semua"-nya menyala.
+
+### Selalu tampilkan
+
+- **Skill / Debuff / Buff** — berpindah di antara tiga daftar. Setiap tab menunjukkan berapa
+  item yang sudah kamu pilih.
+- **Cari** di daftar; tombol ✕ mengosongkan kotaknya.
+- **Tersembunyi** — nyalakan untuk ikut menampilkan efek yang biasanya disembunyikan game di
+  daftar (diberi tanda "tersembunyi"). Item yang dipilih selalu ada di daftar.
+- Centang sebuah baris untuk memilihnya. Item yang dipilih selalu tampil di Bilah, meskipun
+  "Tampilkan semua" untuk jenisnya mati. Item yang dipilih naik ke atas daftar. Hapus centangnya
+  untuk melupakan item itu beserta pengaturannya.
+- Setiap baris yang dipilih punya chip yang menunjukkan di mana item itu tampil (**Bilah**,
+  **Mengambang**, **Jangan**). Klik chip atau roda giginya untuk membuka **Pengaturan item**.
+- Klik ikon item untuk melihat deskripsinya.
+
+### Pengaturan item
+
+![CooldownBar — Pengaturan item](media/cooldownbar-item-settings.png)
+
+- **Tampil di** — **Bilah**: selalu di Bilah. **Mengambang**: jendela kecil sendiri yang bisa
+  kamu taruh di mana saja (lihat di bawah). **Jangan**: tidak pernah ditampilkan, meskipun
+  "Tampilkan semua" untuk jenisnya menyala — pakai ini untuk menyembunyikan satu efek yang tidak
+  kamu pedulikan.
+- **Mengambang** (hanya untuk item Mengambang):
+  - **Gaya** — **Ubin** (ubin persegi, seperti di Bilah) atau **Baris** (ikon, nama, dan sisa
+    waktu efek di dalam sebuah bilah).
+  - **Ukuran** — **Bawaan** mengikuti **Ukuran mengambang bawaan**, atau pilih 75% sampai 200%
+    khusus untuk item ini.
+  - **Tampilkan nama** (Ubin) — **Bawaan** mengikuti **Tampilkan nama di ubin**, atau nyalakan /
+    matikan nama khusus untuk ubin ini.
+- **Hapus dari daftar** membatalkan pilihan item. **Selesai** menutup jendela.
+
+### Tampilan
+
+- **Latar** mengatur seberapa pekat panel bilah. Warnanya mengikuti temamu.
+- **Sembunyikan saat kosong** (mati secara bawaan) menyembunyikan bilah selama tidak ada yang
+  aktif. Bilah muncul lagi saat cooldown atau efek berikutnya, dan selalu tampil di editor tata
+  letak HUD. Selama tersembunyi, buka Pengaturan dengan **F8** atau dari menu Stellar.
+- **Ukuran mengambang bawaan** — ukuran setiap item Mengambang yang memakai **Bawaan**.
+- **Tampilkan nama di ubin** — menulis nama efek di bawah ubinnya, di Bilah maupun di ubin
+  Mengambang.
 - Tekan **?** di samping opsi untuk penjelasan singkat.
 
-## Mode Terpisah
+## Item Mengambang
 
-1. Di Pengaturan, atur **Mode tampilan** ke **Terpisah**.
-2. Centang efek yang kamu mau, maksimal 30. Masing-masing jadi tile sendiri. Mode Terpisah selalu
-   hanya menampilkan efek yang dicentang.
-3. Buka editor tata letak HUD. Semua tile tampil di sana, jadi seret masing-masing ke tempat yang
-   kamu mau.
-4. Di luar editor, tile hanya muncul selama efeknya aktif.
-5. **Ukuran** mengatur semua tile ke 75%, 100%, 125%, 150%, atau 200%. Untuk memberi satu tile
-   ukurannya sendiri, klik chip ukuran di barisnya dalam daftar.
+1. Pilih efek di **Selalu tampilkan**, buka **Pengaturan item**-nya, lalu atur **Tampil di** ke
+   **Mengambang**.
+2. Pilih **Gaya**-nya: **Ubin** atau **Baris**.
+3. Buka editor tata letak HUD. Semua item Mengambang tampil di sana, jadi seret masing-masing ke
+   tempat yang kamu mau. Untuk **Baris**, seret tepinya untuk mengatur panjangnya.
+4. Di luar editor, item Mengambang hanya muncul selama efeknya aktif.
+5. Kamu bisa punya maksimal 50 item Mengambang. Saat ke-50-nya terpakai, **Mengambang** tidak
+   bisa dipilih untuk item lain sampai kamu mengembalikan salah satunya ke **Bilah**.
 
-![CooldownBar — Terpisah](media/cooldownbar-placed.png)
+![CooldownBar — Mengambang](media/cooldownbar-floating.png)
+
+## Profil
+
+- Profil menyimpan semua pengaturanmu: apa yang tampil otomatis, item yang kamu pilih, dan opsi
+  tampilan. Buat beberapa susunan (misalnya satu untuk raid) dan berpindah di antaranya.
+- **Baru** membuat profil, dimulai dari salinan profil saat ini atau dari pengaturan baru.
+  **Ganti nama** dan **Hapus** berlaku untuk profil yang sedang dipilih. **Bawaan** tidak bisa
+  dihapus.
+- Setiap karakter mengingat profil yang terakhir dipakainya dan otomatis beralih ke profil itu
+  saat login. Karakter yang belum pernah memilih memakai **Bawaan**.
+- Menghapus profil mengembalikan karakter yang memakainya ke **Bawaan**.
 
 ## Tips
 
+- Pengaturan dari versi lama dikonversi otomatis dan tampilannya tetap sama.
+- Efek yang tidak punya gambar sendiri menampilkan ikon pengganti.
 - Sisa waktu ditampilkan dalam detik sampai 99 dtk (dengan desimal di bawah 10 dtk), lalu dalam
   menit (mis. "8m"), lalu dalam jam. Stack ditampilkan sampai 99, lalu "99+".
 - Buff yang me-refresh timer-nya saat dapat stack baru akan tetap terlihat dengan hitung

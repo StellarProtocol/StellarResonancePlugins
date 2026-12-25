@@ -1,8 +1,8 @@
 # CooldownBar
 
 Ang mga cooldown ng skill, debuff at buff mo sa isang tingin, para makita mo kung ano ang
-parating na muli nang hindi nakatitig sa hotbar. Ipakita silang lahat sa iisang bar, o bigyan
-ang bawat effect ng sariling tile kahit saan sa screen.
+parating na muli nang hindi nakatitig sa hotbar. Ipakita silang lahat sa iisang bar, o palutangin
+ang isang effect kahit saan sa screen bilang sariling tile o hilera.
 
 ![Cooldown bar](media/cooldownbar-bar.png)
 
@@ -21,38 +21,93 @@ ang bawat effect ng sariling tile kahit saan sa screen.
 
 ## Mga setting
 
-- **Skills / Debuffs / Buffs** — lumipat sa tatlong listahan. Ipinapakita ng bawat chip kung
-  ilan ang napili mo.
-- **Mga napili lang / Lahat maliban sa napili** — ipakita lang ang mga pinili mo, o lahat
-  maliban sa kanila. May sariling pagpili ang bawat listahan.
-- **Maghanap** sa listahan; binubura ng clear button ang laman ng kahon. Kapag may pinili ka,
-  kumikislap ang row at kinukumpirma ito ng note sa ibaba.
-- Humihingi muna ng kumpirmasyon ang **Alisin lahat** bago nito linisin ang listahan.
-- **Ipakita bilang** — **Bar** (iisang panel ng lahat ng aktibong effect) o **Nakahiwalay**
-  (isang tile bawat effect, tingnan sa ibaba).
-- Itinatakda ng **Background** (Bar) kung gaano kasolido ang panel ng bar. Sumusunod ang kulay
-  nito sa iyong theme.
-- Itinatago ng **Itago kung walang laman** (Bar, naka-off bilang default) ang bar habang walang
+May dalawang column ang Mga setting. Sa kaliwa: **Profile**, **Awtomatikong ipakita** at
+**Display**. Sa kanan: **Laging ipakita**, ang listahan kung saan ka pumipili ng isa-isang item.
+Agad na sine-save ang bawat pagbabago.
+
+### Awtomatikong ipakita
+
+- Inilalagay ng **Ipakita lahat ng skill cooldown**, **Ipakita lahat ng buff** at **Ipakita
+  lahat ng debuff** sa Bar ang bawat aktibong effect ng uring iyon, nang hindi ka pumipili ng
+  kahit ano.
+- Sa ilalim ng bawat isa, ipinapakita rin ng **Ipakita ang nakatago** ang mga effect na karaniwang
+  itinatago ng laro. Mabubuksan lang ito habang naka-on ang "Ipakita lahat" nito.
+
+### Laging ipakita
+
+- **Skills / Debuffs / Buffs** — lumipat sa tatlong listahan. Ipinapakita ng bawat tab kung ilan
+  ang napili mo.
+- **Maghanap** sa listahan; binubura ng ✕ button ang laman ng kahon.
+- **Nakatago** — i-on para isama rin sa listahan ang mga effect na karaniwang itinatago ng laro
+  (may tag na "nakatago"). Laging nasa listahan ang mga napiling item.
+- Lagyan ng check ang isang row para piliin ito. Laging lumalabas sa Bar ang napiling item, kahit
+  naka-off ang "Ipakita lahat" ng uri nito. Napupunta sa itaas ng listahan ang mga napili. Alisin
+  ang check para kalimutan ang item at ang mga setting nito.
+- May chip ang bawat napiling row na nagsasabi kung saan ito lumalabas (**Bar**, **Lumulutang**,
+  **Hindi kailanman**). I-click ang chip o ang gear para buksan ang **Setting ng item**.
+- I-click ang icon ng item para makita ang paliwanag nito.
+
+### Setting ng item
+
+![CooldownBar — Setting ng item](media/cooldownbar-item-settings.png)
+
+- **Ipakita sa** — **Bar**: laging nasa Bar. **Lumulutang**: sariling maliit na window na
+  mailalagay mo kahit saan (tingnan sa ibaba). **Hindi kailanman**: hindi kailanman ipinapakita,
+  kahit naka-on ang "Ipakita lahat" ng uri nito — gamitin ito para itago ang isang effect na
+  hindi mo kailangan.
+- **Lumulutang** (para lang sa mga Lumulutang na item):
+  - **Estilo** — **Tile** (parisukat na tile, gaya sa Bar) o **Hilera** (ang icon, pangalan at
+    natitirang oras ng effect sa loob ng isang bar).
+  - **Laki** — sinusunod ng **Default** ang **Default na laki ng lumulutang**, o pumili ng 75%
+    hanggang 200% para sa item na ito lang.
+  - **Ipakita ang pangalan** (Tile) — sinusunod ng **Default** ang **Ipakita ang pangalan sa
+    tile**, o i-on o i-off ang pangalan para sa tile na ito lang.
+- Inaalis ng **Alisin sa listahan** ang pagkakapili ng item. Isinasara ng **Tapos** ang window.
+
+### Display
+
+- Itinatakda ng **Background** kung gaano kasolido ang panel ng bar. Sumusunod ang kulay nito sa
+  iyong theme.
+- Itinatago ng **Itago kung walang laman** (naka-off bilang default) ang bar habang walang
   aktibo. Bumabalik ito sa susunod na cooldown o effect, at laging lumalabas sa HUD layout
   editor. Habang nakatago ito, buksan ang Mga setting gamit ang **F8** o mula sa Stellar menu.
+- **Default na laki ng lumulutang** — ang laki ng bawat Lumulutang na item na gumagamit ng
+  **Default**.
+- **Ipakita ang pangalan sa tile** — isinusulat ang pangalan ng effect sa ilalim ng tile nito,
+  sa Bar at sa mga Lumulutang na tile.
 - Pindutin ang **?** sa tabi ng isang opsyon para sa maikling paliwanag.
 
-## Nakahiwalay na mode
+## Mga Lumulutang na item
 
-1. Sa Mga setting, itakda ang **Ipakita bilang** sa **Nakahiwalay**.
-2. Piliin ang mga effect na gusto mo, hanggang 30. Nagiging sariling tile ang bawat isa. Laging
-   ang mga napiling effect lang ang ipinapakita sa Nakahiwalay na mode.
-3. Buksan ang HUD layout editor. Lumalabas doon ang lahat ng tile, kaya i-drag ang bawat isa kung
-   saan mo gusto.
-4. Sa labas ng editor, lumalabas lang ang tile habang aktibo ang effect nito.
-5. Itinatakda ng **Laki** ang lahat ng tile sa 75%, 100%, 125%, 150% o 200%. Para bigyan ng
-   sariling laki ang isang tile, i-click ang size chip sa row nito sa listahan.
+1. Pumili ng effect sa **Laging ipakita**, buksan ang **Setting ng item** nito at itakda ang
+   **Ipakita sa** sa **Lumulutang**.
+2. Piliin ang **Estilo** nito: **Tile** o **Hilera**.
+3. Buksan ang HUD layout editor. Lumalabas doon ang lahat ng Lumulutang na item, kaya i-drag ang
+   bawat isa kung saan mo gusto. Para sa **Hilera**, i-drag ang gilid nito para itakda ang haba.
+4. Sa labas ng editor, lumalabas lang ang Lumulutang na item habang aktibo ang effect nito.
+5. Hanggang 50 Lumulutang na item ang puwede. Kapag nagamit na ang lahat ng 50, hindi mapipili
+   ang **Lumulutang** para sa ibang item hangga't hindi mo ibinabalik ang isa sa **Bar**.
 
-![CooldownBar — Nakahiwalay](media/cooldownbar-placed.png)
+![CooldownBar — Lumulutang](media/cooldownbar-floating.png)
+
+## Mga profile
+
+- Hawak ng profile ang lahat ng setting mo: kung ano ang awtomatikong lumalabas, ang mga napili
+  mong item at ang mga opsyon sa display. Gumawa ng iba't ibang setup (halimbawa, isa para sa
+  raid) at lumipat-lipat sa mga ito.
+- Gumagawa ng profile ang **Bago**, simula sa kopya ng kasalukuyang profile o sa bagong setting.
+  Gumagana ang **Palitan** (pangalan) at **Burahin** sa profile na nakapili. Hindi mabubura ang
+  **Default**.
+- Tinatandaan ng bawat character ang profile na huli nitong ginamit at kusa itong lumilipat doon
+  pag-login. Ang character na hindi pa pumipili ay gumagamit ng **Default**.
+- Kapag binura ang isang profile, babalik sa **Default** ang mga character na gumagamit nito.
 
 ## Mga tip
 
-- Ang natitirang oras ay nasa segundo hanggang 99 s (may decimal kapag mas mababa sa 10 s),
-  tapos nasa minuto (hal. "8m"), tapos nasa oras. Ang stack ay hanggang 99, tapos "99+".
-- Ang mga buff na nagre-refresh ng timer nito sa bagong stack ay nananatiling makikita na may
-  tamang countdown para sa buong tagal na na-refresh.
+- Awtomatikong kino-convert ang mga setting mula sa lumang bersyon at pareho pa rin ang itsura.
+- May pamalit na icon ang mga effect na walang sariling larawan.
+- Ang natitirang oras ay nasa segundo hanggang 99 s (may ikasampu sa ilalim ng 10 s), pagkatapos
+  ay nasa minuto (hal. "8m"), pagkatapos ay nasa oras. Ipinapakita ang stack hanggang 99,
+  pagkatapos ay "99+".
+- Ang mga buff na nire-refresh ang timer kapag may bagong stack ay nananatiling nakikita na may
+  tumpak na countdown para sa buong na-refresh na tagal.
