@@ -30,12 +30,12 @@
     {
       "type": "image",
       "file": "media/settings.png",
-      "caption": "Settings — one section per overlay with its own on/off switch, and a ? help button on every option."
+      "caption": "Settings — one section per overlay with its own on/off switch and a ? help button on every option; Buffs / Debuffs has Show all, Show hidden items and Automatic: from."
     },
     {
       "type": "image",
       "file": "media/select-effects.png",
-      "caption": "Select effects — Debuffs and Buffs tabs with search; ★ marks recommended effects."
+      "caption": "Select effects — Debuffs and Buffs tabs with search and a Hidden filter; ★ marks recommended effects, and each picked effect shows its Always / Never setting with a gear for its options."
     }
   ],
   "guide": "guide.md",
@@ -64,8 +64,8 @@
       "captions": [
         "ターゲットオーバーレイ — ポートレート付きのボス風ターゲットバー（HP+ブレイクゲージ）、効果一覧（★=自分の効果）、ボススキルタイマー、詠唱バー、ヘイト％。",
         "近くのモンスター — 周囲の敵をランクと距離順に表示。クリックでロックオン（南京錠＝ロック中、青＝現在のターゲット）。",
-        "設定 — オーバーレイごとにオン/オフスイッチ付きのセクションがあり、すべてのオプションに ? ヘルプボタンがあります。",
-        "効果を選択 — 検索付きのデバフ / バフタブ。★はおすすめの効果。"
+        "設定 — オーバーレイごとにオン/オフスイッチ付きのセクションがあり、すべてのオプションに ? ヘルプボタンがあります。バフ / デバフには「すべて表示」「隠し効果も表示」「自動表示: 付与元」があります。",
+        "効果を選択 — 検索と「非表示」フィルター付きのデバフ / バフタブ。★はおすすめの効果。選んだ効果には「常に / 表示しない」の設定と、設定を開く歯車が表示されます。"
       ],
       "changelog": {
         "added": [
@@ -89,8 +89,8 @@
       "captions": [
         "โอเวอร์เลย์เป้าหมาย — แถบเป้าหมายสไตล์บอสพร้อมภาพประจำตัว พลังชีวิตและเกจเบรก รายการเอฟเฟกต์ (★ = ของคุณเอง) ตัวจับเวลาสกิลบอส แถบร่ายเวท และ % ความเกลียดชัง",
         "มอนสเตอร์ใกล้เคียง — ศัตรูรอบตัวคุณเรียงตามระดับและระยะห่าง คลิกเพื่อล็อกเป้า (แม่กุญแจ = ล็อกอยู่, สีน้ำเงิน = เป้าหมายปัจจุบัน)",
-        "การตั้งค่า — โอเวอร์เลย์แต่ละตัวมีส่วนของตัวเองพร้อมสวิตช์เปิด/ปิด และทุกตัวเลือกมีปุ่มวิธีใช้ ?",
-        "เลือกเอฟเฟกต์ — แท็บดีบัฟและบัฟพร้อมช่องค้นหา ★ คือเอฟเฟกต์ที่แนะนำ"
+        "การตั้งค่า — โอเวอร์เลย์แต่ละตัวมีส่วนของตัวเองพร้อมสวิตช์เปิด/ปิด และทุกตัวเลือกมีปุ่มวิธีใช้ ? ส่วนบัฟ / ดีบัฟมี แสดงทั้งหมด แสดงรายการที่ซ่อน และ อัตโนมัติ: จาก",
+        "เลือกเอฟเฟกต์ — แท็บดีบัฟและบัฟพร้อมช่องค้นหาและตัวกรอง \"ซ่อน\" ★ คือเอฟเฟกต์ที่แนะนำ เอฟเฟกต์ที่เลือกแสดงการตั้งค่า เสมอ / ไม่แสดง พร้อมรูปเฟืองสำหรับตัวเลือก"
       ],
       "changelog": {
         "added": [
@@ -114,8 +114,8 @@
       "captions": [
         "Overlay target — bar target bergaya bos dengan potret, HP dan gauge break, daftar efek (★ = milikmu sendiri), pengatur waktu skill bos, cast bar, dan % ancaman.",
         "Monster Terdekat — musuh di sekitarmu berdasarkan rank dan jarak; klik salah satu untuk mengunci (gembok = terkunci, biru = target saat ini).",
-        "Pengaturan — satu bagian per overlay dengan sakelar aktif/mati sendiri, dan tombol bantuan ? di setiap opsi.",
-        "Pilih efek — tab Debuff dan Buff dengan pencarian; ★ menandai efek yang direkomendasikan."
+        "Pengaturan — satu bagian per overlay dengan sakelar aktif/mati sendiri, dan tombol bantuan ? di setiap opsi; Buff / Debuff punya Tampilkan semua, Tampilkan yang tersembunyi, dan Otomatis: dari.",
+        "Pilih efek — tab Debuff dan Buff dengan pencarian dan filter Tersembunyi; ★ menandai efek yang direkomendasikan, dan setiap efek yang dipilih menampilkan pengaturan Selalu / Tidak pernah dengan roda gigi untuk opsinya."
       ],
       "changelog": {
         "added": [
@@ -139,8 +139,8 @@
       "captions": [
         "Mga target overlay — boss-style na target bar na may portrait, HP at break gauge, listahan ng epekto (★ = sarili mo), mga timer ng skill ng boss, cast bar at % threat.",
         "Mga Malapit na Monster — mga kalaban sa paligid mo ayon sa rank at distansya; i-click ang isa para mag-lock on (padlock = naka-lock, asul = kasalukuyang target).",
-        "Settings — isang seksyon bawat overlay na may sariling on/off na switch, at ? na help button sa bawat opsyon.",
-        "Pumili ng epekto — mga tab na Debuffs at Buffs na may search; ang ★ ay mga rekomendadong epekto."
+        "Mga setting — isang bahagi bawat overlay na may sariling on/off switch, at ? na tulong sa bawat opsyon; may Ipakita lahat, Ipakita ang nakatago at Awtomatiko: mula sa ang Buff / Debuff.",
+        "Pumili ng epekto — mga tab ng Debuffs at Buffs na may paghahanap at Nakatago na filter; ★ ang mga rekomendado, at ipinapakita ng bawat napiling epekto ang setting nitong Palagi / Hindi kailanman na may gear para sa mga opsyon."
       ],
       "changelog": {
         "added": [
@@ -164,8 +164,8 @@
       "captions": [
         "대상 오버레이 — 초상화가 있는 보스 스타일 대상 바(HP + 브레이크 게이지), 효과 목록(★ = 내 효과), 보스 스킬 타이머, 시전 바, 어그로 %.",
         "주변 몬스터 — 주변의 적을 등급과 거리순으로 표시. 클릭하면 타겟 고정(자물쇠 = 고정됨, 파란색 = 현재 대상).",
-        "설정 — 오버레이마다 켬/끔 스위치가 있는 섹션, 모든 옵션에 ? 도움말 버튼.",
-        "효과 선택 — 검색 기능이 있는 디버프/버프 탭. ★는 추천 효과."
+        "설정 — 오버레이마다 켜기/끄기 스위치가 있는 섹션이 있고, 모든 옵션에 ? 도움말 버튼이 있습니다. 버프 / 디버프에는 모두 표시, 숨겨진 항목 표시, 자동 표시: 출처가 있습니다.",
+        "효과 선택 — 검색과 \"숨김\" 필터가 있는 디버프 / 버프 탭. ★는 추천 효과이며, 고른 효과마다 항상 / 표시 안 함 설정과 옵션을 여는 톱니바퀴가 표시됩니다."
       ],
       "changelog": {
         "added": [
