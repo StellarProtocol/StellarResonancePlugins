@@ -49,6 +49,8 @@ Agad na sine-save ang bawat pagbabago.
 
 ### Setting ng item
 
+![CooldownBar — Setting ng item](media/cooldownbar-item-settings.png)
+
 - **Ipakita sa** — **Bar**: laging nasa Bar. **Lumulutang**: sariling maliit na window na
   mailalagay mo kahit saan (tingnan sa ibaba). **Hindi kailanman**: hindi kailanman ipinapakita,
   kahit naka-on ang "Ipakita lahat" ng uri nito — gamitin ito para itago ang isang effect na
@@ -86,7 +88,7 @@ Agad na sine-save ang bawat pagbabago.
 5. Hanggang 50 Lumulutang na item ang puwede. Kapag nagamit na ang lahat ng 50, hindi mapipili
    ang **Lumulutang** para sa ibang item hangga't hindi mo ibinabalik ang isa sa **Bar**.
 
-![CooldownBar — Lumulutang](media/cooldownbar-placed.png)
+![CooldownBar — Lumulutang](media/cooldownbar-floating.png)
 
 ## Mga profile
 

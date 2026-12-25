@@ -44,6 +44,8 @@ the right: **Always show**, the list where you pick single items. Every change i
 
 ### Item settings
 
+![Item settings](media/cooldownbar-item-settings.png)
+
 - **Show on** — **Bar**: always on the Bar. **Floating**: its own small window that you place
   anywhere (see below). **Never**: never shown, even when **Show all** for its type is on — use
   it to hide one effect you don't care about.
@@ -78,7 +80,7 @@ the right: **Always show**, the list where you pick single items. Every change i
 5. You can have up to 50 Floating items. When all 50 are in use, **Floating** can't be chosen
    for another item until you set one back to **Bar**.
 
-![Floating tiles](media/cooldownbar-placed.png)
+![Floating items in the layout editor](media/cooldownbar-floating.png)
 
 ## Profiles
 

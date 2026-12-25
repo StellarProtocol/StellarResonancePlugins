@@ -19,12 +19,17 @@
     {
       "type": "image",
       "file": "media/cooldownbar-settings.png",
-      "caption": "Settings — Bar or Placed display, Skills / Debuffs / Buffs chips with counts, search, and ? help on every option."
+      "caption": "Settings — profiles per character, Show all skill cooldowns / buffs / debuffs, display options, and the Always show list with a Hidden filter and a where-chip on every picked item."
     },
     {
       "type": "image",
-      "file": "media/cooldownbar-placed.png",
-      "caption": "Placed mode in the HUD layout editor — every ticked effect is its own tile; drag each one where you want it."
+      "file": "media/cooldownbar-floating.png",
+      "caption": "Floating items in the HUD layout editor — Bar rows and Tiles next to the main bar; drag each one where you want it."
+    },
+    {
+      "type": "image",
+      "file": "media/cooldownbar-item-settings.png",
+      "caption": "Item settings — show an item on the Bar, Floating or Never; for Floating, pick Tile or Bar row, its size and whether its name shows."
     }
   ],
   "guide": "guide.md",
@@ -57,8 +62,9 @@
       "description": "スキルのクールダウン・デバフ・バフを追跡 — 1本のバーにまとめても、効果ごとのタイルとして画面の好きな場所に置いても使えます。",
       "captions": [
         "バー — スキルのクールダウン・デバフ・バフを色分けしたタイルで表示。残り時間とスタック数付き。",
-        "設定 — バー / 個別配置の切り替え、件数付きのスキル / デバフ / バフ チップ、検索、すべてのオプションに ? ヘルプ。",
-        "HUD レイアウトエディターでの個別配置 — チェックした効果がそれぞれタイルになり、ドラッグで好きな場所に置けます。"
+        "設定 — キャラクターごとのプロフィール、すべてのスキルCD / バフ / デバフを表示、表示オプション、そして「非表示」フィルターと選んだ項目ごとの表示先チップがある「常に表示」リスト。",
+        "HUD レイアウトエディターでのフローティング項目 — メインのバーの横にバー行とタイル。それぞれドラッグで好きな場所に置けます。",
+        "項目の設定 — 項目をバー・フローティング・表示しないから選べます。フローティングではタイルかバー行、サイズ、名前の表示を選べます。"
       ],
       "changelog": {
         "added": [
@@ -86,8 +92,9 @@
       "description": "ติดตามคูลดาวน์สกิล ดีบัฟ และบัฟของคุณ — รวมไว้ในแถบเดียว หรือแยกเป็นไทล์ที่วางไว้ตรงไหนบนจอก็ได้",
       "captions": [
         "แถบ — คูลดาวน์สกิล ดีบัฟ และบัฟเป็นไทล์แยกสี พร้อมเวลาที่เหลือและจำนวนสแตก",
-        "การตั้งค่า — สลับแบบแถบหรือวางแยก ชิปสกิล / ดีบัฟ / บัฟพร้อมจำนวน การค้นหา และความช่วยเหลือ ? ทุกตัวเลือก",
-        "โหมดวางแยกในตัวแก้ไขเลย์เอาต์ HUD — เอฟเฟกต์ที่ติ๊กไว้แต่ละตัวเป็นไทล์ของตัวเอง ลากไปวางตรงไหนก็ได้"
+        "การตั้งค่า — โปรไฟล์แยกตามตัวละคร แสดงคูลดาวน์สกิล / บัฟ / ดีบัฟทั้งหมด ตัวเลือกการแสดงผล และรายการแสดงเสมอพร้อมตัวกรอง \"ซ่อน\" และชิปบอกตำแหน่งแสดงของทุกรายการที่เลือก",
+        "รายการลอยตัวในตัวแก้ไขเลย์เอาต์ HUD — แถวแถบและไทล์ข้างแถบหลัก ลากแต่ละรายการไปวางตรงไหนก็ได้",
+        "ตั้งค่ารายการ — ให้รายการแสดงบนแถบ ลอยตัว หรือไม่แสดง สำหรับลอยตัว เลือกไทล์หรือแถวแถบ ขนาด และจะแสดงชื่อหรือไม่"
       ],
       "changelog": {
         "added": [
@@ -115,8 +122,9 @@
       "description": "Melacak cooldown skill, debuff, dan buff-mu — di satu bilah, atau sebagai tile terpisah yang bisa kamu taruh di mana saja di layar.",
       "captions": [
         "Bilah — cooldown skill, debuff, dan buff sebagai tile berwarna dengan sisa waktu dan jumlah stack.",
-        "Pengaturan — tampilan Bilah atau Terpisah, chip Skill / Debuff / Buff dengan jumlah, pencarian, dan bantuan ? di setiap opsi.",
-        "Mode Terpisah di editor tata letak HUD — setiap efek yang dicentang jadi tile sendiri; seret masing-masing ke tempat yang kamu mau."
+        "Pengaturan — profil per karakter, Tampilkan semua cooldown skill / buff / debuff, opsi tampilan, dan daftar Selalu tampilkan dengan filter Tersembunyi serta chip lokasi di setiap item yang dipilih.",
+        "Item Mengambang di editor tata letak HUD — Baris dan Ubin di samping bilah utama; seret masing-masing ke tempat yang kamu mau.",
+        "Pengaturan item — tampilkan item di Bilah, Mengambang, atau Jangan; untuk Mengambang, pilih Ubin atau Baris, ukurannya, dan apakah namanya tampil."
       ],
       "changelog": {
         "added": [
@@ -144,8 +152,9 @@
       "description": "Sinusubaybayan ang mga cooldown ng skill, debuff at buff mo — sa iisang bar, o bilang hiwa-hiwalay na tile na puwede mong ilagay kahit saan sa screen.",
       "captions": [
         "Ang bar — mga cooldown ng skill, debuff at buff bilang mga tile na may kulay, may natitirang oras at bilang ng stack.",
-        "Mga setting — Bar o Nakahiwalay na display, mga chip ng Skills / Debuffs / Buffs na may bilang, paghahanap, at ? na tulong sa bawat opsyon.",
-        "Nakahiwalay na mode sa HUD layout editor — bawat napiling effect ay may sariling tile; i-drag ang bawat isa kung saan mo gusto."
+        "Mga setting — profile bawat character, Ipakita lahat ng skill cooldown / buff / debuff, mga opsyon sa display, at ang listahang Laging ipakita na may Nakatago na filter at chip ng lokasyon sa bawat napiling item.",
+        "Mga Lumulutang na item sa HUD layout editor — mga Hilera at Tile sa tabi ng pangunahing bar; i-drag ang bawat isa kung saan mo gusto.",
+        "Setting ng item — ipakita ang item sa Bar, Lumulutang o Hindi kailanman; para sa Lumulutang, piliin ang Tile o Hilera, ang laki nito at kung lalabas ang pangalan."
       ],
       "changelog": {
         "added": [
@@ -174,8 +183,9 @@
       "description": "스킬 쿨타임, 디버프, 버프를 추적합니다 — 하나의 바로, 또는 화면 어디에나 둘 수 있는 개별 타일로.",
       "captions": [
         "바 — 스킬 쿨타임, 디버프, 버프를 색으로 구분된 타일로 표시하며, 남은 시간과 스택 수가 함께 나옵니다.",
-        "설정 — 바 / 개별 배치 전환, 개수가 표시되는 스킬 / 디버프 / 버프 칩, 검색, 모든 옵션의 ? 도움말.",
-        "HUD 레이아웃 편집기의 개별 배치 — 체크한 효과마다 자기 타일이 생기며, 원하는 곳으로 끌어다 놓을 수 있습니다."
+        "설정 — 캐릭터별 프로필, 모든 스킬 쿨타임 / 버프 / 디버프 표시, 표시 옵션, 그리고 \"숨김\" 필터와 고른 항목마다 표시 위치 칩이 있는 항상 표시 목록.",
+        "HUD 레이아웃 편집기의 플로팅 항목 — 메인 바 옆의 바 행과 타일. 각각 원하는 곳으로 끌어다 놓을 수 있습니다.",
+        "항목 설정 — 항목을 바, 플로팅, 표시 안 함 중에서 고릅니다. 플로팅이면 타일 또는 바 행, 크기, 이름 표시 여부를 고릅니다."
       ],
       "changelog": {
         "added": [

@@ -47,6 +47,8 @@ tersimpan.
 
 ### Pengaturan item
 
+![CooldownBar — Pengaturan item](media/cooldownbar-item-settings.png)
+
 - **Tampil di** — **Bilah**: selalu di Bilah. **Mengambang**: jendela kecil sendiri yang bisa
   kamu taruh di mana saja (lihat di bawah). **Jangan**: tidak pernah ditampilkan, meskipun
   "Tampilkan semua" untuk jenisnya menyala — pakai ini untuk menyembunyikan satu efek yang tidak
@@ -82,7 +84,7 @@ tersimpan.
 5. Kamu bisa punya maksimal 50 item Mengambang. Saat ke-50-nya terpakai, **Mengambang** tidak
    bisa dipilih untuk item lain sampai kamu mengembalikan salah satunya ke **Bilah**.
 
-![CooldownBar — Mengambang](media/cooldownbar-placed.png)
+![CooldownBar — Mengambang](media/cooldownbar-floating.png)
 
 ## Profil
 
