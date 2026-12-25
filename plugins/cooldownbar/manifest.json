@@ -2,7 +2,7 @@
   "id": "cooldownbar",
   "name": "CooldownBar",
   "description": "Tracks your skill cooldowns, debuffs and buffs — on one bar, or as separate tiles you place anywhere on screen.",
-  "version": "2.4.2",
+  "version": "2.5.0",
   "dll": "Stellar.CooldownBar.dll",
   "author": "Stellar",
   "tags": [
@@ -28,14 +28,27 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.30.0",
-  "date": "2026-11-21",
+  "minModSystemVersion": "2.43.0",
+  "date": "2026-12-26",
   "changelog": {
-    "added": [],
-    "changed": [],
+    "added": [
+      "Show automatically: \"Show all skill cooldowns\", \"Show all buffs\" and \"Show all debuffs\", each with \"Show hidden items\". They replace the old \"Only ticked / All except ticked\" choice.",
+      "Item settings for every picked item: show it on the Bar, as a Floating item, or Never.",
+      "Floating items come in two styles: Tile, or a new Bar row with the effect's icon, name and time left. Set a Bar row's length in the layout editor.",
+      "Up to 50 Floating items (was 30). When all 50 are in use, a warning tells you before you add another.",
+      "Profiles: save different setups and switch between them. Each character remembers its own profile automatically; new characters start on Default.",
+      "\"Show names on tiles\" writes each effect's name under its tile. Each Floating tile can also turn its name on or off.",
+      "Effects that have no picture of their own now show a placeholder icon.",
+      "A \"Hidden\" filter in the list shows the effects the game normally hides."
+    ],
+    "changed": [
+      "\"Placed\" is now called \"Floating\".",
+      "The settings window now has two columns.",
+      "Season 4 skills and effects show their proper names, and the download is about 10 MB smaller. Requires Stellar 2.43.0 or newer.",
+      "Your existing setup is converted automatically and looks the same as before."
+    ],
     "fixed": [
-      "Hidden buffs such as Physical Immunity have their names again and can be found in Settings. In 2.4.1 many of them showed the same Chinese placeholder name.",
-      "Ticking one of those hidden buffs no longer also tracks every other hidden buff."
+      "Hidden skills without a name of their own now show a readable name instead of \"Skill\" and a number."
     ],
     "removed": []
   },
@@ -48,11 +61,24 @@
         "HUD レイアウトエディターでの個別配置 — チェックした効果がそれぞれタイルになり、ドラッグで好きな場所に置けます。"
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "自動で表示：「すべてのスキルCDを表示」「すべてのバフを表示」「すべてのデバフを表示」と、それぞれの「隠し効果も表示」。これまでの「チェックしたものだけ / チェック以外すべて」の選択に代わります。",
+          "選んだ項目ごとの「項目の設定」：バーに表示、フローティングで表示、表示しない、から選べます。",
+          "フローティング項目は2つの形式から選べます：タイル、または効果のアイコン・名前・残り時間を表示する新しい「バー行」。バー行の長さはレイアウト編集で調整できます。",
+          "フローティング項目は最大 50 個になりました（以前は 30 個）。50 個すべて使っているときは、追加する前に警告が表示されます。",
+          "プロフィール：いくつもの設定を保存して切り替えられます。各キャラクターが自分のプロフィールを自動で覚え、新しいキャラクターは「既定」から始まります。",
+          "「タイルに名前を表示」で、タイルの下に効果の名前を表示します。フローティングのタイルごとに名前のオン / オフも選べます。",
+          "専用の画像がない効果には、代わりのアイコンが表示されるようになりました。",
+          "リストの「非表示」フィルターで、ゲームが通常隠している効果も表示できます。"
+        ],
+        "changed": [
+          "「個別配置」は「フローティング」という名前になりました。",
+          "設定ウィンドウが2列になりました。",
+          "シーズン4のスキルと効果に正しい名前が表示され、ダウンロードサイズも約 10 MB 小さくなりました。Stellar 2.43.0 以降が必要です。",
+          "今の設定は自動で変換され、見た目はこれまでと同じです。"
+        ],
         "fixed": [
-          "Physical Immunity などの非表示バフに名前が戻り、設定で検索できるようになりました。2.4.1 では多くが同じ中国語の仮の名前で表示されていました。",
-          "非表示バフの1つにチェックを入れても、ほかの非表示バフがすべて追跡されることはなくなりました。"
+          "名前のない隠しスキルが「Skill」と番号ではなく、読みやすい名前で表示されるようになりました。"
         ]
       }
     },
@@ -64,11 +90,24 @@
         "โหมดวางแยกในตัวแก้ไขเลย์เอาต์ HUD — เอฟเฟกต์ที่ติ๊กไว้แต่ละตัวเป็นไทล์ของตัวเอง ลากไปวางตรงไหนก็ได้"
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "แสดงอัตโนมัติ: \"แสดงคูลดาวน์สกิลทั้งหมด\" \"แสดงบัฟทั้งหมด\" และ \"แสดงดีบัฟทั้งหมด\" แต่ละตัวมี \"แสดงรายการที่ซ่อน\" ใช้แทนตัวเลือก \"เฉพาะที่ติ๊กไว้ / ทั้งหมด ยกเว้นที่ติ๊ก\" แบบเดิม",
+          "ตั้งค่ารายการสำหรับทุกรายการที่เลือก: แสดงบนแถบ แสดงแบบลอยตัว หรือไม่แสดง",
+          "รายการลอยตัวมีสองรูปแบบ: ไทล์ หรือ \"แถวแถบ\" แบบใหม่ที่แสดงไอคอน ชื่อ และเวลาที่เหลือของเอฟเฟกต์ ปรับความยาวของแถวแถบได้ในโหมดแก้ไขเลย์เอาต์",
+          "มีรายการลอยตัวได้สูงสุด 50 รายการ (เดิม 30) เมื่อใช้ครบ 50 แล้ว จะมีคำเตือนก่อนที่คุณจะเพิ่มรายการอื่น",
+          "โปรไฟล์: บันทึกการตั้งค่าได้หลายชุดและสลับไปมาได้ ตัวละครแต่ละตัวจำโปรไฟล์ของตัวเองให้อัตโนมัติ ตัวละครใหม่เริ่มที่ \"ปกติ\"",
+          "\"แสดงชื่อใต้ไทล์\" จะแสดงชื่อเอฟเฟกต์ใต้ไทล์ และไทล์ลอยตัวแต่ละอันเลือกเปิดหรือปิดชื่อเองได้",
+          "เอฟเฟกต์ที่ไม่มีรูปของตัวเองจะแสดงไอคอนแทนแล้ว",
+          "ตัวกรอง \"ซ่อน\" ในรายการ ใช้แสดงเอฟเฟกต์ที่ปกติเกมซ่อนไว้"
+        ],
+        "changed": [
+          "\"วางแยก\" เปลี่ยนชื่อเป็น \"ลอยตัว\"",
+          "หน้าต่างการตั้งค่ามีสองคอลัมน์แล้ว",
+          "สกิลและเอฟเฟกต์ของซีซั่น 4 แสดงชื่อที่ถูกต้อง และไฟล์ดาวน์โหลดเล็กลงประมาณ 10 MB ต้องใช้ Stellar 2.43.0 ขึ้นไป",
+          "การตั้งค่าเดิมของคุณจะถูกแปลงให้อัตโนมัติและหน้าตาเหมือนเดิม"
+        ],
         "fixed": [
-          "บัฟที่ซ่อนอยู่ เช่น Physical Immunity กลับมามีชื่อแล้ว และค้นหาได้ในการตั้งค่า ใน 2.4.1 หลายรายการแสดงเป็นชื่อชั่วคราวภาษาจีนชื่อเดียวกันหมด",
-          "การติ๊กบัฟที่ซ่อนอยู่หนึ่งรายการ จะไม่ติดตามบัฟที่ซ่อนอยู่อื่น ๆ ทั้งหมดไปด้วยอีกต่อไป"
+          "สกิลที่ซ่อนอยู่และไม่มีชื่อของตัวเอง จะแสดงชื่อที่อ่านเข้าใจได้ แทนคำว่า \"Skill\" ตามด้วยตัวเลข"
         ]
       }
     },
@@ -80,11 +119,24 @@
         "Mode Terpisah di editor tata letak HUD — setiap efek yang dicentang jadi tile sendiri; seret masing-masing ke tempat yang kamu mau."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "Tampilkan otomatis: \"Tampilkan semua cooldown skill\", \"Tampilkan semua buff\", dan \"Tampilkan semua debuff\", masing-masing dengan \"Tampilkan item tersembunyi\". Ini menggantikan pilihan lama \"Hanya yang dicentang / Selain yang dicentang\".",
+          "Pengaturan item untuk setiap item yang dipilih: tampilkan di Bilah, sebagai item Mengambang, atau Jangan.",
+          "Item Mengambang punya dua gaya: Ubin, atau Baris baru yang berisi ikon, nama, dan sisa waktu efek. Atur panjang Baris di editor tata letak.",
+          "Maksimal 50 item Mengambang (sebelumnya 30). Saat ke-50-nya terpakai, ada peringatan sebelum kamu menambah yang lain.",
+          "Profil: simpan beberapa susunan dan berpindah di antaranya. Setiap karakter otomatis mengingat profilnya sendiri; karakter baru mulai dengan Bawaan.",
+          "\"Tampilkan nama di ubin\" menulis nama efek di bawah ubinnya. Setiap ubin Mengambang juga bisa menyalakan atau mematikan namanya sendiri.",
+          "Efek yang tidak punya gambar sendiri kini menampilkan ikon pengganti.",
+          "Filter \"Tersembunyi\" di daftar menampilkan efek yang biasanya disembunyikan game."
+        ],
+        "changed": [
+          "\"Terpisah\" sekarang bernama \"Mengambang\".",
+          "Jendela pengaturan kini punya dua kolom.",
+          "Skill dan efek Season 4 tampil dengan nama yang benar, dan ukuran unduhan sekitar 10 MB lebih kecil. Memerlukan Stellar 2.43.0 atau lebih baru.",
+          "Pengaturanmu yang sudah ada dikonversi otomatis dan tampilannya tetap sama."
+        ],
         "fixed": [
-          "Buff tersembunyi seperti Physical Immunity kembali punya nama dan bisa dicari di Pengaturan. Di 2.4.1 banyak yang tampil dengan nama sementara berbahasa Mandarin yang sama.",
-          "Mencentang salah satu buff tersembunyi tidak lagi ikut melacak semua buff tersembunyi lainnya."
+          "Skill tersembunyi yang tidak punya nama sendiri kini tampil dengan nama yang mudah dibaca, bukan \"Skill\" dan sebuah angka."
         ]
       }
     },
@@ -96,11 +148,24 @@
         "Nakahiwalay na mode sa HUD layout editor — bawat napiling effect ay may sariling tile; i-drag ang bawat isa kung saan mo gusto."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "Awtomatikong ipakita: \"Ipakita lahat ng skill cooldown\", \"Ipakita lahat ng buff\" at \"Ipakita lahat ng debuff\", bawat isa ay may \"Ipakita ang nakatago\". Pinalitan nito ang lumang pagpipiliang \"Mga napili lang / Lahat maliban sa napili\".",
+          "Setting ng item para sa bawat napiling item: ipakita ito sa Bar, bilang Lumulutang na item, o Hindi kailanman.",
+          "May dalawang estilo ang mga Lumulutang na item: Tile, o ang bagong Hilera na may icon, pangalan at natitirang oras ng effect. Itakda ang haba ng Hilera sa layout editor.",
+          "Hanggang 50 Lumulutang na item (dating 30). Kapag nagamit na ang lahat ng 50, may babala bago ka magdagdag ng iba.",
+          "Mga profile: mag-save ng iba't ibang setup at lumipat-lipat sa mga ito. Kusang tinatandaan ng bawat character ang sarili nitong profile; nagsisimula sa Default ang mga bagong character.",
+          "Isinusulat ng \"Ipakita ang pangalan sa tile\" ang pangalan ng effect sa ilalim ng tile nito. Puwede ring i-on o i-off ng bawat Lumulutang na tile ang sarili nitong pangalan.",
+          "May pamalit na icon na ngayon ang mga effect na walang sariling larawan.",
+          "Ipinapakita ng \"Nakatago\" na filter sa listahan ang mga effect na karaniwang itinatago ng laro."
+        ],
+        "changed": [
+          "\"Lumulutang\" na ang tawag sa dating \"Nakahiwalay\".",
+          "Dalawang column na ang window ng mga setting.",
+          "Lumalabas na ang tamang pangalan ng mga skill at effect ng Season 4, at mga 10 MB na mas maliit ang download. Kailangan ang Stellar 2.43.0 o mas bago.",
+          "Awtomatikong kino-convert ang kasalukuyan mong setup at pareho pa rin ang itsura."
+        ],
         "fixed": [
-          "May pangalan na ulit ang mga nakatagong buff gaya ng Physical Immunity at mahahanap na sa Settings. Sa 2.4.1, marami sa mga ito ang lumabas na may iisang pansamantalang pangalang Chinese.",
-          "Kapag nilagyan ng check ang isang nakatagong buff, hindi na rin nasusubaybayan ang lahat ng iba pang nakatagong buff."
+          "Ang mga nakatagong skill na walang sariling pangalan ay may nababasang pangalan na, sa halip na \"Skill\" at isang numero."
         ]
       }
     },
@@ -113,17 +178,30 @@
         "HUD 레이아웃 편집기의 개별 배치 — 체크한 효과마다 자기 타일이 생기며, 원하는 곳으로 끌어다 놓을 수 있습니다."
       ],
       "changelog": {
-        "added": [],
-        "changed": [],
+        "added": [
+          "자동 표시: \"모든 스킬 쿨타임 표시\", \"모든 버프 표시\", \"모든 디버프 표시\"와 각각의 \"숨겨진 항목 표시\". 예전의 \"체크한 것만 / 체크한 것 빼고 모두\" 선택을 대신합니다.",
+          "고른 항목마다 항목 설정: 바에 표시, 플로팅으로 표시, 표시 안 함 중에서 고를 수 있습니다.",
+          "플로팅 항목은 두 가지 형태가 있습니다: 타일, 또는 효과의 아이콘, 이름, 남은 시간을 보여 주는 새 \"바 행\". 바 행의 길이는 레이아웃 편집에서 정합니다.",
+          "플로팅 항목은 최대 50개입니다(이전 30개). 50개를 모두 쓰고 있으면 더 추가하기 전에 경고가 나옵니다.",
+          "프로필: 여러 설정을 저장하고 바꿔 가며 쓸 수 있습니다. 캐릭터마다 자기 프로필을 자동으로 기억하며, 새 캐릭터는 \"기본\"으로 시작합니다.",
+          "\"타일에 이름 표시\"는 타일 아래에 효과 이름을 표시합니다. 플로팅 타일마다 이름을 따로 켜거나 끌 수도 있습니다.",
+          "자체 그림이 없는 효과에 이제 대체 아이콘이 표시됩니다.",
+          "목록의 \"숨김\" 필터로 게임이 평소 숨기는 효과도 볼 수 있습니다."
+        ],
+        "changed": [
+          "\"개별 배치\"의 이름이 \"플로팅\"으로 바뀌었습니다.",
+          "설정 창이 두 열로 바뀌었습니다.",
+          "시즌 4 스킬과 효과가 올바른 이름으로 표시되고, 다운로드 크기가 약 10 MB 줄었습니다. Stellar 2.43.0 이상이 필요합니다.",
+          "기존 설정은 자동으로 변환되며 보이는 모습은 그대로입니다."
+        ],
         "fixed": [
-          "Physical Immunity 같은 숨겨진 버프의 이름이 다시 표시되고 설정에서 검색할 수 있습니다. 2.4.1에서는 상당수가 같은 중국어 임시 이름으로 표시되었습니다.",
-          "숨겨진 버프 하나를 체크해도 다른 숨겨진 버프가 모두 함께 추적되지 않습니다."
+          "자체 이름이 없는 숨겨진 스킬이 \"Skill\"과 번호 대신 읽기 쉬운 이름으로 표시됩니다."
         ]
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarCooldownBarPlugin.git",
-  "commit": "a4bc5d3ef00f0cf809e5b953979b730cf3ae7393",
+  "commit": "0d9919464bd3dbfb1eefbbfd5bf0c7c8ecc4db65",
   "projectPath": ".",
-  "tag": "v2.4.2"
+  "tag": "v2.5.0"
 }
