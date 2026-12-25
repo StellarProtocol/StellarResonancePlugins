@@ -64,26 +64,48 @@ Under **Target HUD**:
 Every other overlay has a **Size** slider and a **Background opacity** slider (how solid its dark
 plate and gold ring are; 0% hides them).
 
-Under **Buffs / Debuffs → Show**, pick which effects appear:
+Under **Buffs / Debuffs**:
 
-- **Applied by me** — your own effects (marked ★).
-- **Applied by others** — effects from other players.
-- **Monster's own / unknown** — the boss's self-buffs and effects whose source can't be told.
-- **Hidden effects** — effects the game normally keeps out of sight.
-- **Hide permanent effects** — leave out effects that never run out.
+- **Show automatically** — **Show all debuffs** and **Show all buffs** list every debuff or buff
+  on your target without picking anything. Under each one, **Show hidden items** also lists the
+  effects the game normally keeps out of sight (it can only be switched on while its **Show all**
+  is on).
+- **Automatic: from** — which of the automatically shown effects appear, by who applied them.
+  These filters apply only to the automatic part; picked effects use their own settings (see
+  below).
+  - **Applied by me** — your own effects (marked ★).
+  - **Applied by others** — effects from other players.
+  - **Monster's own / unknown** — the boss's self-buffs and effects whose source can't be told.
+- **Hide permanent effects** — leave out effects that never run out. Effects picked as
+  **Always show** still appear.
+- **Select effects…** — pick single effects (next section). The line next to it shows how many
+  you have set to **Always** and **Never**.
 
 ## Select effects
 
 ![Select effects window](media/select-effects.png)
 
-Click **Select effects…** to choose exactly which buffs and debuffs appear.
+Click **Select effects…** to choose single buffs and debuffs that follow their own rule.
 
 - **Debuffs** and **Buffs** have their own tab, each with its own search box.
-- Choose **Only the ticked ones** to show just the effects you tick, or **All except ticked** to
-  hide the ones you tick. Each tab keeps its own choice.
-- Recommended effects are marked with a **★**. Ticked effects are listed first, then recommended
+- **Hidden** — turn it on to also list the effects the game normally hides (they are tagged
+  "hidden"). Picked effects are always listed.
+- Tick a row to pick the effect. A picked effect is set to **Always show**, from every source.
+  Untick it to forget it and its settings.
+- Recommended effects are marked with a **★**. Picked effects are listed first, then recommended
   ones, then the rest.
+- A picked row has a chip that shows its setting (**Always**, **Always · Me**, **Never**, …).
+  Click the chip or the gear on any row to open its **Item settings**.
 - **Untick all** clears the current tab after you confirm.
+
+### Item settings
+
+- **Show** — **Always show**: shows this effect on the Target HUD whenever your target has it,
+  even when **Show all** is off or the game hides it. **Never**: never shows it, even when
+  **Show all** is on — use it to hide one effect you don't care about.
+- **From** (who applied it) — for **Always show**, choose which sources count: **Me**,
+  **Others** and **Monster**, in any mix. At least one stays on.
+- **Remove from list** unpicks the effect. **Done** closes the window.
 
 ## Tips
 
@@ -99,5 +121,8 @@ Click **Select effects…** to choose exactly which buffs and debuffs appear.
   move and size them before you have a target.
 - Everything is optional — switch any overlay on or off from its section in the settings.
 - Use the launcher's **"reset all HUD"** to return every overlay to its default position.
+- **Effect names and descriptions** follow the game's language (for example Japanese on the
+  Japanese client).
+- Settings from an older version are converted automatically and look the same as before.
 - Localized in **English, Japanese, Thai, Indonesian, Filipino and Korean** — it follows the
   launcher language.

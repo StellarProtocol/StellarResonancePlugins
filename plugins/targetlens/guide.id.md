@@ -66,28 +66,51 @@ Di **HUD Target**:
 Setiap overlay lainnya punya slider **Ukuran** dan slider **Opasitas latar** (seberapa pekat pelat
 gelap dan cincin emasnya; 0% menyembunyikannya).
 
-Di **Buff / Debuff → Tampilkan**, pilih efek mana yang muncul:
+Di **Buff / Debuff**:
 
-- **Dari saya** — efekmu sendiri (ditandai ★).
-- **Dari orang lain** — efek dari pemain lain.
-- **Milik monster / tak dikenal** — buff milik bos sendiri dan efek yang sumbernya tidak bisa
-  diketahui.
-- **Efek tersembunyi** — efek yang biasanya tidak ditampilkan oleh game.
-- **Sembunyikan efek permanen** — tidak menampilkan efek yang tidak pernah habis.
+- **Tampilkan otomatis** — **Tampilkan semua debuff** dan **Tampilkan semua buff** menampilkan
+  setiap debuff atau buff pada targetmu tanpa perlu memilih apa pun. Di bawah masing-masing,
+  **Tampilkan yang tersembunyi** juga menampilkan efek yang biasanya disembunyikan game (hanya bisa
+  dinyalakan saat "Tampilkan semua"-nya menyala).
+- **Otomatis: dari** — efek otomatis mana yang muncul, berdasarkan siapa yang memberikannya. Filter
+  ini hanya berlaku untuk bagian otomatis; efek yang dipilih memakai pengaturannya sendiri (lihat
+  di bawah).
+  - **Dari saya** — efekmu sendiri (ditandai ★).
+  - **Dari orang lain** — efek dari pemain lain.
+  - **Milik monster / tak dikenal** — buff milik bos sendiri dan efek yang sumbernya tidak bisa
+    diketahui.
+- **Sembunyikan efek permanen** — tidak menampilkan efek yang tidak pernah habis. Efek yang dipilih
+  sebagai **Selalu tampil** tetap muncul.
+- **Pilih efek…** — pilih efek satu per satu (bagian berikutnya). Baris di sebelahnya menunjukkan
+  berapa yang kamu atur ke **Selalu** dan **Tidak pernah**.
 
 ## Pilih efek
 
 ![Select effects window](media/select-effects.png)
 
-Klik **Pilih efek…** untuk memilih persis buff dan debuff mana yang muncul.
+Klik **Pilih efek…** untuk memilih buff dan debuff tertentu yang mengikuti aturannya sendiri.
 
 - **Debuff** dan **Buff** punya tab masing-masing, dan setiap tab punya kotak pencarian sendiri.
-- Pilih **Hanya yang dicentang** untuk menampilkan hanya efek yang kamu centang, atau **Selain
-  yang dicentang** untuk menyembunyikan efek yang kamu centang. Setiap tab menyimpan pilihannya
-  sendiri.
-- Efek yang direkomendasikan ditandai dengan **★**. Efek yang dicentang ditampilkan paling atas,
-  lalu efek yang direkomendasikan, lalu sisanya.
+- **Tersembunyi** — nyalakan untuk ikut menampilkan efek yang biasanya disembunyikan game di daftar
+  (diberi tanda "tersembunyi"). Efek yang dipilih selalu ada di daftar.
+- Centang sebuah baris untuk memilih efeknya. Efek yang dipilih diatur ke **Selalu tampil**, dari
+  semua sumber. Hapus centangnya untuk melupakan efek itu beserta pengaturannya.
+- Efek yang direkomendasikan ditandai dengan **★**. Efek yang dipilih ditampilkan paling atas, lalu
+  efek yang direkomendasikan, lalu sisanya.
+- Baris yang dipilih punya chip yang menunjukkan pengaturannya (**Selalu**, **Selalu · Saya**,
+  **Tidak pernah**, …). Klik chip atau roda gigi di baris mana pun untuk membuka **Pengaturan
+  item**.
 - **Hapus centang** menghapus semua centang di tab saat ini setelah kamu mengonfirmasi.
+
+### Pengaturan item
+
+- **Tampil** — **Selalu tampil**: menampilkan efek ini di HUD Target setiap kali targetmu
+  memilikinya, meskipun "Tampilkan semua" mati atau game menyembunyikannya. **Tidak pernah**: tidak
+  pernah ditampilkan, meskipun "Tampilkan semua" menyala — pakai ini untuk menyembunyikan satu efek
+  yang tidak kamu pedulikan.
+- **Dari** (siapa yang memberikannya) — untuk **Selalu tampil**, pilih sumber mana yang dihitung:
+  **Saya**, **Lain**, dan **Monster**, dalam kombinasi apa pun. Minimal satu tetap aktif.
+- **Hapus dari daftar** membatalkan pilihan efek. **Selesai** menutup jendela.
 
 ## Tips
 
@@ -104,5 +127,7 @@ Klik **Pilih efek…** untuk memilih persis buff dan debuff mana yang muncul.
 - Semuanya opsional — aktifkan atau nonaktifkan overlay mana pun dari bagiannya di pengaturan.
 - Gunakan **"Atur ulang semua HUD"** di launcher untuk mengembalikan semua overlay ke posisi
   bawaannya.
+- **Nama dan deskripsi efek** mengikuti bahasa game (misalnya bahasa Jepang di klien Jepang).
+- Pengaturan dari versi lama dikonversi otomatis dan tampilannya tetap sama.
 - Dilokalkan dalam **Bahasa Inggris, Jepang, Thailand, Indonesia, Filipino, dan Korea** —
   mengikuti bahasa launcher.
