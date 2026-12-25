@@ -71,28 +71,51 @@ Sa ilalim ng **HUD ng Target**:
 Ang bawat iba pang overlay ay may slider na **Laki** at slider na **Opacity ng background** (kung
 gaano kakapal ang madilim na plate at gintong singsing nito; itinatago ito ng 0%).
 
-Sa ilalim ng **Buff / Debuff → Ipakita**, piliin kung aling mga epekto ang lalabas:
+Sa ilalim ng **Buff / Debuff**:
 
-- **Inilagay ko** — ang sarili mong mga epekto (may markang ★).
-- **Inilagay ng iba** — mga epekto mula sa ibang players.
-- **Sa monster / di-kilala** — ang sariling buff ng boss at mga epekto na hindi matukoy ang
-  pinagmulan.
-- **Mga nakatagong epekto** — mga epekto na karaniwang hindi ipinapakita ng laro.
-- **Itago ang permanenteng epekto** — huwag isama ang mga epekto na hindi nauubos.
+- **Awtomatikong ipakita** — inililista ng **Ipakita lahat ng debuff** at **Ipakita lahat ng buff**
+  ang bawat debuff o buff sa target mo nang hindi ka pumipili ng kahit ano. Sa ilalim ng bawat isa,
+  inililista rin ng **Ipakita ang nakatago** ang mga epekto na karaniwang itinatago ng laro
+  (mabubuksan lang ito habang naka-on ang "Ipakita lahat" nito).
+- **Awtomatiko: mula sa** — kung alin sa mga awtomatikong epekto ang lalabas, ayon sa kung sino ang
+  naglagay. Para lang sa awtomatikong bahagi ang mga filter na ito; sariling setting ang sinusunod
+  ng mga napiling epekto (tingnan sa ibaba).
+  - **Inilagay ko** — ang sarili mong mga epekto (may markang ★).
+  - **Inilagay ng iba** — mga epekto mula sa ibang players.
+  - **Sa monster / di-kilala** — ang sariling buff ng boss at mga epekto na hindi matukoy ang
+    pinagmulan.
+- **Itago ang permanenteng epekto** — huwag isama ang mga epekto na hindi nauubos. Lumalabas pa rin
+  ang mga epektong naka-**Laging ipakita**.
+- **Pumili ng epekto…** — pumili ng isa-isang epekto (susunod na bahagi). Ipinapakita ng linya sa
+  tabi nito kung ilan ang naka-**Palagi** at naka-**Hindi kailanman**.
 
 ## Pumili ng epekto
 
 ![Select effects window](media/select-effects.png)
 
-I-click ang **Pumili ng epekto…** para piliin nang eksakto kung aling mga buff at debuff ang
-lalabas.
+I-click ang **Pumili ng epekto…** para pumili ng mga buff at debuff na may sariling patakaran.
 
 - May sariling tab ang **Debuffs** at **Buffs**, at bawat isa ay may sariling search box.
-- Piliin ang **Mga napili lang** para ipakita lang ang mga epektong tinik mo, o **Lahat maliban sa
-  napili** para itago ang mga epektong tinik mo. Sariling pagpipilian ang naaalala ng bawat tab.
+- **Nakatago** — i-on para isama rin sa listahan ang mga epekto na karaniwang itinatago ng laro
+  (may tag na "nakatago"). Laging nasa listahan ang mga napiling epekto.
+- Lagyan ng tsek ang isang row para piliin ang epekto. Naka-**Laging ipakita** ang napiling epekto,
+  mula sa lahat ng pinagmulan. Alisin ang tsek para kalimutan ang epekto at ang mga setting nito.
 - Minamarkahan ng **★** ang mga rekomendadong epekto. Nauuna sa listahan ang mga napiling epekto,
   sunod ang mga rekomendado, tapos ang iba pa.
+- May chip ang napiling row na nagpapakita ng setting nito (**Palagi**, **Palagi · Ako**, **Hindi
+  kailanman**, …). I-click ang chip o ang gear sa kahit anong row para buksan ang **Setting ng
+  item**.
 - Inaalis ng **Alisin lahat** ang lahat ng tsek sa kasalukuyang tab pagkatapos mong kumpirmahin.
+
+### Setting ng item
+
+- **Ipakita** — **Laging ipakita**: ipinapakita ang epektong ito sa HUD ng Target tuwing mayroon
+  nito ang target mo, kahit naka-off ang "Ipakita lahat" o itinatago ito ng laro. **Hindi
+  kailanman**: hindi kailanman ipinapakita, kahit naka-on ang "Ipakita lahat" — gamitin ito para
+  itago ang isang epekto na hindi mo kailangan.
+- **Mula sa** (sino ang naglagay) — para sa **Laging ipakita**, piliin kung aling pinagmulan ang
+  bibilangin: **Ako**, **Iba** at **Halimaw**, sa kahit anong kombinasyon. Laging may isang naka-on.
+- Inaalis ng **Alisin sa listahan** ang pagkakapili ng epekto. Isinasara ng **Tapos** ang window.
 
 ## Mga Tip
 
@@ -110,5 +133,8 @@ lalabas.
 - Opsyonal ang lahat — i-on o i-off ang kahit anong overlay mula sa seksyon nito sa settings.
 - Gamitin ang **"I-reset lahat ng HUD"** ng launcher para ibalik ang bawat overlay sa default nitong
   posisyon.
+- Sinusunod ng **mga pangalan at paliwanag ng epekto** ang wika ng laro (halimbawa, Japanese sa
+  Japanese na client).
+- Awtomatikong kino-convert ang mga setting mula sa lumang bersyon at pareho pa rin ang itsura.
 - Naka-localize sa **English, Japanese, Thai, Indonesian, Filipino, at Korean** — sinusunod nito
   ang wika ng launcher.
