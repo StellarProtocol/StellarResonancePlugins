@@ -2,7 +2,7 @@
   "id": "combatmeter",
   "name": "CombatMeter",
   "description": "Real-time party DPS/HPS meter with role or class colours.",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "dll": "Stellar.CombatMeter.dll",
   "author": "Stellar",
   "tags": [
@@ -50,19 +50,16 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.39.0",
-  "date": "2026-12-03",
+  "minModSystemVersion": "2.42.0",
+  "date": "2026-12-25",
   "changelog": {
     "added": [
-      "Party leaders can mark teammates with the Season 4 head markers: in a dungeon, right-click a player in the meter and pick one of the six symbols at the top of the menu. Click the same symbol again to remove it.",
-      "Each player's head marker now shows right after their name on the meter, for everyone in the party. Turn it off under Settings › Look › Row › Show teammate marks on rows.",
-      "Not the leader? Right-click the party leader in Party view and choose Apply for Leader to ask for the lead.",
-      "The meter now steps aside while the game's ground-marker window is open on top of it, and comes back when you close the window."
+      "On StellarLogs, each healing skill now shows how much of its healing actually restored HP. Open a run and switch the players table to Healing. Runs captured with older versions don't have these per-skill numbers."
     ],
-    "changed": [],
-    "fixed": [
-      "The Mark button on the Leader line opens the ground-marker window again after the Season 4 update."
+    "changed": [
+      "Log uploads, Discord posts and linking your character to the site now work only on the SEA and Japan/Korea servers. On other servers, Settings tells you why, and your runs are still saved in History on this PC."
     ],
+    "fixed": [],
     "removed": []
   },
   "i18n": {
@@ -79,15 +76,12 @@
       ],
       "changelog": {
         "added": [
-          "パーティリーダーがシーズン4の頭上マーカーで味方にマークを付けられるようになりました。ダンジョン内でメーターのプレイヤーを右クリックし、メニュー上部の6つのシンボルから1つを選びます。同じシンボルをもう一度クリックすると外れます。",
-          "各プレイヤーの頭上マーカーが、メーターの名前のすぐ後ろに表示されるようになりました。パーティ全員に見えます。設定 › 外観 › 行 › 「行にチームメイトのマークを表示」でオフにできます。",
-          "リーダーでなくても、パーティ表示でパーティリーダーを右クリックして「リーダーを申請」を選べば、リーダーを申請できます。",
-          "ゲームの地面マーカーウィンドウがメーターの上に開いている間、メーターは邪魔にならないよう退避し、ウィンドウを閉じると元に戻ります。"
+          "StellarLogsで、回復スキルごとに実際にHPを回復した量が分かるようになりました。ランを開き、プレイヤー表を「回復」に切り替えると確認できます。以前のバージョンで記録したランには、スキルごとの数値はありません。"
         ],
-        "changed": [],
-        "fixed": [
-          "シーズン4アップデート以降、リーダー行の「マーク」ボタンで地面マーカーウィンドウが再び開くようになりました。"
-        ]
+        "changed": [
+          "ログのアップロード、Discordへの投稿、サイトとのキャラクター連携は、SEAサーバーと日本・韓国サーバーでのみ利用できるようになりました。その他のサーバーでは設定画面に理由が表示され、ランはこのPCの履歴に引き続き保存されます。"
+        ],
+        "fixed": []
       }
     },
     "th": {
@@ -103,15 +97,12 @@
       ],
       "changelog": {
         "added": [
-          "หัวหน้าปาร์ตี้มาร์กเพื่อนร่วมทีมด้วยเครื่องหมายเหนือหัวของซีซัน 4 ได้แล้ว: ในดันเจียน คลิกขวาที่ผู้เล่นในมิเตอร์แล้วเลือกหนึ่งในหกสัญลักษณ์ที่ด้านบนของเมนู คลิกสัญลักษณ์เดิมอีกครั้งเพื่อเอาออก",
-          "เครื่องหมายเหนือหัวของผู้เล่นแต่ละคนแสดงต่อท้ายชื่อบนมิเตอร์แล้ว ทุกคนในปาร์ตี้มองเห็น ปิดได้ที่ ตั้งค่า › รูปลักษณ์ › แถว › แสดงมาร์กเพื่อนร่วมทีมบนแถว",
-          "ไม่ได้เป็นหัวหน้า? คลิกขวาที่หัวหน้าปาร์ตี้ในมุมมองปาร์ตี้แล้วเลือก สมัครเป็นหัวหน้า เพื่อขอเป็นหัวหน้า",
-          "มิเตอร์จะหลบให้ขณะที่หน้าต่างมาร์กพื้นของเกมเปิดทับอยู่ และกลับมาเมื่อคุณปิดหน้าต่างนั้น"
+          "บน StellarLogs สกิลฮีลแต่ละสกิลจะแสดงแล้วว่าฮีลที่ฟื้น HP ได้จริงมีเท่าไร เปิดรันแล้วสลับตารางผู้เล่นไปที่ฮีล รันที่บันทึกด้วยเวอร์ชันเก่าจะไม่มีตัวเลขแยกตามสกิลนี้"
         ],
-        "changed": [],
-        "fixed": [
-          "ปุ่ม มาร์ก บนบรรทัดหัวหน้าเปิดหน้าต่างมาร์กพื้นได้อีกครั้งหลังอัปเดตซีซัน 4"
-        ]
+        "changed": [
+          "การอัปโหลดล็อก การโพสต์ลง Discord และการเชื่อมตัวละครกับเว็บไซต์ ใช้ได้เฉพาะเซิร์ฟเวอร์ SEA และญี่ปุ่น/เกาหลีเท่านั้น บนเซิร์ฟเวอร์อื่น หน้าตั้งค่าจะบอกเหตุผล และรันของคุณยังคงบันทึกอยู่ในประวัติบนพีซีเครื่องนี้"
+        ],
+        "fixed": []
       }
     },
     "id": {
@@ -127,15 +118,12 @@
       ],
       "changelog": {
         "added": [
-          "Ketua party kini bisa menandai rekan tim dengan penanda kepala Season 4: di dungeon, klik kanan pemain di meter lalu pilih salah satu dari enam simbol di bagian atas menu. Klik simbol yang sama lagi untuk menghapusnya.",
-          "Penanda kepala tiap pemain kini muncul tepat setelah namanya di meter, untuk semua anggota party. Matikan di Pengaturan › Tampilan › Baris › Tampilkan tanda rekan tim di baris.",
-          "Bukan ketua? Klik kanan ketua party di tampilan Party lalu pilih Ajukan Jadi Pemimpin untuk meminta posisi ketua.",
-          "Meter kini menyingkir saat jendela penanda tanah dari game terbuka di atasnya, lalu kembali saat jendela itu ditutup."
+          "Di StellarLogs, setiap skill healing kini menampilkan berapa banyak healing yang benar-benar memulihkan HP. Buka sebuah run lalu ganti tabel pemain ke Healing. Run yang direkam dengan versi lama tidak punya angka per skill ini."
         ],
-        "changed": [],
-        "fixed": [
-          "Tombol Tanda di baris Ketua kembali membuka jendela penanda tanah setelah pembaruan Season 4."
-        ]
+        "changed": [
+          "Unggahan log, postingan Discord, dan penautan karakter ke situs kini hanya berfungsi di server SEA dan Jepang/Korea. Di server lain, Pengaturan menjelaskan alasannya, dan run kamu tetap tersimpan di Riwayat di PC ini."
+        ],
+        "fixed": []
       }
     },
     "fil": {
@@ -151,15 +139,12 @@
       ],
       "changelog": {
         "added": [
-          "Puwede nang markahan ng party leader ang mga kakampi gamit ang mga marka sa ulo ng Season 4: sa dungeon, i-right-click ang isang player sa meter at pumili ng isa sa anim na simbolo sa itaas ng menu. I-click ulit ang parehong simbolo para tanggalin ito.",
-          "Lumalabas na ang marka sa ulo ng bawat player kasunod ng pangalan nila sa meter, at nakikita ito ng lahat sa party. I-off ito sa Mga Setting › Itsura › Hilera › Ipakita ang marka ng kakampi sa mga hilera.",
-          "Hindi ka leader? I-right-click ang party leader sa Party view at piliin ang Mag-apply bilang Leader para hilingin ang pagiging leader.",
-          "Umiiwas na ang meter habang nakabukas sa ibabaw nito ang ground marker window ng laro, at bumabalik ito kapag isinara mo ang window."
+          "Sa StellarLogs, ipinapakita na ng bawat healing skill kung gaano karaming healing ang talagang nagbalik ng HP. Buksan ang isang run at ilipat ang talaan ng mga player sa Healing. Walang ganitong numero bawat skill ang mga run na na-record sa mas lumang bersyon."
         ],
-        "changed": [],
-        "fixed": [
-          "Nabubuksan na ulit ng Marka na button sa Leader na linya ang ground marker window matapos ang Season 4 update."
-        ]
+        "changed": [
+          "Gumagana na lang sa mga server ng SEA at Japan/Korea ang pag-upload ng log, pag-post sa Discord at pag-link ng character sa site. Sa ibang server, ipinapaliwanag ng Mga Setting ang dahilan, at naka-save pa rin ang mga run mo sa Kasaysayan sa PC na ito."
+        ],
+        "fixed": []
       }
     },
     "ko": {
@@ -175,20 +160,17 @@
       ],
       "changelog": {
         "added": [
-          "파티장이 시즌 4 머리 위 표식으로 팀원을 표시할 수 있습니다: 던전에서 미터의 플레이어를 우클릭하고 메뉴 맨 위의 기호 여섯 개 중 하나를 고르세요. 같은 기호를 다시 누르면 해제됩니다.",
-          "각 플레이어의 머리 위 표식이 미터에서 이름 바로 뒤에 표시되며, 파티원 모두에게 보입니다. 설정 › 모양 › 행 › 행에 팀원 표식 표시에서 끌 수 있습니다.",
-          "파티장이 아닌가요? 파티 보기에서 파티장을 우클릭하고 파티장 신청을 선택하면 파티장을 요청할 수 있습니다.",
-          "게임의 바닥 표식 창이 미터 위에 열려 있는 동안 미터가 비켜 주고, 창을 닫으면 다시 돌아옵니다."
+          "StellarLogs에서 치유 스킬마다 실제로 HP를 회복시킨 치유량을 볼 수 있습니다. 기록을 열고 플레이어 표를 치유로 바꾸면 됩니다. 이전 버전으로 기록한 공략에는 스킬별 수치가 없습니다."
         ],
-        "changed": [],
-        "fixed": [
-          "시즌 4 업데이트 이후 파티장 줄의 표식 버튼이 다시 바닥 표식 창을 엽니다."
-        ]
+        "changed": [
+          "로그 업로드, Discord 게시, 사이트 캐릭터 연결은 이제 SEA 서버와 일본/한국 서버에서만 사용할 수 있습니다. 다른 서버에서는 설정에 이유가 표시되며, 공략은 이 PC의 기록에 계속 저장됩니다."
+        ],
+        "fixed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarCombatMeterPlugin.git",
-  "commit": "b8a63b04136397212363249e6497e7ba4018b4d6",
+  "commit": "0ad610826a757c6d18db5b387037e80249dbf433",
   "projectPath": ".",
-  "tag": "v3.1.0"
+  "tag": "v3.2.0"
 }

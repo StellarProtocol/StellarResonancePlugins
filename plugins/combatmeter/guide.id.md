@@ -148,6 +148,8 @@ seluruh run, dari saat kamu masuk dungeon sampai bos dikalahkan.
 - **Riwayat Pertempuran** menyimpan run yang diarsipkan meski game dijalankan ulang. Mengunggah
   ulang run yang diarsipkan akan mereproduksi unggahan aslinya persis — ringkasan, detail
   pertempuran lengkap, dan jejak pergerakan — bahkan jika data di sisi server hilang.
+- Unggahan hanya berfungsi di server SEA dan Jepang/Korea. Di server lain, Pengaturan menampilkan
+  pemberitahuan dan run kamu tetap ada di Riwayat di PC ini.
 
 ## Tips
 
