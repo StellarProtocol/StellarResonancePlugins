@@ -140,6 +140,8 @@ whole run, from the moment you walked into the dungeon to the kill.
 - **Combat History** keeps your archived runs across relaunches. Re-uploading an archived run
   reproduces the exact original upload — summary, full combat detail, and the movement track —
   even if the server-side data was lost.
+- Uploads work only on the SEA and Japan/Korea servers. On other servers, Settings shows a notice
+  and your runs stay in Combat History on this PC.
 
 ## Tips
 

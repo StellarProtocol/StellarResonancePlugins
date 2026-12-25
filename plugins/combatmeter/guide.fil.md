@@ -156,6 +156,8 @@ pagpatay.
   mag-relaunch. Ang muling pag-upload ng na-archive na run ay muling gagawa mismo ng orihinal na
   upload — buod, buong detalye ng labanan, at ang movement track — kahit nawala na ang data sa
   server.
+- Sa mga server ng SEA at Japan/Korea lang gumagana ang pag-upload. Sa ibang server, may paunawa sa
+  Mga Setting at mananatili ang mga run mo sa Kasaysayan sa PC na ito.
 
 ## Mga tip
 
