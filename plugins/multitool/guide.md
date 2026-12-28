@@ -2,7 +2,7 @@
 
 A handful of small quality-of-life tools in one window: mute other players' instruments, auto-accept
 invites from the people you choose, unlock every language this game client ships, show NPC dialog
-instantly, hide other players' effects for smoother fights, turn on a screensaver while you're away, and tidy up a few of the game's own screens.
+instantly, hide other players' effects for smoother fights, turn on a screensaver while you're away, and tidy up a few of the game's own screens. The Dungeon tool also gets you through dungeons faster.
 
 ![The MultiTool hub](media/hub.png)
 
@@ -118,6 +118,24 @@ Small fixes for the game's own screens. Each one has its own switch, and both ar
   unchanged. This applies the next time you open the Wardrobe.
 
 ![Wardrobe with merged tabs](media/wardrobe-merge.png)
+
+## Dungeon
+
+Get through dungeons faster. Each feature has its own switch and is **Off** by default.
+
+![Dungeon](media/dungeon.png)
+
+- **Show Leave button immediately**: the result screen's button reads Leave right away instead of waiting
+  for the vote. In Tag at Starland it skips the team results and goes straight to your own.
+- **Auto leave dungeon**: leaves for you after the time you set with **Leave after** (0–10 seconds, 0 = instantly).
+  It only works while **Show Leave button immediately** is on.
+- **Skip start countdown screen**: hides the full-screen countdown and shows a small one on your HUD.
+- **Skip cutscenes**: boss intros, boss deaths and story cutscenes don't play. The victory pose stays.
+- **Show cutscene countdown on HUD**: shows how long other players are still watching the cutscene you skipped.
+
+The leave options don't change the screens shown after a defeat, or in Tower Defend, World Boss and Trial Road.
+
+Contributed by **EGYN**.
 
 ## Notes
 

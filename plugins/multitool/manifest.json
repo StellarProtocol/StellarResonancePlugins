@@ -1,8 +1,8 @@
 {
   "id": "multitool",
   "name": "MultiTool",
-  "description": "Small quality-of-life tools: mute other players' instruments, auto-accept invites from chosen players, unlock every language, instant NPC dialog, smoother fights by hiding other players' effects, a screensaver for when you're away, and tweaks for the game's own screens: auto-close the monthly card reward popup and a two-column Wardrobe.",
-  "version": "1.4.0",
+  "description": "Small quality-of-life tools: mute other players' instruments, auto-accept invites from chosen players, unlock every language, instant NPC dialog, smoother fights by hiding other players' effects, a screensaver for when you're away, and tweaks for the game's own screens: auto-close the monthly card reward popup and a two-column Wardrobe. Plus a Dungeon tool: leave the result screen right away and skip the start countdown and cutscenes.",
+  "version": "1.5.0",
   "dll": "Stellar.MultiTool.dll",
   "author": "Stellar",
   "tags": [
@@ -56,24 +56,32 @@
       "type": "image",
       "file": "media/wardrobe-merge.png",
       "caption": "Wardrobe with clothes and accessories side by side in one tab."
+    },
+    {
+      "type": "image",
+      "file": "media/dungeon.png",
+      "caption": "Dungeon: leave the result screen sooner, and skip the start countdown and cutscenes."
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.28.0",
-  "date": "2026-12-02",
+  "minModSystemVersion": "2.33.0",
+  "date": "2026-12-28",
   "changelog": {
     "added": [
-      "MultiTool now comes in English, 日本語, 한국어, ไทย, Bahasa Indonesia and Filipino. It follows the language chosen in Stellar's settings and switches right away."
+      "New Dungeon tool for getting through dungeons faster (thanks to EGYN!). Every feature has its own switch and starts off.",
+      "Result screen: the Leave button is there right away, and you can leave automatically after 0–10 seconds. Works in Tag at Starland too.",
+      "Start countdown: skip the full-screen countdown and see a small one on your HUD instead.",
+      "Cutscenes: skip boss and story cutscenes, with an optional countdown showing how long others are still watching."
     ],
     "changed": [
-      "The Auto-Accept Invites card in the hub now shows how many players are on your list, next to its title."
+      "Requires framework 2.33.0 or newer."
     ],
     "fixed": [],
     "removed": []
   },
   "i18n": {
     "ja": {
-      "description": "ちょっと便利な小さなツール集：他のプレイヤーの楽器をミュート、選んだ相手からの招待を自動承認、すべての言語を解放、NPCの会話をすぐに表示、他のプレイヤーのエフェクトを隠して戦闘を軽く、離席中のスクリーンセーバー、そしてゲーム画面の調整（マンスリーカード報酬ポップアップの自動クローズ、2列表示のワードローブ）。",
+      "description": "ちょっと便利な小さなツール集：他のプレイヤーの楽器をミュート、選んだ相手からの招待を自動承認、すべての言語を解放、NPCの会話をすぐに表示、他のプレイヤーのエフェクトを隠して戦闘を軽く、離席中のスクリーンセーバー、そしてゲーム画面の調整（マンスリーカード報酬ポップアップの自動クローズ、2列表示のワードローブ）。さらに、リザルト画面からすぐに退出し、開始カウントダウンやカットシーンをスキップできるダンジョンツールも。",
       "captions": [
         "すべてのツールを1つのハブに。各カードに今の状態が表示されます。",
         "楽器ミュート：選んだ演奏者だけ、またはリスト以外の全員をミュート。",
@@ -83,21 +91,25 @@
         "パフォーマンス：他のプレイヤーのエフェクトを隠し、パーティーリストを軽くしてレイドをなめらかに。",
         "省電力：ゲームのスクリーンセーバーを、ハブまたはホットキーから。",
         "ゲームUI調整：ゲーム本来の画面をちょっと直す機能。それぞれにスイッチがあります。",
-        "服とアクセサリーを1つのタブに並べて表示したクローゼット。"
+        "服とアクセサリーを1つのタブに並べて表示したクローゼット。",
+        "ダンジョン：リザルト画面から早く退出し、開始カウントダウンとカットシーンをスキップ。"
       ],
       "changelog": {
         "added": [
-          "MultiTool が English、日本語、한국어、ไทย、Bahasa Indonesia、Filipino に対応しました。Stellar の設定で選んだ言語で表示され、切り替えるとすぐに反映されます。"
+          "ダンジョンを早く進められる新しい「ダンジョン」ツールを追加しました（EGYN さんに感謝！）。機能ごとにスイッチがあり、最初はすべてオフです。",
+          "リザルト画面：退出ボタンがすぐに表示され、0～10秒後の自動退出も選べます。Starland の Tag でも使えます。",
+          "開始カウントダウン：全画面のカウントダウンをスキップし、代わりにHUDに小さく表示します。",
+          "カットシーン：ボスやストーリーのカットシーンをスキップします。他のプレイヤーがあと何秒見ているかも表示できます。"
         ],
         "changed": [
-          "ハブの招待の自動承認カードで、リストにいるプレイヤーの人数がタイトルの横に表示されるようになりました。"
+          "フレームワーク 2.33.0 以降が必要です。"
         ],
         "fixed": [],
         "removed": []
       }
     },
     "th": {
-      "description": "เครื่องมือเล็ก ๆ ที่ช่วยให้เล่นสะดวกขึ้น: ปิดเสียงเครื่องดนตรีของผู้เล่นคนอื่น ตอบรับคำเชิญอัตโนมัติจากผู้เล่นที่เลือก ปลดล็อกทุกภาษา แสดงบทสนทนา NPC ทันที ต่อสู้ลื่นขึ้นด้วยการซ่อนเอฟเฟกต์ของผู้เล่นคนอื่น สกรีนเซฟเวอร์ตอนที่คุณไม่อยู่หน้าจอ และการปรับหน้าจอของเกมเอง: ปิดป๊อปอัปรางวัลบัตรรายเดือนอัตโนมัติ และตู้เสื้อผ้าแบบสองคอลัมน์",
+      "description": "เครื่องมือเล็ก ๆ ที่ช่วยให้เล่นสะดวกขึ้น: ปิดเสียงเครื่องดนตรีของผู้เล่นคนอื่น ตอบรับคำเชิญอัตโนมัติจากผู้เล่นที่เลือก ปลดล็อกทุกภาษา แสดงบทสนทนา NPC ทันที ต่อสู้ลื่นขึ้นด้วยการซ่อนเอฟเฟกต์ของผู้เล่นคนอื่น สกรีนเซฟเวอร์ตอนที่คุณไม่อยู่หน้าจอ และการปรับหน้าจอของเกมเอง: ปิดป๊อปอัปรางวัลบัตรรายเดือนอัตโนมัติ และตู้เสื้อผ้าแบบสองคอลัมน์ และเครื่องมือดันเจี้ยนที่ให้ออกจากหน้าจอสรุปผลได้ทันที พร้อมข้ามการนับถอยหลังเริ่มและคัตซีน",
       "captions": [
         "ทุกเครื่องมือในฮับเดียว การ์ดแต่ละใบแสดงว่ากำลังทำอะไรอยู่ตอนนี้",
         "ปิดเสียงเครื่องดนตรี: ปิดเสียงผู้เล่นที่เลือก หรือทุกคนยกเว้นคนในรายชื่อ",
@@ -107,21 +119,25 @@
         "ประสิทธิภาพ: ซ่อนเอฟเฟกต์ของผู้เล่นอื่นและลดภาระรายชื่อปาร์ตี้ เพื่อให้เรดลื่นขึ้น",
         "ประหยัดพลังงาน: สกรีนเซฟเวอร์ของเกม เปิดได้จากฮับหรือปุ่มลัด",
         "ปรับแต่ง UI เกม: แก้จุดเล็ก ๆ บนหน้าจอของเกมเอง แต่ละอย่างมีสวิตช์ของตัวเอง",
-        "ตู้เสื้อผ้าที่แสดงชุดและเครื่องประดับเคียงข้างกันในแท็บเดียว"
+        "ตู้เสื้อผ้าที่แสดงชุดและเครื่องประดับเคียงข้างกันในแท็บเดียว",
+        "ดันเจี้ยน: ออกจากหน้าจอสรุปผลได้เร็วขึ้น และข้ามการนับถอยหลังเริ่มกับคัตซีน"
       ],
       "changelog": {
         "added": [
-          "MultiTool รองรับภาษา English, 日本語, 한국어, ไทย, Bahasa Indonesia และ Filipino แล้ว โดยจะใช้ภาษาที่เลือกไว้ในการตั้งค่าของ Stellar และเปลี่ยนให้ทันทีเมื่อสลับภาษา"
+          "เครื่องมือดันเจี้ยนใหม่ ช่วยให้ผ่านดันเจี้ยนได้เร็วขึ้น (ขอบคุณ EGYN!) ทุกฟีเจอร์มีสวิตช์ของตัวเองและปิดไว้ตั้งแต่เริ่มต้น",
+          "หน้าจอสรุปผล: ปุ่มออกขึ้นทันที และตั้งให้ออกอัตโนมัติหลัง 0–10 วินาทีได้ ใช้กับโหมด Tag ใน Starland ได้ด้วย",
+          "นับถอยหลังเริ่ม: ข้ามการนับถอยหลังแบบเต็มจอ แล้วแสดงตัวเล็ก ๆ บน HUD แทน",
+          "คัตซีน: ข้ามคัตซีนบอสและเนื้อเรื่อง และเลือกแสดงได้ว่าผู้เล่นคนอื่นยังดูอยู่อีกนานเท่าไร"
         ],
         "changed": [
-          "การ์ดตอบรับคำเชิญอัตโนมัติในฮับ ตอนนี้แสดงจำนวนผู้เล่นในรายชื่อของคุณไว้ข้างชื่อการ์ด"
+          "ต้องใช้เฟรมเวิร์ก 2.33.0 ขึ้นไป"
         ],
         "fixed": [],
         "removed": []
       }
     },
     "id": {
-      "description": "Alat-alat kecil yang bikin main lebih nyaman: bisukan instrumen pemain lain, terima undangan otomatis dari pemain pilihan, buka semua bahasa, dialog NPC seketika, pertarungan lebih mulus dengan menyembunyikan efek pemain lain, screensaver saat kamu AFK, serta penyesuaian untuk layar bawaan game: popup hadiah kartu bulanan tertutup otomatis dan Wardrobe dua kolom.",
+      "description": "Alat-alat kecil yang bikin main lebih nyaman: bisukan instrumen pemain lain, terima undangan otomatis dari pemain pilihan, buka semua bahasa, dialog NPC seketika, pertarungan lebih mulus dengan menyembunyikan efek pemain lain, screensaver saat kamu AFK, serta penyesuaian untuk layar bawaan game: popup hadiah kartu bulanan tertutup otomatis dan Wardrobe dua kolom. Ditambah alat Dungeon: langsung keluar dari layar hasil serta lewati hitung mundur mulai dan cutscene.",
       "captions": [
         "Semua alat dalam satu hub, tiap kartu menunjukkan apa yang sedang dilakukannya.",
         "Bisukan Instrumen: bisukan pemain pilihan, atau semua orang kecuali daftarmu.",
@@ -131,21 +147,25 @@
         "Performa: sembunyikan efek pemain lain dan ringankan daftar party agar raid lebih mulus.",
         "Hemat Daya: screensaver game, dari hub atau hotkey-mu.",
         "Penyesuaian UI Game: perbaikan kecil untuk layar bawaan game, masing-masing dengan sakelarnya sendiri.",
-        "Lemari pakaian dengan pakaian dan aksesori berdampingan dalam satu tab."
+        "Lemari pakaian dengan pakaian dan aksesori berdampingan dalam satu tab.",
+        "Dungeon: keluar lebih cepat dari layar hasil, serta lewati hitung mundur mulai dan cutscene."
       ],
       "changelog": {
         "added": [
-          "MultiTool kini tersedia dalam English, 日本語, 한국어, ไทย, Bahasa Indonesia dan Filipino. Bahasanya mengikuti pilihan di pengaturan Stellar dan langsung berganti saat kamu mengubahnya."
+          "Alat Dungeon baru untuk menyelesaikan dungeon lebih cepat (terima kasih kepada EGYN!). Tiap fitur punya sakelar sendiri dan awalnya mati.",
+          "Layar hasil: tombol Keluar langsung muncul, dan kamu bisa keluar otomatis setelah 0–10 detik. Berfungsi juga di mode Tag di Starland.",
+          "Hitung mundur mulai: lewati hitung mundur layar penuh dan lihat versi kecilnya di HUD.",
+          "Cutscene: lewati cutscene bos dan cerita, dengan pilihan hitung mundur yang menunjukkan berapa lama pemain lain masih menonton."
         ],
         "changed": [
-          "Kartu Terima Undangan Otomatis di hub kini menampilkan jumlah pemain di daftarmu, di samping judulnya."
+          "Membutuhkan framework 2.33.0 atau lebih baru."
         ],
         "fixed": [],
         "removed": []
       }
     },
     "fil": {
-      "description": "Maliliit na tool para gumaan ang laro: i-mute ang mga instrumento ng ibang player, awtomatikong tanggapin ang imbitasyon mula sa mga piniling player, i-unlock ang lahat ng wika, agarang usapan ng NPC, mas maayos na laban sa pagtatago ng effects ng ibang player, screensaver habang wala ka, at mga tweak para sa sariling mga screen ng laro: awtomatikong pagsara ng reward popup ng monthly card at Wardrobe na dalawang column.",
+      "description": "Maliliit na tool para gumaan ang laro: i-mute ang mga instrumento ng ibang player, awtomatikong tanggapin ang imbitasyon mula sa mga piniling player, i-unlock ang lahat ng wika, agarang usapan ng NPC, mas maayos na laban sa pagtatago ng effects ng ibang player, screensaver habang wala ka, at mga tweak para sa sariling mga screen ng laro: awtomatikong pagsara ng reward popup ng monthly card at Wardrobe na dalawang column. May Dungeon tool din: umalis agad sa result screen at laktawan ang start countdown at mga cutscene.",
       "captions": [
         "Lahat ng tool sa iisang hub, ipinapakita ng bawat card kung ano ang ginagawa nito ngayon.",
         "I-mute ang Instrumento: patahimikin ang mga piniling tumutugtog, o lahat maliban sa listahan mo.",
@@ -155,21 +175,25 @@
         "Pagganap: itago ang effects ng ibang player at pagaanin ang party list para mas maayos ang raid.",
         "Pagtitipid ng Power: ang screensaver ng laro, mula sa hub o sa hotkey mo.",
         "Mga Ayos sa UI ng Laro: maliliit na ayos para sa sariling mga screen ng laro, bawat isa may sariling switch.",
-        "Wardrobe na magkatabi ang damit at accessories sa iisang tab."
+        "Wardrobe na magkatabi ang damit at accessories sa iisang tab.",
+        "Dungeon: mas mabilis na pag-alis sa result screen, at laktawan ang start countdown at mga cutscene."
       ],
       "changelog": {
         "added": [
-          "Available na ang MultiTool sa English, 日本語, 한국어, ไทย, Bahasa Indonesia at Filipino. Sinusunod nito ang wikang pinili sa settings ng Stellar at agad itong nagpapalit."
+          "Bagong Dungeon tool para mas mabilis matapos ang mga dungeon (salamat kay EGYN!). May sariling switch ang bawat feature at sarado ang mga ito sa simula.",
+          "Result screen: lumalabas agad ang Leave button, at puwede ring awtomatikong umalis pagkalipas ng 0–10 segundo. Gumagana rin sa Tag sa Starland.",
+          "Countdown sa simula: laktawan ang full-screen countdown at makita na lang ang maliit na bersyon sa HUD mo.",
+          "Mga cutscene: laktawan ang mga cutscene ng boss at kuwento, at puwedeng ipakita kung gaano katagal pa itong pinapanood ng iba."
         ],
         "changed": [
-          "Ipinapakita na ng card na Auto-Tanggap ng Imbitasyon sa hub kung ilang player ang nasa listahan mo, katabi ng pamagat nito."
+          "Kailangan ang framework 2.33.0 o mas bago."
         ],
         "fixed": [],
         "removed": []
       }
     },
     "ko": {
-      "description": "작고 편리한 도구 모음: 다른 플레이어의 악기 음소거, 고른 플레이어의 초대 자동 수락, 모든 언어 잠금 해제, NPC 대화 즉시 표시, 다른 플레이어의 이펙트를 숨겨 더 부드러운 전투, 자리를 비울 때 화면 보호기, 그리고 게임 자체 화면 조정: 월정액 카드 보상 팝업 자동 닫기와 2열 옷장.",
+      "description": "작고 편리한 도구 모음: 다른 플레이어의 악기 음소거, 고른 플레이어의 초대 자동 수락, 모든 언어 잠금 해제, NPC 대화 즉시 표시, 다른 플레이어의 이펙트를 숨겨 더 부드러운 전투, 자리를 비울 때 화면 보호기, 그리고 게임 자체 화면 조정: 월정액 카드 보상 팝업 자동 닫기와 2열 옷장. 여기에 결과 화면에서 바로 나가고 시작 카운트다운과 컷신을 건너뛰는 던전 도구까지.",
       "captions": [
         "모든 도구를 허브 하나에. 각 카드에 지금 작동 상태가 표시됩니다.",
         "악기 음소거: 고른 연주자만, 또는 목록을 뺀 모두를 음소거.",
@@ -179,14 +203,18 @@
         "성능: 다른 플레이어의 효과를 숨기고 파티 목록을 가볍게 해 레이드를 더 부드럽게.",
         "절전: 게임의 화면 보호기를 허브나 단축키로.",
         "게임 UI 조정: 게임 자체 화면을 조금씩 고치는 기능. 각각 스위치가 따로 있습니다.",
-        "옷과 액세서리를 한 탭에 나란히 보여 주는 옷장."
+        "옷과 액세서리를 한 탭에 나란히 보여 주는 옷장.",
+        "던전: 결과 화면에서 더 빨리 나가고, 시작 카운트다운과 컷신을 건너뜁니다."
       ],
       "changelog": {
         "added": [
-          "MultiTool을 English, 日本語, 한국어, ไทย, Bahasa Indonesia, Filipino로 사용할 수 있습니다. Stellar 설정에서 고른 언어를 따르며, 바꾸면 바로 적용됩니다."
+          "던전을 더 빨리 진행할 수 있는 새 던전 도구를 추가했습니다(EGYN 님, 감사합니다!). 기능마다 스위치가 있으며 처음에는 모두 꺼져 있습니다.",
+          "결과 화면: 나가기 버튼이 바로 표시되고, 0~10초 뒤 자동으로 나갈 수도 있습니다. Starland의 Tag에서도 작동합니다.",
+          "시작 카운트다운: 전체 화면 카운트다운을 건너뛰고 대신 HUD에 작게 표시합니다.",
+          "컷신: 보스와 스토리 컷신을 건너뜁니다. 다른 플레이어가 얼마나 더 보고 있는지 카운트다운으로 표시할 수도 있습니다."
         ],
         "changed": [
-          "허브의 초대 자동 수락 카드 제목 옆에 목록에 있는 플레이어 수가 표시됩니다."
+          "프레임워크 2.33.0 이상이 필요합니다."
         ],
         "fixed": [],
         "removed": []
@@ -194,7 +222,7 @@
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarMultiToolPlugin.git",
-  "commit": "eaec5ebb8458019678988d23d84970d4da06246d",
+  "commit": "f5f85dfb345ebb71240973299e0244de3d7e47d1",
   "projectPath": ".",
-  "tag": "v1.4.0"
+  "tag": "v1.5.0"
 }

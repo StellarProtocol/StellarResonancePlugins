@@ -2,7 +2,7 @@
 
 Ilang maliliit na tool para gumaan ang laro, sa iisang window: i-mute ang mga instrumento ng ibang player,
 awtomatikong tanggapin ang mga imbitasyon mula sa mga taong pinili mo, i-unlock ang lahat ng wikang kasama sa game
-client na ito, agad na ipakita ang usapan ng NPC, mas maayos na laban, screensaver para sa oras na wala ka, at pag-aayos sa ilang sariling screen ng laro.
+client na ito, agad na ipakita ang usapan ng NPC, mas maayos na laban, screensaver para sa oras na wala ka, at pag-aayos sa ilang sariling screen ng laro. Tinutulungan ka rin ng Dungeon tool na mas mabilis matapos ang mga dungeon.
 
 ![MultiTool hub](media/hub.png)
 
@@ -118,6 +118,24 @@ Maliliit na ayos para sa sariling mga screen ng laro. May sariling switch ang ba
   sa susunod na pagbukas mo ng Wardrobe.
 
 ![Wardrobe na pinagsama ang mga tab](media/wardrobe-merge.png)
+
+## Dungeon
+
+Mas mabilis na tapusin ang mga dungeon. May sariling switch ang bawat feature, at **Sarado** ang mga ito sa simula.
+
+![Dungeon](media/dungeon.png)
+
+- **Ipakita agad ang Leave button**: agad na nagiging Leave ang button ng result screen, hindi na hinihintay ang
+  botohan. Sa Tag sa Starland, nilalaktawan ang resulta ng team at diretso sa sarili mong resulta.
+- **Awtomatikong umalis sa dungeon**: umaalis para sa iyo pagkalipas ng oras na itinakda mo sa **Umalis pagkalipas ng**
+  (0–10 segundo, 0 = agad). Gumagana lang ito habang bukas ang **Ipakita agad ang Leave button**.
+- **Laktawan ang start countdown screen**: itinatago ang full-screen countdown at nagpapakita ng maliit sa HUD mo.
+- **Laktawan ang mga cutscene**: hindi na ipe-play ang boss intro, pagkamatay ng boss at mga story cutscene. Nananatili ang victory pose.
+- **Ipakita ang cutscene countdown sa HUD**: ipinapakita kung gaano katagal pang pinapanood ng iba ang cutscene na nilaktawan mo.
+
+Hindi binabago ng mga opsyon sa pag-alis ang screen kapag natalo, o ang result screen ng Tower Defend, World Boss at Trial Road.
+
+Kontribusyon ni **EGYN**.
 
 ## Mga tala
 
