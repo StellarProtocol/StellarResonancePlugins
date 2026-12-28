@@ -2,7 +2,7 @@
   "id": "entityinspector",
   "name": "EntityInspector",
   "description": "Inspect any player: stats, gear, skills and outfits with their dyes. Adds an 'Inspect' item to CombatMeter rows and an Inspect button to the profile card.",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "dll": "Stellar.EntityInspector.dll",
   "author": "Stellar",
   "tags": [
@@ -32,13 +32,18 @@
     }
   ],
   "guide": "guide.md",
-  "minModSystemVersion": "2.32.0",
-  "date": "2026-11-22",
+  "minModSystemVersion": "2.44.0",
+  "date": "2026-12-28",
   "changelog": {
     "added": [
-      "Wardrobe tab: a new Copy outfit code button copies the player's whole outfit (or your own) as a share code. Paste it into the game's Fashion share box to try the outfit on."
+      "Wardrobe tab: a new Appearance section with a Copy character code button. It copies the player's face and appearance (or your own) as a character code you can paste into the game's character editor. Works for nearby and far-away players.",
+      "Party tab: each member now shows their class icon and name. Offline members' icons are faded."
     ],
-    "changed": [],
+    "changed": [
+      "Copy outfit code now leaves out pieces the player has hidden and keeps their show/hide settings, so the pasted outfit looks just like what you see on them.",
+      "The Inspect item in CombatMeter's right-click menu now has its own icon and shows in your language.",
+      "Requires framework 2.44.0 or newer. Update the framework in the launcher to get this version."
+    ],
     "fixed": [],
     "removed": []
   },
@@ -54,9 +59,14 @@
       ],
       "changelog": {
         "added": [
-          "ワードローブタブに「衣装コードをコピー」ボタンを追加しました。プレイヤーの衣装全体（自分の衣装も可）を共有コードとしてコピーできます。ゲームの衣装の共有コード欄に貼り付けると試着できます。"
+          "ワードローブタブに「外見」セクションと「キャラコードをコピー」ボタンを追加しました。プレイヤー（自分も可）の顔と外見をキャラコードとしてコピーし、ゲームのキャラクリエイトに貼り付けられます。近くのプレイヤーにも遠くのプレイヤーにも使えます。",
+          "パーティタブで各メンバーのクラス（アイコンと名前）を表示するようになりました。オフラインのメンバーのアイコンは薄く表示されます。"
         ],
-        "changed": [],
+        "changed": [
+          "「衣装コードをコピー」は、プレイヤーが非表示にしている衣装を含めず、表示/非表示の設定もそのまま保つようになりました。貼り付けた衣装が見たままの姿になります。",
+          "CombatMeterの右クリックメニューのInspect項目に専用アイコンが付き、お使いの言語で表示されるようになりました。",
+          "フレームワーク 2.44.0 以降が必要です。このバージョンを使うには、ランチャーでフレームワークを更新してください。"
+        ],
         "fixed": [],
         "removed": []
       }
@@ -72,9 +82,14 @@
       ],
       "changelog": {
         "added": [
-          "แท็บตู้เสื้อผ้า: ปุ่มใหม่ \"คัดลอกรหัสชุด\" คัดลอกทั้งชุดของผู้เล่น (หรือของคุณเอง) เป็นรหัสแชร์ วางในช่องแชร์ชุดของเกมเพื่อลองสวมชุดนั้น"
+          "แท็บตู้เสื้อผ้า: เพิ่มส่วน \"รูปลักษณ์\" พร้อมปุ่ม \"คัดลอกรหัสตัวละคร\" คัดลอกใบหน้าและรูปลักษณ์ของผู้เล่น (หรือของคุณเอง) เป็นรหัสตัวละคร นำไปวางในหน้าปรับแต่งตัวละครของเกมได้ ใช้ได้ทั้งกับผู้เล่นที่อยู่ใกล้และอยู่ไกล",
+          "แท็บปาร์ตี้: สมาชิกแต่ละคนแสดงคลาส (ไอคอนและชื่อ) แล้ว ไอคอนของสมาชิกที่ออฟไลน์จะแสดงแบบจางลง"
         ],
-        "changed": [],
+        "changed": [
+          "\"คัดลอกรหัสชุด\" จะไม่รวมชิ้นที่ผู้เล่นซ่อนไว้ และคงการตั้งค่าแสดง/ซ่อนไว้ตามเดิม ชุดที่วางจึงดูเหมือนที่คุณเห็นบนตัวผู้เล่นจริง ๆ",
+          "รายการ Inspect ในเมนูคลิกขวาของ CombatMeter มีไอคอนของตัวเองแล้ว และแสดงเป็นภาษาของคุณ",
+          "ต้องใช้เฟรมเวิร์ก 2.44.0 ขึ้นไป อัปเดตเฟรมเวิร์กใน launcher เพื่อรับเวอร์ชันนี้"
+        ],
         "fixed": [],
         "removed": []
       }
@@ -90,9 +105,14 @@
       ],
       "changelog": {
         "added": [
-          "Tab Lemari: tombol baru Salin kode pakaian menyalin seluruh pakaian pemain (atau milikmu sendiri) sebagai kode bagikan. Tempel di kotak bagikan Fashion di game untuk mencoba pakaian itu."
+          "Tab Lemari: bagian baru Penampilan dengan tombol Salin kode karakter. Tombol ini menyalin wajah dan penampilan pemain (atau milikmu sendiri) sebagai kode karakter yang bisa kamu tempel di editor karakter game. Bisa untuk pemain di dekatmu maupun yang jauh.",
+          "Tab Party: setiap anggota kini menampilkan class-nya (ikon dan nama). Ikon anggota yang offline tampil pudar."
         ],
-        "changed": [],
+        "changed": [
+          "Salin kode pakaian kini tidak menyertakan item yang disembunyikan pemain dan mempertahankan pengaturan tampil/sembunyi mereka, jadi pakaian yang ditempel terlihat persis seperti yang kamu lihat.",
+          "Item Inspect di menu klik kanan CombatMeter kini punya ikon sendiri dan tampil dalam bahasamu.",
+          "Memerlukan framework 2.44.0 atau yang lebih baru. Perbarui framework di launcher untuk mendapatkan versi ini."
+        ],
         "fixed": [],
         "removed": []
       }
@@ -108,9 +128,14 @@
       ],
       "changelog": {
         "added": [
-          "Tab na Aparador: bagong button na Kopyahin ang code na kumokopya sa buong outfit ng player (o sa sarili mo) bilang share code. I-paste ito sa Fashion share box ng laro para isukat ang outfit."
+          "Tab na Aparador: bagong seksyong Itsura na may button na Kopyahin ang character code. Kinokopya nito ang mukha at itsura ng player (o sa sarili mo) bilang character code na puwede mong i-paste sa character editor ng laro. Gumagana sa mga player na malapit at malayo.",
+          "Tab na Party: ipinapakita na ang class (icon at pangalan) ng bawat miyembro. Malabo ang icon ng mga miyembrong offline."
         ],
-        "changed": [],
+        "changed": [
+          "Hindi na isinasama ng Kopyahin ang code ang mga pirasong itinago ng player at pinapanatili ang kanilang show/hide settings, kaya ang na-paste na outfit ay kamukha ng nakikita mo sa kanila.",
+          "May sariling icon na ang Inspect item sa right-click menu ng CombatMeter at lumalabas ito sa wika mo.",
+          "Kailangan ng framework 2.44.0 o mas bago. I-update ang framework sa launcher para makuha ang bersyong ito."
+        ],
         "fixed": [],
         "removed": []
       }
@@ -126,16 +151,21 @@
       ],
       "changelog": {
         "added": [
-          "옷장 탭: 새 '의상 코드 복사' 버튼으로 플레이어의 의상 전체(내 의상도 가능)를 공유 코드로 복사합니다. 게임의 의상 공유 코드 창에 붙여넣으면 그 의상을 입어 볼 수 있습니다."
+          "옷장 탭: 새 '외형' 섹션과 '캐릭터 코드 복사' 버튼을 추가했습니다. 플레이어(내 캐릭터도 가능)의 얼굴과 외형을 캐릭터 코드로 복사해 게임의 캐릭터 편집에 붙여넣을 수 있습니다. 가까이 있는 플레이어와 멀리 있는 플레이어 모두 사용할 수 있습니다.",
+          "파티 탭: 각 멤버의 클래스(아이콘과 이름)를 표시합니다. 오프라인 멤버의 아이콘은 흐리게 표시됩니다."
         ],
-        "changed": [],
+        "changed": [
+          "'의상 코드 복사'가 플레이어가 숨긴 의상을 제외하고 표시/숨김 설정도 그대로 유지합니다. 붙여넣은 의상이 실제로 보이는 모습과 같아집니다.",
+          "CombatMeter 우클릭 메뉴의 Inspect 항목에 전용 아이콘이 생겼고, 사용 중인 언어로 표시됩니다.",
+          "프레임워크 2.44.0 이상이 필요합니다. 이 버전을 받으려면 런처에서 프레임워크를 업데이트하세요."
+        ],
         "fixed": [],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarEntityInspectorPlugin.git",
-  "commit": "cf433530bc18e79e31ea734a4a2a446a58d910e7",
+  "commit": "e2108dd7bf9802e91864fbb8d96e757a05607409",
   "projectPath": ".",
-  "tag": "v2.5.0"
+  "tag": "v2.6.0"
 }

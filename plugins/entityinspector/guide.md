@@ -34,9 +34,13 @@ On the left, the **portrait** shows the player in 3D (**drag** to turn, **mouse 
 - **Wardrobe** — every outfit piece with its dye slots, numbered like the game's dye screen
   (**Default** means undyed). **Click a colour** to copy its colour code.
   **Copy outfit code** copies the whole outfit as a share code: paste it into the game's Fashion share box to try it on.
+  The **Appearance** section has **Copy character code**: it copies the player's face and appearance as a
+  character code you can paste into the game's character editor. It works for yourself, nearby and far players.
+  **Copy outfit code** leaves out pieces the player has hidden, so the pasted outfit looks like what you see.
 - **Location** — where the player is on the map. **Drag** to pan, **mouse wheel** to zoom, **Full map**
   and **Focus** to move around.
-- **Party** — the player's party. **Click a member** to inspect them.
+- **Party** — the player's party, with each member's class. Offline members' icons are faded.
+  **Click a member** to inspect them.
 
 ![The Gear tab](media/entityinspector-gear.png)
 
@@ -56,5 +60,5 @@ The round **?** at the top right shows a short help text.
 
 ## Notes
 
-- Requires Stellar 2.32.0 or newer.
+- Requires Stellar 2.44.0 or newer.
 - The plugin is available in English, 日本語, ไทย, Bahasa Indonesia, Filipino and 한국어.
