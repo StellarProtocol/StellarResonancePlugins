@@ -34,9 +34,13 @@ dengan saklar **Senjata: On / Off**, bar HP (dengan shield), dan imagine milikny
 - **Lemari** — setiap bagian kostum dengan slot pewarnanya, bernomor seperti di layar pewarna game
   (**Bawaan** berarti belum diwarnai). **Klik warna** untuk menyalin kode warnanya.
   **Salin kode pakaian** menyalin seluruh pakaian sebagai kode bagikan: tempel di kotak bagikan Fashion di game untuk mencobanya.
+  Bagian **Penampilan** punya **Salin kode karakter**: menyalin wajah dan penampilan pemain sebagai kode karakter
+  yang bisa ditempel di editor karakter game. Bisa untuk dirimu sendiri, pemain di dekatmu, maupun yang jauh.
+  **Salin kode pakaian** tidak menyertakan item yang disembunyikan pemain, jadi pakaian yang ditempel terlihat seperti yang kamu lihat.
 - **Lokasi** — posisi pemain di peta. **Seret** untuk menggeser, **roda mouse** untuk zoom, **Peta penuh**
   dan **Fokus** untuk berpindah tampilan.
-- **Party** — party pemain. **Klik anggota** untuk memeriksanya.
+- **Party** — party pemain, dengan class setiap anggota. Ikon anggota yang offline tampil pudar.
+  **Klik anggota** untuk memeriksanya.
 
 ![Tab Perlengkapan](media/entityinspector-gear.png)
 
@@ -57,5 +61,5 @@ Tombol bulat **?** di kanan atas menampilkan bantuan singkat.
 
 ## Catatan
 
-- Memerlukan Stellar 2.32.0 atau yang lebih baru.
+- Memerlukan Stellar 2.44.0 atau yang lebih baru.
 - Plugin ini tersedia dalam English, 日本語, ไทย, Bahasa Indonesia, Filipino, dan 한국어.

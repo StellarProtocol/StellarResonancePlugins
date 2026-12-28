@@ -35,9 +35,13 @@ kasama ang switch na **Armas: On / Off**, ang HP bar nila (may shield) at ang mg
 - **Aparador** — bawat piraso ng kasuotan kasama ang mga dye slot nito, may numero gaya sa dye screen ng
   laro (ang **Default** ay walang dye). **I-click ang kulay** para kopyahin ang color code nito.
   Kinokopya ng **Kopyahin ang code** ang buong outfit bilang share code: i-paste ito sa Fashion share box ng laro para isukat.
+  Sa seksyong **Itsura**, kinokopya ng **Kopyahin ang character code** ang mukha at itsura ng player bilang character
+  code na puwedeng i-paste sa character editor ng laro. Gumagana sa sarili mo, sa mga player na malapit, at sa malayo.
+  Hindi isinasama ng **Kopyahin ang code** ang mga pirasong itinago ng player, kaya kamukha ng nakikita mo ang na-paste na outfit.
 - **Lokasyon** — kung nasaan ang player sa mapa. **I-drag** para mag-pan, **mouse wheel** para mag-zoom,
   at **Buong mapa** at **I-focus** para lumipat ng view.
-- **Party** — ang party ng player. **I-click ang miyembro** para siyasatin siya.
+- **Party** — ang party ng player, kasama ang class ng bawat miyembro. Malabo ang icon ng mga miyembrong offline.
+  **I-click ang miyembro** para siyasatin siya.
 
 ![Ang tab na Kagamitan](media/entityinspector-gear.png)
 
@@ -58,5 +62,5 @@ Ang bilog na **?** sa kanang itaas ay nagpapakita ng maikling tulong.
 
 ## Mga tala
 
-- Kailangan ng Stellar 2.32.0 o mas bago.
+- Kailangan ng Stellar 2.44.0 o mas bago.
 - Available ang plugin sa English, 日本語, ไทย, Bahasa Indonesia, Filipino at 한국어.
