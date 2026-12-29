@@ -106,6 +106,8 @@ besar saat kamu yang kena. Buka dari kartu **Panggilan Mekanik**:
 - Illusory Moonveil Wilds (termasuk minigame Hidden Bomb sebelum bos, Master ke atas)
 - Raid Twilight's Edge — Clash! (fase pertama, Lampsis)
 - Raid Twilight's Edge — fase kedua (Lampsis: Midnight Sun)
+- Raid Twilight's Edge — fase ketiga (Lampsis: Polar Night)
+- Barren Courtyard
 
 Di luar konten ini, panggilan tetap kosong.
 

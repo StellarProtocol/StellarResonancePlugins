@@ -99,6 +99,8 @@ it's you. Open it from the **Mechanic Callouts** card:
 - Illusory Moonveil Wilds (including the Hidden Bomb minigame before the boss, Master and up)
 - Twilight's Edge raid — Clash! (first phase, Lampsis)
 - Twilight's Edge raid — second phase (Lampsis: Midnight Sun)
+- Twilight's Edge raid — third phase (Lampsis: Polar Night)
+- Barren Courtyard
 
 Outside these, the callouts stay empty.
 
