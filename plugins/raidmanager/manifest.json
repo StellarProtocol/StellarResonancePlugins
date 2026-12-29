@@ -2,7 +2,7 @@
   "id": "raidmanager",
   "name": "Raid Manager",
   "description": "ZDPS-compatible raid coordination HUD — pull countdown, raid warnings, savable and shareable dungeon marker presets, and boss mechanic callouts.",
-  "version": "2.12.0",
+  "version": "2.13.0",
   "dll": "Stellar.RaidManager.dll",
   "author": "Stellar",
   "tags": [
@@ -58,7 +58,7 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.40.0",
-  "date": "2026-12-22",
+  "date": "2026-12-29",
   "changelog": {
     "added": [
       "Mechanic Callouts now cover the third phase of the Twilight's Edge raid (Lampsis: Polar Night): your Dark Corrosion stacks, Black Holes, the moons' fans and rings with the safe spot, Twin Swords, Moon Crash and the lights of Darkfall, plus a minimap.",
@@ -203,7 +203,7 @@
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarRaidManagerPlugin.git",
-  "commit": "ab35cedf5a857952c2643b2d84fe2fc0c5b3697a",
+  "commit": "92d0e33d2599a7bc6ab40938c98420a4c7e13301",
   "projectPath": ".",
-  "tag": "v2.12.0"
+  "tag": "v2.13.0"
 }
