@@ -87,6 +87,7 @@
 - เรด Twilight's Edge — เฟสสอง (Lampsis: Midnight Sun)
 - เรด Twilight's Edge — เฟสสาม (Lampsis: Polar Night)
 - Barren Courtyard
+- Cavern Zero
 
 นอกเหนือจากนี้ รายการแจ้งเตือนจะว่างเปล่า
 

@@ -2,7 +2,7 @@
   "id": "raidmanager",
   "name": "Raid Manager",
   "description": "ZDPS-compatible raid coordination HUD — pull countdown, raid warnings, savable and shareable dungeon marker presets, and boss mechanic callouts.",
-  "version": "2.13.0",
+  "version": "2.14.0",
   "dll": "Stellar.RaidManager.dll",
   "author": "Stellar",
   "tags": [
@@ -58,16 +58,16 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.40.0",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "changelog": {
     "added": [
-      "Mechanic Callouts now cover the third phase of the Twilight's Edge raid (Lampsis: Polar Night): your Dark Corrosion stacks, Black Holes, the moons' fans and rings with the safe spot, Twin Swords, Moon Crash and the lights of Darkfall, plus a minimap.",
-      "Barren Courtyard: callouts and a minimap for the boss room, including the Void Mark swap, Voidscar puddles and waves, Hruga's Shadow, the wheels and the Near/Far order."
+      "Cavern Zero: callouts and a minimap for the Lampsis fight, including the safe circles of Lockdown in order, Phantom Ring, your number in Light Refraction, Light Lock and the safe side of Big Scissors.",
+      "Illusory Moonveil Wilds: a warning before the boss's Valor Cyclone explodes. For the last 5 seconds the circle turns red with a countdown, and a card tells you to get out if you are inside."
     ],
-    "changed": [],
-    "fixed": [
-      "The alert sound no longer plays over and over when several mechanics come at once."
+    "changed": [
+      "The Valor Cyclone card that calls you into the circle now stops earlier, so it no longer sends you in right before the explosion."
     ],
+    "fixed": [],
     "removed": []
   },
   "i18n": {
@@ -87,13 +87,13 @@
       ],
       "changelog": {
         "added": [
-          "ギミック通知がレイド「Twilight's Edge」の第3フェーズ（Lampsis: Polar Night）に対応しました。自分のDark Corrosionのスタック数、ブラックホール、月の扇形攻撃とリングおよび安全地帯、双剣、月の衝突、Darkfallの光の通知に加え、ミニマップが表示されます。",
-          "Barren Courtyard：ボス部屋の通知とミニマップを追加しました。Void Markの交換、Voidscarの水たまりと波、Hrugaの影、車輪、Near/Farの順番に対応しています。"
+          "遠天の神檻（Cavern Zero）：Lampsis戦の通知とミニマップを追加しました。ロックダウンの安全な円とその順番、幻影の輪、光の屈折での自分の番号、光の拘束、大鋏の安全な側に対応しています。",
+          "Illusory Moonveil Wilds：ボスの「勇気の旋風（Valor Cyclone）」が爆発する前に警告します。最後の5秒間は円が赤くなってカウントダウンが表示され、円の中にいると外に出るよう知らせるカードが出ます。"
         ],
-        "changed": [],
-        "fixed": [
-          "複数のギミックが重なったときに、警告音が何度も鳴り続けなくなりました。"
+        "changed": [
+          "「勇気の旋風」の円に入るよう知らせるカードが早めに消えるようになり、爆発の直前に円へ誘導されなくなりました。"
         ],
+        "fixed": [],
         "removed": []
       }
     },
@@ -113,13 +113,13 @@
       ],
       "changelog": {
         "added": [
-          "Mechanic Callouts รองรับเฟสสามของเรด Twilight's Edge แล้ว (Lampsis: Polar Night): จำนวนสแตค Dark Corrosion, หลุมดำ, พัดและวงแหวนของดวงจันทร์พร้อมจุดปลอดภัย, ดาบคู่, ดวงจันทร์ชนกัน และดวงไฟในช่วงความมืด พร้อมมินิแมพ",
-          "Barren Courtyard: แจ้งเตือนและมินิแมพสำหรับห้องบอส รวมถึงการสลับ Void Mark, แอ่งและคลื่น Voidscar, เงาของ Hruga, วงล้อ และลำดับใกล้/ไกล"
+          "Cavern Zero: แจ้งเตือนและมินิแมพสำหรับบอส Lampsis รวมถึงวงปลอดภัยของล็อกดาวน์ตามลำดับ, วงแหวนภาพลวง, เลขของคุณในท่าหักเหแสง, ล็อกแสง และด้านที่ปลอดภัยของกรรไกรใหญ่",
+          "Illusory Moonveil Wilds: เตือนก่อนวงลม Valor Cyclone ของบอสระเบิด ช่วง 5 วินาทีสุดท้ายวงจะเปลี่ยนเป็นสีแดงพร้อมนับถอยหลัง และมีการ์ดบอกให้ออกถ้าคุณยืนอยู่ในวง"
         ],
-        "changed": [],
-        "fixed": [
-          "เสียงเตือนไม่ดังรัวตอนมีหลายกลไกพร้อมกันอีกต่อไป"
+        "changed": [
+          "การ์ดที่เรียกให้เข้าวง Valor Cyclone หยุดขึ้นเร็วขึ้น จึงไม่เรียกคุณเข้าไปก่อนระเบิดพอดีอีกต่อไป"
         ],
+        "fixed": [],
         "removed": []
       }
     },
@@ -139,13 +139,13 @@
       ],
       "changelog": {
         "added": [
-          "Panggilan Mekanik kini mendukung fase ketiga raid Twilight's Edge (Lampsis: Polar Night): jumlah stack Dark Corrosion kamu, Black Hole, serangan kipas dan cincin bulan beserta titik amannya, Pedang Kembar, Tabrakan Bulan, dan cahaya di Darkfall, ditambah minimap.",
-          "Barren Courtyard: panggilan dan minimap untuk ruang bos, termasuk pertukaran Void Mark, genangan dan gelombang Voidscar, Bayangan Hruga, roda, dan urutan Near/Far."
+          "Cavern Zero: panggilan dan minimap untuk pertarungan Lampsis, termasuk lingkaran aman Penguncian sesuai urutannya, Cincin Bayangan, nomor kamu di Pembiasan Cahaya, Kunci Cahaya, dan sisi aman Gunting Besar.",
+          "Illusory Moonveil Wilds: peringatan sebelum Topan Keberanian (Valor Cyclone) milik bos meledak. Selama 5 detik terakhir lingkarannya menjadi merah dengan hitung mundur, dan sebuah kartu menyuruhmu keluar jika kamu di dalamnya."
         ],
-        "changed": [],
-        "fixed": [
-          "Suara peringatan tidak lagi berbunyi berulang-ulang saat beberapa mekanik datang bersamaan."
+        "changed": [
+          "Kartu yang memanggilmu masuk ke lingkaran Topan Keberanian kini berhenti lebih awal, jadi kamu tidak lagi disuruh masuk tepat sebelum ledakan."
         ],
+        "fixed": [],
         "removed": []
       }
     },
@@ -165,13 +165,13 @@
       ],
       "changelog": {
         "added": [
-          "Sakop na ngayon ng Mga Tawag ng Mekaniko ang ikatlong phase ng raid na Twilight's Edge (Lampsis: Polar Night): ang bilang ng Dark Corrosion stacks mo, Black Holes, ang mga fan at ring ng mga buwan kasama ang ligtas na puwesto, Twin Swords, Moon Crash at ang mga ilaw sa Darkfall, pati minimap.",
-          "Barren Courtyard: mga tawag at minimap para sa boss room, kasama ang pagpapalit ng Void Mark, mga puddle at alon ng Voidscar, Hruga's Shadow, mga gulong at ang pagkakasunod ng Near/Far."
+          "Cavern Zero: mga tawag at minimap para sa laban kay Lampsis, kasama ang mga ligtas na bilog ng Lockdown ayon sa pagkakasunod, Singsing ng Anino, ang numero mo sa Repraksiyon ng Liwanag, Kandado ng Liwanag at ang ligtas na panig ng Malaking Gunting.",
+          "Illusory Moonveil Wilds: babala bago sumabog ang Buhawi ng Tapang (Valor Cyclone) ng boss. Sa huling 5 segundo, nagiging pula ang bilog na may countdown, at may card na nagsasabing lumabas ka kung nasa loob ka."
         ],
-        "changed": [],
-        "fixed": [
-          "Hindi na paulit-ulit na tumutunog ang alert kapag sabay-sabay ang ilang mekaniko."
+        "changed": [
+          "Mas maaga nang nawawala ang card na nagpapapasok sa iyo sa bilog ng Buhawi ng Tapang, kaya hindi ka na nito pinapapasok bago mismo ang pagsabog."
         ],
+        "fixed": [],
         "removed": []
       }
     },
@@ -191,19 +191,19 @@
       ],
       "changelog": {
         "added": [
-          "기믹 알림이 Twilight's Edge 레이드 3페이즈(Lampsis: Polar Night)를 지원합니다: 내 Dark Corrosion 중첩 수, 블랙홀, 달의 부채꼴 공격과 고리 및 안전 지점, 쌍검, 달 충돌, Darkfall의 빛, 그리고 미니맵이 표시됩니다.",
-          "Barren Courtyard: 보스 방의 알림과 미니맵을 추가했습니다. Void Mark 교환, Voidscar 웅덩이와 파동, Hruga의 그림자, 바퀴, Near/Far 순서를 지원합니다."
+          "제로의 동굴(Cavern Zero): Lampsis 전투의 알림과 미니맵을 추가했습니다. 봉쇄의 안전한 원과 순서, 환영의 고리, 빛의 굴절에서 내 번호, 빛의 속박, 큰 가위의 안전한 방향을 지원합니다.",
+          "Illusory Moonveil Wilds: 보스의 용기의 회오리(Valor Cyclone)가 폭발하기 전에 경고합니다. 마지막 5초 동안 원이 빨간색으로 바뀌고 카운트다운이 표시되며, 원 안에 있으면 나가라는 카드가 나타납니다."
         ],
-        "changed": [],
-        "fixed": [
-          "여러 기믹이 동시에 나올 때 경고음이 반복해서 울리지 않습니다."
+        "changed": [
+          "용기의 회오리 원 안으로 들어가라는 카드가 더 일찍 사라져, 폭발 직전에 원으로 유도하지 않습니다."
         ],
+        "fixed": [],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarRaidManagerPlugin.git",
-  "commit": "92d0e33d2599a7bc6ab40938c98420a4c7e13301",
+  "commit": "0ab3b5a8963f282d946236e0401323ec261f4b2c",
   "projectPath": ".",
-  "tag": "v2.13.0"
+  "tag": "v2.14.0"
 }

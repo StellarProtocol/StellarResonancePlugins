@@ -111,6 +111,7 @@ alerto kapag ikaw ang target. Buksan ito mula sa card na **Mga Tawag ng Mekaniko
 - Raid Twilight's Edge — ikalawang phase (Lampsis: Midnight Sun)
 - Raid Twilight's Edge — ikatlong phase (Lampsis: Polar Night)
 - Barren Courtyard
+- Cavern Zero
 
 Sa labas ng mga ito, mananatiling walang laman ang mga tawag.
 
