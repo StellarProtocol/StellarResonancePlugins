@@ -33,7 +33,8 @@ the right: **Always show**, the list where you pick single items. Every change i
 
 - **Skills / Debuffs / Buffs** — switch between the three lists. Each tab shows how many items
   you have picked.
-- **Search** the list; the ✕ button empties the box.
+- **Search** the list by name or by ID; the ✕ button empties the box. Each row shows its ID, and
+  "+N" means the row stands for that many more IDs with the same name.
 - **Hidden** — turn it on to also list the effects the game normally hides (they are tagged
   "hidden"). Picked items are always listed.
 - Tick a row to pick it. A picked item always shows on the Bar, even when **Show all** for its
@@ -49,6 +50,10 @@ the right: **Always show**, the list where you pick single items. Every change i
 - **Show on** — **Bar**: always on the Bar. **Floating**: its own small window that you place
   anywhere (see below). **Never**: never shown, even when **Show all** for its type is on — use
   it to hide one effect you don't care about.
+- **When not active** — **Hide**: the item shows only while the skill is on cooldown or the buff /
+  debuff is on you. **Keep showing**: it stays in its place all the time. A skill off cooldown
+  reads "Ready"; a buff or debuff you don't have shows a dimmed icon and "-". On the Bar, these
+  items sit at the front so they don't move around.
 - **Floating** (only for Floating items):
   - **Style** — **Tile** (a square tile, like on the Bar) or **Bar row** (the effect's icon,
     name and time left inside a bar).
@@ -76,7 +81,8 @@ the right: **Always show**, the list where you pick single items. Every change i
 2. Choose its **Style**: **Tile** or **Bar row**.
 3. Open the HUD layout editor. Every Floating item shows there, so drag each one where you want
    it. For a **Bar row**, drag its edge to set how long it is.
-4. Outside the editor, a Floating item shows only while its effect is active.
+4. Outside the editor, a Floating item shows only while its effect is active, unless you set
+   **When not active** to **Keep showing**.
 5. You can have up to 50 Floating items. When all 50 are in use, **Floating** can't be chosen
    for another item until you set one back to **Bar**.
 
