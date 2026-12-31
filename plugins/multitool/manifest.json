@@ -65,7 +65,7 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.33.0",
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "changelog": {
     "added": [
       "New Dungeon tool for getting through dungeons faster (thanks to EGYN!). Every feature has its own switch and starts off.",
