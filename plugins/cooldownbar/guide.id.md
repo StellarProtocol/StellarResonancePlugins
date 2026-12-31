@@ -35,7 +35,8 @@ tersimpan.
 
 - **Skill / Debuff / Buff** — berpindah di antara tiga daftar. Setiap tab menunjukkan berapa
   item yang sudah kamu pilih.
-- **Cari** di daftar; tombol ✕ mengosongkan kotaknya.
+- **Cari** di daftar menurut nama atau ID; tombol ✕ mengosongkan kotaknya. Setiap baris
+  menampilkan ID-nya, dan "+N" berarti masih ada N ID lain dengan nama yang sama.
 - **Tersembunyi** — nyalakan untuk ikut menampilkan efek yang biasanya disembunyikan game di
   daftar (diberi tanda "tersembunyi"). Item yang dipilih selalu ada di daftar.
 - Centang sebuah baris untuk memilihnya. Item yang dipilih selalu tampil di Bilah, meskipun
@@ -53,6 +54,10 @@ tersimpan.
   kamu taruh di mana saja (lihat di bawah). **Jangan**: tidak pernah ditampilkan, meskipun
   "Tampilkan semua" untuk jenisnya menyala — pakai ini untuk menyembunyikan satu efek yang tidak
   kamu pedulikan.
+- **Saat tidak aktif** — **Sembunyikan**: item hanya tampil selama skill cooldown atau buff /
+  debuff ada padamu. **Tetap tampil**: item selalu ada di tempatnya. Skill yang tidak cooldown
+  bertuliskan "Siap"; buff atau debuff yang tidak kamu miliki tampil dengan ikon redup dan "-".
+  Di Bilah, item ini berada paling depan supaya posisinya tidak berpindah.
 - **Mengambang** (hanya untuk item Mengambang):
   - **Gaya** — **Ubin** (ubin persegi, seperti di Bilah) atau **Baris** (ikon, nama, dan sisa
     waktu efek di dalam sebuah bilah).
@@ -80,7 +85,8 @@ tersimpan.
 2. Pilih **Gaya**-nya: **Ubin** atau **Baris**.
 3. Buka editor tata letak HUD. Semua item Mengambang tampil di sana, jadi seret masing-masing ke
    tempat yang kamu mau. Untuk **Baris**, seret tepinya untuk mengatur panjangnya.
-4. Di luar editor, item Mengambang hanya muncul selama efeknya aktif.
+4. Di luar editor, item Mengambang hanya muncul selama efeknya aktif, kecuali kamu mengatur
+   **Saat tidak aktif** ke **Tetap tampil**.
 5. Kamu bisa punya maksimal 50 item Mengambang. Saat ke-50-nya terpakai, **Mengambang** tidak
    bisa dipilih untuk item lain sampai kamu mengembalikan salah satunya ke **Bilah**.
 
