@@ -2,7 +2,7 @@
 
 Beberapa alat kecil yang bikin main lebih nyaman, dalam satu jendela: bisukan instrumen pemain lain, terima undangan
 secara otomatis dari orang yang kamu pilih, buka semua bahasa yang ada di klien game ini, tampilkan dialog NPC
-seketika, pertarungan lebih mulus, screensaver saat kamu sedang AFK, serta merapikan beberapa layar bawaan game.
+seketika, pertarungan lebih mulus, screensaver saat kamu sedang AFK, serta merapikan beberapa layar bawaan game. Alat Dungeon juga membantumu menyelesaikan dungeon lebih cepat.
 
 ![Hub MultiTool](media/hub.png)
 
@@ -114,6 +114,24 @@ Perbaikan kecil untuk layar bawaan game. Masing-masing punya sakelar sendiri, da
   tersisa. Tab skin senjata tidak berubah. Berlaku saat kamu membuka Lemari pakaian berikutnya.
 
 ![Lemari pakaian dengan tab yang digabung](media/wardrobe-merge.png)
+
+## Dungeon
+
+Selesaikan dungeon lebih cepat. Tiap fitur punya sakelar sendiri dan **Mati** secara default.
+
+![Dungeon](media/dungeon.png)
+
+- **Langsung tampilkan tombol Keluar**: tombol di layar hasil langsung menjadi Keluar tanpa menunggu voting.
+  Di mode Tag di Starland, hasil tim dilewati dan hasilmu sendiri langsung tampil.
+- **Keluar dungeon otomatis**: keluar sendiri setelah waktu yang kamu atur di **Keluar setelah** (0–10 detik,
+  0 = langsung). Hanya bekerja saat **Langsung tampilkan tombol Keluar** menyala.
+- **Lewati layar hitung mundur mulai**: menyembunyikan hitung mundur layar penuh dan menampilkan versi kecil di HUD.
+- **Lewati cutscene**: cutscene kemunculan bos, kematian bos, dan cerita tidak diputar. Pose kemenangan tetap ada.
+- **Tampilkan hitung mundur cutscene di HUD**: menunjukkan berapa lama pemain lain masih menonton cutscene yang kamu lewati.
+
+Opsi keluar tidak mengubah layar saat kalah, maupun layar hasil Tower Defend, World Boss, dan Trial Road.
+
+Dikontribusikan oleh **EGYN**.
 
 ## Catatan
 
