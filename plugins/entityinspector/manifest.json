@@ -2,7 +2,7 @@
   "id": "entityinspector",
   "name": "EntityInspector",
   "description": "Inspect any player: stats, gear, skills and outfits with their dyes. Adds an 'Inspect' item to CombatMeter rows and an Inspect button to the profile card.",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "dll": "Stellar.EntityInspector.dll",
   "author": "Stellar",
   "tags": [
@@ -33,18 +33,15 @@
   ],
   "guide": "guide.md",
   "minModSystemVersion": "2.44.0",
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "changelog": {
-    "added": [
-      "Wardrobe tab: a new Appearance section with a Copy character code button. It copies the player's face and appearance (or your own) as a character code you can paste into the game's character editor. Works for nearby and far-away players.",
-      "Party tab: each member now shows their class icon and name. Offline members' icons are faded."
-    ],
+    "added": [],
     "changed": [
-      "Copy outfit code now leaves out pieces the player has hidden and keeps their show/hide settings, so the pasted outfit looks just like what you see on them.",
-      "The Inspect item in CombatMeter's right-click menu now has its own icon and shows in your language.",
-      "Requires framework 2.44.0 or newer. Update the framework in the launcher to get this version."
+      "For left/right dragging and the lighting on the face to be correct too, update the framework to 2.44.1 or newer in the launcher."
     ],
-    "fixed": [],
+    "fixed": [
+      "3D portrait: dragging up or down now turns the model the same way as your pointer again."
+    ],
     "removed": []
   },
   "i18n": {
@@ -58,16 +55,13 @@
         "位置 — プレイヤーがマップ上のどこにいるか。"
       ],
       "changelog": {
-        "added": [
-          "ワードローブタブに「外見」セクションと「キャラコードをコピー」ボタンを追加しました。プレイヤー（自分も可）の顔と外見をキャラコードとしてコピーし、ゲームのキャラクリエイトに貼り付けられます。近くのプレイヤーにも遠くのプレイヤーにも使えます。",
-          "パーティタブで各メンバーのクラス（アイコンと名前）を表示するようになりました。オフラインのメンバーのアイコンは薄く表示されます。"
-        ],
+        "added": [],
         "changed": [
-          "「衣装コードをコピー」は、プレイヤーが非表示にしている衣装を含めず、表示/非表示の設定もそのまま保つようになりました。貼り付けた衣装が見たままの姿になります。",
-          "CombatMeterの右クリックメニューのInspect項目に専用アイコンが付き、お使いの言語で表示されるようになりました。",
-          "フレームワーク 2.44.0 以降が必要です。このバージョンを使うには、ランチャーでフレームワークを更新してください。"
+          "左右のドラッグ方向と顔の明るさも正しくするには、ランチャーでフレームワークを 2.44.1 以降に更新してください。"
         ],
-        "fixed": [],
+        "fixed": [
+          "3Dポートレート：上下にドラッグしたとき、モデルが再びポインターと同じ方向に回るようになりました。"
+        ],
         "removed": []
       }
     },
@@ -81,16 +75,13 @@
         "ตำแหน่ง — ผู้เล่นอยู่ตรงไหนบนแผนที่"
       ],
       "changelog": {
-        "added": [
-          "แท็บตู้เสื้อผ้า: เพิ่มส่วน \"รูปลักษณ์\" พร้อมปุ่ม \"คัดลอกรหัสตัวละคร\" คัดลอกใบหน้าและรูปลักษณ์ของผู้เล่น (หรือของคุณเอง) เป็นรหัสตัวละคร นำไปวางในหน้าปรับแต่งตัวละครของเกมได้ ใช้ได้ทั้งกับผู้เล่นที่อยู่ใกล้และอยู่ไกล",
-          "แท็บปาร์ตี้: สมาชิกแต่ละคนแสดงคลาส (ไอคอนและชื่อ) แล้ว ไอคอนของสมาชิกที่ออฟไลน์จะแสดงแบบจางลง"
-        ],
+        "added": [],
         "changed": [
-          "\"คัดลอกรหัสชุด\" จะไม่รวมชิ้นที่ผู้เล่นซ่อนไว้ และคงการตั้งค่าแสดง/ซ่อนไว้ตามเดิม ชุดที่วางจึงดูเหมือนที่คุณเห็นบนตัวผู้เล่นจริง ๆ",
-          "รายการ Inspect ในเมนูคลิกขวาของ CombatMeter มีไอคอนของตัวเองแล้ว และแสดงเป็นภาษาของคุณ",
-          "ต้องใช้เฟรมเวิร์ก 2.44.0 ขึ้นไป อัปเดตเฟรมเวิร์กใน launcher เพื่อรับเวอร์ชันนี้"
+          "หากต้องการให้การลากซ้าย/ขวาและแสงบนใบหน้าถูกต้องด้วย ให้อัปเดตเฟรมเวิร์กเป็น 2.44.1 ขึ้นไปใน launcher"
         ],
-        "fixed": [],
+        "fixed": [
+          "ภาพตัวละคร 3D: ลากขึ้นหรือลงแล้วโมเดลหมุนไปทางเดียวกับเมาส์เหมือนเดิมแล้ว"
+        ],
         "removed": []
       }
     },
@@ -104,16 +95,13 @@
         "Lokasi — posisi pemain di peta."
       ],
       "changelog": {
-        "added": [
-          "Tab Lemari: bagian baru Penampilan dengan tombol Salin kode karakter. Tombol ini menyalin wajah dan penampilan pemain (atau milikmu sendiri) sebagai kode karakter yang bisa kamu tempel di editor karakter game. Bisa untuk pemain di dekatmu maupun yang jauh.",
-          "Tab Party: setiap anggota kini menampilkan class-nya (ikon dan nama). Ikon anggota yang offline tampil pudar."
-        ],
+        "added": [],
         "changed": [
-          "Salin kode pakaian kini tidak menyertakan item yang disembunyikan pemain dan mempertahankan pengaturan tampil/sembunyi mereka, jadi pakaian yang ditempel terlihat persis seperti yang kamu lihat.",
-          "Item Inspect di menu klik kanan CombatMeter kini punya ikon sendiri dan tampil dalam bahasamu.",
-          "Memerlukan framework 2.44.0 atau yang lebih baru. Perbarui framework di launcher untuk mendapatkan versi ini."
+          "Agar arah seret kiri/kanan dan pencahayaan wajah juga benar, perbarui framework ke 2.44.1 atau yang lebih baru di launcher."
         ],
-        "fixed": [],
+        "fixed": [
+          "Potret 3D: menyeret ke atas atau ke bawah kini kembali memutar model searah dengan pointer."
+        ],
         "removed": []
       }
     },
@@ -127,16 +115,13 @@
         "Lokasyon — kung nasaan ang player sa mapa."
       ],
       "changelog": {
-        "added": [
-          "Tab na Aparador: bagong seksyong Itsura na may button na Kopyahin ang character code. Kinokopya nito ang mukha at itsura ng player (o sa sarili mo) bilang character code na puwede mong i-paste sa character editor ng laro. Gumagana sa mga player na malapit at malayo.",
-          "Tab na Party: ipinapakita na ang class (icon at pangalan) ng bawat miyembro. Malabo ang icon ng mga miyembrong offline."
-        ],
+        "added": [],
         "changed": [
-          "Hindi na isinasama ng Kopyahin ang code ang mga pirasong itinago ng player at pinapanatili ang kanilang show/hide settings, kaya ang na-paste na outfit ay kamukha ng nakikita mo sa kanila.",
-          "May sariling icon na ang Inspect item sa right-click menu ng CombatMeter at lumalabas ito sa wika mo.",
-          "Kailangan ng framework 2.44.0 o mas bago. I-update ang framework sa launcher para makuha ang bersyong ito."
+          "Para maging tama rin ang pag-drag pakaliwa/pakanan at ang ilaw sa mukha, i-update ang framework sa 2.44.1 o mas bago sa launcher."
         ],
-        "fixed": [],
+        "fixed": [
+          "3D portrait: kapag nag-drag pataas o pababa, umiikot na ulit ang model kasabay ng direksyon ng pointer mo."
+        ],
         "removed": []
       }
     },
@@ -150,22 +135,19 @@
         "위치 — 플레이어가 지도 위 어디에 있는지."
       ],
       "changelog": {
-        "added": [
-          "옷장 탭: 새 '외형' 섹션과 '캐릭터 코드 복사' 버튼을 추가했습니다. 플레이어(내 캐릭터도 가능)의 얼굴과 외형을 캐릭터 코드로 복사해 게임의 캐릭터 편집에 붙여넣을 수 있습니다. 가까이 있는 플레이어와 멀리 있는 플레이어 모두 사용할 수 있습니다.",
-          "파티 탭: 각 멤버의 클래스(아이콘과 이름)를 표시합니다. 오프라인 멤버의 아이콘은 흐리게 표시됩니다."
-        ],
+        "added": [],
         "changed": [
-          "'의상 코드 복사'가 플레이어가 숨긴 의상을 제외하고 표시/숨김 설정도 그대로 유지합니다. 붙여넣은 의상이 실제로 보이는 모습과 같아집니다.",
-          "CombatMeter 우클릭 메뉴의 Inspect 항목에 전용 아이콘이 생겼고, 사용 중인 언어로 표시됩니다.",
-          "프레임워크 2.44.0 이상이 필요합니다. 이 버전을 받으려면 런처에서 프레임워크를 업데이트하세요."
+          "좌우 드래그 방향과 얼굴 조명까지 올바르게 표시하려면 런처에서 프레임워크를 2.44.1 이상으로 업데이트하세요."
         ],
-        "fixed": [],
+        "fixed": [
+          "3D 초상화: 위아래로 드래그하면 모델이 다시 포인터와 같은 방향으로 회전합니다."
+        ],
         "removed": []
       }
     }
   },
   "repository": "https://github.com/StellarProtocol/StellarEntityInspectorPlugin.git",
-  "commit": "e2108dd7bf9802e91864fbb8d96e757a05607409",
+  "commit": "218f373395b9a5649e39430e11691b12b04d4e15",
   "projectPath": ".",
-  "tag": "v2.6.0"
+  "tag": "v2.6.1"
 }
