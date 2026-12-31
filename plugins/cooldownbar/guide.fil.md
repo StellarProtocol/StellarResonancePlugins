@@ -37,7 +37,9 @@ Agad na sine-save ang bawat pagbabago.
 
 - **Skills / Debuffs / Buffs** — lumipat sa tatlong listahan. Ipinapakita ng bawat tab kung ilan
   ang napili mo.
-- **Maghanap** sa listahan; binubura ng ✕ button ang laman ng kahon.
+- **Maghanap** sa listahan ayon sa pangalan o ID; binubura ng ✕ button ang laman ng kahon.
+  Ipinapakita ng bawat row ang ID nito, at ang "+N" ay nangangahulugang may N pang ID na
+  pareho ang pangalan.
 - **Nakatago** — i-on para isama rin sa listahan ang mga effect na karaniwang itinatago ng laro
   (may tag na "nakatago"). Laging nasa listahan ang mga napiling item.
 - Lagyan ng check ang isang row para piliin ito. Laging lumalabas sa Bar ang napiling item, kahit
@@ -55,6 +57,10 @@ Agad na sine-save ang bawat pagbabago.
   mailalagay mo kahit saan (tingnan sa ibaba). **Hindi kailanman**: hindi kailanman ipinapakita,
   kahit naka-on ang "Ipakita lahat" ng uri nito — gamitin ito para itago ang isang effect na
   hindi mo kailangan.
+- **Kapag hindi aktibo** — **Itago**: lumalabas lang ang item habang naka-cooldown ang skill o
+  nasa iyo ang buff / debuff. **Ipakita pa rin**: laging nasa puwesto nito ang item. "Handa" ang
+  nakasulat sa skill na walang cooldown; ang buff o debuff na wala sa iyo ay may malabong icon
+  at "-". Sa Bar, nasa unahan ang mga item na ito para hindi gumalaw ang puwesto nila.
 - **Lumulutang** (para lang sa mga Lumulutang na item):
   - **Estilo** — **Tile** (parisukat na tile, gaya sa Bar) o **Hilera** (ang icon, pangalan at
     natitirang oras ng effect sa loob ng isang bar).
@@ -84,7 +90,8 @@ Agad na sine-save ang bawat pagbabago.
 2. Piliin ang **Estilo** nito: **Tile** o **Hilera**.
 3. Buksan ang HUD layout editor. Lumalabas doon ang lahat ng Lumulutang na item, kaya i-drag ang
    bawat isa kung saan mo gusto. Para sa **Hilera**, i-drag ang gilid nito para itakda ang haba.
-4. Sa labas ng editor, lumalabas lang ang Lumulutang na item habang aktibo ang effect nito.
+4. Sa labas ng editor, lumalabas lang ang Lumulutang na item habang aktibo ang effect nito,
+   maliban kung **Ipakita pa rin** ang **Kapag hindi aktibo** nito.
 5. Hanggang 50 Lumulutang na item ang puwede. Kapag nagamit na ang lahat ng 50, hindi mapipili
    ang **Lumulutang** para sa ibang item hangga't hindi mo ibinabalik ang isa sa **Bar**.
 
