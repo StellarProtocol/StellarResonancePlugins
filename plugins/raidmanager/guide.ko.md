@@ -102,6 +102,7 @@ HUD 오버레이로 표시되는 레이드 조율 도구입니다 — 여러분�
 - Twilight's Edge 레이드 — 2페이즈 (Lampsis: Midnight Sun)
 - Twilight's Edge 레이드 — 3페이즈 (Lampsis: Polar Night)
 - Barren Courtyard
+- 제로의 동굴 (Cavern Zero)
 
 그 외 콘텐츠에서는 알림이 비어 있습니다.
 

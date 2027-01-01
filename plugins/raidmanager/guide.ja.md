@@ -86,6 +86,7 @@ HUDオーバーレイとして表示されるレイド調整ツール — あな
 - Twilight's Edge（レイド） — 第2フェーズ（Lampsis: Midnight Sun）
 - Twilight's Edge（レイド） — 第3フェーズ（Lampsis: Polar Night）
 - Barren Courtyard
+- 遠天の神檻（Cavern Zero）
 
 これら以外では、通知は空のままです。
 

@@ -101,6 +101,7 @@ it's you. Open it from the **Mechanic Callouts** card:
 - Twilight's Edge raid — second phase (Lampsis: Midnight Sun)
 - Twilight's Edge raid — third phase (Lampsis: Polar Night)
 - Barren Courtyard
+- Cavern Zero
 
 Outside these, the callouts stay empty.
 
